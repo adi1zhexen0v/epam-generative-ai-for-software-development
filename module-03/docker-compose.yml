@@ -18,6 +18,14 @@ services:
     volumes:
       - hf_cache:/data
 
+  reranker:
+    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.10
+    command: --model-id ${RERANKER_MODEL}
+    ports:
+      - "8002:80"
+    volumes:
+      - hf_cache:/data
+
 volumes:
   db_data:
   hf_cache:
