@@ -6,7 +6,7 @@ from psycopg.types.json import Jsonb
 from app.clients.embeddings import embed
 from app.core.config import DATA_DIR
 from app.db.connection import connect, create_schema
-from app.db.db_queries import INSERT_CHUNK, INSERT_DOCUMENT, TRUNCATE_TABLES
+from app.consts.db_queries import INSERT_CHUNK, INSERT_DOCUMENT, TRUNCATE_TABLES
 
 CHUNK_SIZE = 1500
 

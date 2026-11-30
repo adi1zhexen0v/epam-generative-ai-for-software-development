@@ -1,7 +1,7 @@
 import psycopg
 
 from app.core.config import POSTGRES_DB, POSTGRES_HOST, POSTGRES_PASSWORD, POSTGRES_PORT, POSTGRES_USER
-from app.db.db_queries import CREATE_SCHEMA
+from app.consts.db_queries import CREATE_SCHEMA
 
 def connect() -> psycopg.Connection:
     return psycopg.connect(
