@@ -1,6 +1,6 @@
 import psycopg
 
-from app.core.config import POSTGRES_DB, POSTGRES_HOST, POSTGRES_PASSWORD, POSTGRES_PORT, POSTGRES_USER
+from app.core.config import EMBEDDING_DIMENSION, POSTGRES_DB, POSTGRES_HOST, POSTGRES_PASSWORD, POSTGRES_PORT, POSTGRES_USER
 from app.consts.db_queries import CREATE_SCHEMA
 
 def connect() -> psycopg.Connection:
@@ -13,4 +13,4 @@ def connect() -> psycopg.Connection:
     )
 
 def create_schema(connection: psycopg.Connection) -> None:
-    connection.execute(CREATE_SCHEMA)
+    connection.execute(CREATE_SCHEMA.format(dimension=EMBEDDING_DIMENSION))

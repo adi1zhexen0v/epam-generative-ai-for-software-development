@@ -27,6 +27,21 @@ APPEAR_KINDS = {
     "l": "likeness",
 }
 
+APPEARANCE_LABELS = {
+    "appears": "appears in",
+    "mentioned": "is mentioned in",
+    "flashback": "appears in a flashback in",
+    "pictured": "is pictured in",
+    "voice only": "is heard (voice only) in",
+    "likeness": "appears as a likeness in",
+}
+ENTITY_LABELS = {
+    "character": "Characters",
+    "creature": "Creatures",
+    "artifact": "Artifacts",
+    "location": "Locations",
+}
+
 def template_to_text(template: Template) -> str:
     name = template.name.strip().lower()
     if name not in {"w", "expand", "quote"}:
@@ -145,6 +160,33 @@ def extract_appearances(wikitext: str, episode_ids: set) -> list[dict]:
         if episode_id in episode_ids
     ]
 
+def episode_label(episode: dict) -> str:
+    return f"{episode['title']} (S{episode['season']}E{episode['episode']:02d})"
+
+def build_appearances_text(document: dict, documents_by_id: dict) -> str:
+    lines = []
+    for kind, label in APPEARANCE_LABELS.items():
+        episodes = [
+            episode_label(documents_by_id[appearance["episode_id"]])
+            for appearance in document["appearances"]
+            if appearance["kind"] == kind
+        ]
+        if episodes:
+            lines.append(f"{document['title']} {label}: {', '.join(episodes)}.")
+    return "\n".join(lines)
+
+def build_entities_text(document: dict, documents_by_id: dict) -> str:
+    lines = []
+    for entity_type, label in ENTITY_LABELS.items():
+        names = [
+            documents_by_id[entity_id]["title"]
+            for entity_id in document["entities"]
+            if documents_by_id[entity_id]["type"] == entity_type
+        ]
+        if names:
+            lines.append(f"{label} in {episode_label(document)}: {', '.join(names)}.")
+    return "\n".join(lines)
+
 def read_page(path: Path) -> tuple[str, int, str]:
     revision = ET.parse(path).getroot().find("{*}page/{*}revision")
     wikitext = revision.findtext("{*}text") or ""
@@ -206,6 +248,20 @@ def main() -> None:
         if document["type"] == "episode":
             linked = {page_id for page_id in document["links"] if page_id not in episode_ids}
             document["entities"] = sorted(linked | appearing[document["id"]])
+
+    documents_by_id = {document["id"]: document for document in documents}
+    for document in documents:
+        if document["type"] == "episode":
+            title = "Characters and entities"
+            text = build_entities_text(document, documents_by_id)
+        else:
+            title = "Appearances"
+            text = build_appearances_text(document, documents_by_id)
+        if text:
+            document["sections"].append({
+                "title": title,
+                "text": text,
+            })
 
     for document in documents:
         path = DATA_DIR / "processed" / f"{document['type']}s" / f"{document['id']}.json"

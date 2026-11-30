@@ -6,7 +6,7 @@ from psycopg.types.json import Jsonb
 from app.clients.embeddings import embed
 from app.core.config import DATA_DIR
 from app.db.connection import connect, create_schema
-from app.consts.db_queries import INSERT_CHUNK, INSERT_DOCUMENT, TRUNCATE_TABLES
+from app.consts.db_queries import INSERT_CHUNK, INSERT_DOCUMENT
 
 CHUNK_SIZE = 1500
 
@@ -50,7 +50,6 @@ def build_chunks(document: dict) -> list[dict]:
     return chunks
 
 def insert_data(connection: psycopg.Connection, documents: list[dict], chunks: list[dict], vectors: list[list[float]]) -> None:
-    connection.execute(TRUNCATE_TABLES)
     with connection.cursor() as cursor:
         cursor.executemany(
             INSERT_DOCUMENT,
