@@ -1,0 +1,77 @@
+{
+  "id": "memory_gun",
+  "type": "artifact",
+  "title": "Memory Gun",
+  "url": "https://gravityfalls.fandom.com/wiki/Memory_Gun",
+  "revision_id": 606890,
+  "revision_timestamp": "2025-08-30T05:25:10Z",
+  "appearances": [
+    {
+      "episode_id": "s02e07",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e12",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e15",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e20",
+      "kind": "appears"
+    }
+  ],
+  "infobox": {
+    "type": "Weapon",
+    "first": "Society of the Blind Eye",
+    "last": "Weirdmageddon 3: Take Back The Falls",
+    "times": "4"
+  },
+  "links": [
+    "bill_cipher",
+    "bud_gleeful",
+    "dipper_pines",
+    "ford_pines",
+    "gnomes",
+    "gravity_falls_oregon",
+    "interdimensional_portal",
+    "mabel_pines",
+    "mystery_shack",
+    "pacifica_northwest",
+    "robbie_valentino",
+    "s02e07",
+    "s02e12",
+    "s02e15",
+    "s02e20",
+    "stan_pines",
+    "wendy_corduroy"
+  ],
+  "sections": [
+    {
+      "title": "Profile",
+      "text": "Type: Weapon\nFirst: Society of the Blind Eye\nLast: Weirdmageddon 3: Take Back The Falls\nTimes: 4"
+    },
+    {
+      "title": "Introduction",
+      "text": "The Memory Gun is a contraption used by the Blind Eye Society to make residents of Gravity Falls, Oregon forget their supernatural encounters."
+    },
+    {
+      "title": "History",
+      "text": "The memory erasing gun was created by Fiddleford McGucket, originally intended for the purpose of allowing him to forget certain memories, due to the guilt of helping Ford Pines build the Universe portal. He eventually began using it so frequently he lost much of his memory, and ultimately became senile. The members of the Blind Eye Society decided to use the device in order to help the citizens of Gravity Falls forget \"all the things that go bump in the night.\"\n\nBy the summer of 2012, the gun was still being used by the Blind Eye Society. In \"Society of the Blind Eye,\" it is used on Lazy Susan so she would forget about seeing the gnomes. When Mabel got her hands on it, she wanted to use it to forget about her past relationships, but ultimately decided not to along with Wendy, who was tempted to erase her memory of an annoying rap song. Later, the society members try to use it on Dipper and his friends when they were discovered, only to fail and get their own memories erased instead. After recovering McGucket's memory, Dipper takes the gun with him on their drive back to home.\n\nIn \"A Tale of Two Stans,\" after the government agents hear the Pines Family and Soos in the portal room downstairs, Dipper takes the gun out of his backpack and gives it to Ford so he can use it to erase the memories of the government agents so that they forget about Stan and the twins before they could discover the universe portal, which he accomplishes by converting the beam into a sound frequency and broadcasting it around the Mystery Shack. When he sees the device, Ford says \"I don't know how you got a hold of one of these,\" which seems to imply that there are more similar devices, and that he had encountered them before.\nIn \"The Last Mabelcorn,\" the gun is kept in Ford's hidden office. After Dipper discovered fragments of Ford's memories of Bill Cipher, he attempted to use the gun in a frantic attempt to eliminate Bill from Ford's mind, but it is revealed that Ford is immune to the gun's effects due to a metal plate in his head, so the ray bounces off his forehead and destroys Project Mentem.\n\nIn \"Weirdmageddon 3: Take Back The Falls,\" the gun was used by Ford to erase Bill when he was tricked into entering Stan's mind. Afterwards, it was stepped on and destroyed by Mabel during the twins' birthday party so that she would never forget about Gravity Falls and her friends."
+    },
+    {
+      "title": "Use",
+      "text": "- According to Gravity Falls: Journal 3, the memory gun blasts a wave of radiation strong enough to disassemble the neurological pathways containing memory.\n- Memories erased by the gun are stored in The Hall of the Forgotten, and the memories are stored in the form of videos.\n- Several members of the society use the gun on themselves, including Bud Gleeful and Blind Ivan.\n- If it was used on Ford, the metal plate in his head would stop any effects of it.\n- As seen in \"Society of the Blind Eye\" and \"Weirdmageddon 3: Take Back The Falls,\" it is possible to reverse the effects by presenting the forgotten memories, gradually allowing the person to retrieve the piece of memory that was erased."
+    },
+    {
+      "title": "Side effects",
+      "text": "Repeated use of the device results in drastic side effects. The severity of the effects increases with the amount of use, ranging from minor brain damage to total memory loss and eventual insanity. The device's inventor, Fiddleford \"Old Man\" McGucket, used it on himself more than anyone else; he slowly went insane, lost all of his memory, and was changed into his current appearance before 1982 as a result. McGucket also became immune to any further memory wipes, as seen when Blind Ivan attempted to use it on McGucket. Since the gun is known for affecting people's minds when used very often, the fact that many society members use it on themselves may be the reason behind some of their eccentricities, like the man who married a woodpecker."
+    },
+    {
+      "title": "Known Users",
+      "text": "- Fiddleford McGucket\n- Robbie Valentino\n- Lazy Susan\n- Preston Northwest\n- Pacifica Northwest\n- Bud Gleeful\n- Mrs. Gleeful\n- Ford Pines\n- Stan Pines\n- Dipper Pines\n- Blind Ivan\n- Jeffrey Cannuck\n- Government agents"
+    }
+  ]
+}

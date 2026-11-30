@@ -1,0 +1,107 @@
+{
+  "id": "lake_gravity_falls",
+  "type": "location",
+  "title": "Lake Gravity Falls",
+  "url": "https://gravityfalls.fandom.com/wiki/Lake_Gravity_Falls",
+  "revision_id": 601885,
+  "revision_timestamp": "2025-01-05T03:19:43Z",
+  "appearances": [
+    {
+      "episode_id": "s01e02",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e09",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e15",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e19",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e20",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e01",
+      "kind": "pictured"
+    },
+    {
+      "episode_id": "s02e06",
+      "kind": "mentioned"
+    },
+    {
+      "episode_id": "s02e07",
+      "kind": "flashback"
+    },
+    {
+      "episode_id": "s02e11",
+      "kind": "appears"
+    }
+  ],
+  "infobox": {
+    "type": "Natural formation",
+    "employees": "Tate McGucket",
+    "owner": "Gravity Falls, Oregon",
+    "first": "The Legend of the Gobblewonker",
+    "last": "Weirdmageddon 3: Take Back The Falls (Pictured)",
+    "times": "10"
+  },
+  "links": [
+    "bill_cipher",
+    "blendin_blandin",
+    "dipper_pines",
+    "gobblewonker",
+    "gravity_falls_oregon",
+    "journal_3",
+    "mabel_pines",
+    "mermando",
+    "old_man_mcgucket",
+    "s01e02",
+    "s01e09",
+    "s01e15",
+    "s01e19",
+    "s01e20",
+    "s02e01",
+    "s02e04",
+    "s02e07",
+    "s02e11",
+    "s02e20",
+    "soos_ramirez",
+    "stan_pines"
+  ],
+  "sections": [
+    {
+      "title": "Profile",
+      "text": "Type: Natural formation\nEmployees: Tate McGucket\nOwner: Gravity Falls, Oregon\nFirst: The Legend of the Gobblewonker\nLast: Weirdmageddon 3: Take Back The Falls (Pictured)\nTimes: 10"
+    },
+    {
+      "title": "Introduction",
+      "text": "Lake Gravity Falls is a lake in Gravity Falls, Oregon. It first appeared in the episode \"The Legend of the Gobblewonker.\" The lake appears to be surrounded by cliffs on three sides, with a beach on the side without a cliff. It is where a lot of the citizens of Gravity Falls go to do their fishing."
+    },
+    {
+      "title": "Overview",
+      "text": "Lake Gravity Falls is a large body of freshwater near the town of Gravity Falls. It is often used for fishing, with nearly the whole town turning up on Fishing Season: Opening Day. It has, at least, one waterfall running into it, which houses a secret cave behind it. The cave seems to have been written about in Journal 3. A monster known as the Gobblewonker is said to live in the lake.\n\nThe lake also houses a small island that is known as Scuttlebutt Island, a mysterious and foreboding area where the Gobblewonker is known to frequent. The island is also home to a colony of beavers.\n\nThe lake also contains the Island Head Beast, disguising itself as another small island."
+    },
+    {
+      "title": "History / Season 1",
+      "text": "The lake is first seen in \"The Legend of the Gobblewonker,\" when Fishing Season: Opening Day begins. It is there that Dipper and Mabel go looking for the Gobblewonker on Scuttlebutt Island, and Grunkle Stan goes fishing. After Dipper, Mabel, and Soos find the monster, it chases them through the lake, until they escape into the cave behind the lake's waterfall. After discovering that the Gobblewonker was, in fact, a machine created by Old Man McGucket, Dipper, Mabel, and Soos have an evening of fishing with Stan. At the episode's end, a beast that appears to be the true Gobblewonker is shown swallowing one of Dipper's cameras while underwater, showing that the creature does actually exist, and makes its home in the lake though the characters don't realize it.\n\nLater, in \"The Time Traveler's Pig,\" the lake was shown on Blendin Blandin's camouflage suit. Dipper and Mabel also travel back in time to events of \"The Legend of the Gobblewonker,\" and drop a calculator, which Blendin later cleans up.\n\nLater, in \"The Deep End,\" Dipper and Mabel release Mermando into the lake so he can find his family.\n\nIn \"Dreamscaperers,\" the lake is seen at the beginning of the episode when the town is seen from above.\n\nIn \"Gideon Rises,\" the lake is seen in the multiple overhead scenes of the town."
+    },
+    {
+      "title": "History / Shorts",
+      "text": "In \"Tooth,\" Dipper and Mabel are boating on the lake at night, looking for the owner of a giant tooth they found. They later find the Island Head Beast.\n\nIt appears briefly during the intro to \"Mabel's Guide to Color.\" Mabel builds a sand sculpture of her name along the lake's sandy shores."
+    },
+    {
+      "title": "History / Season 2",
+      "text": "In \"Scary-oke,\" the lake is briefly seen on a satellite view of the town.\n\nIn \"Sock Opera,\" the lake appears in Bill Cipher's flashback where Dipper gave Mabel the Gravity Falls Pool megaphone so she could help Mermando. Bill pointed out that while Dipper sacrificed his job at the pool, Mabel never seemed to return the favor.\n\nIn \"Society of the Blind Eye,\" a flashback shows residents of Gravity Falls seeing a giant eyeball in the lake, and their memories of this are erased by the Blind Eye Society.\n\nIn \"Not What He Seems,\" the lake is briefly seen when the Universe portal creates a gravity anomaly. A boat is shown being lifted out of the water.\n\nIn \"Weirdmageddon 3: Take Back The Falls\" a photo from the episode \"The Legend of the Gobblewonker\" is shown in Mabel's photo album while she tries to bring Stan's memories back."
+    },
+    {
+      "title": "Residents",
+      "text": "ru:Озеро Гравити Фолз"
+    }
+  ]
+}

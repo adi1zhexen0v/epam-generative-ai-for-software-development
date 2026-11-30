@@ -1,0 +1,60 @@
+{
+  "id": "gobblewonker",
+  "type": "creature",
+  "title": "Gobblewonker",
+  "url": "https://gravityfalls.fandom.com/wiki/Gobblewonker",
+  "revision_id": 614731,
+  "revision_timestamp": "2026-10-22T19:06:16Z",
+  "appearances": [
+    {
+      "episode_id": "s01e02",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e07",
+      "kind": "mentioned"
+    }
+  ],
+  "infobox": {
+    "first": "The Legend of the Gobblewonker",
+    "last": "Weirdmageddon 3: Take Back The Falls",
+    "inspiration": "Loch Ness Monster, Ogopogo",
+    "species": "Lake monster",
+    "abilities": "Swimming",
+    "environment": "Lakes",
+    "home": "Lake Gravity Falls"
+  },
+  "links": [
+    "dipper_pines",
+    "lake_gravity_falls",
+    "mabel_pines",
+    "old_man_mcgucket",
+    "s01e02",
+    "s02e07",
+    "s02e20",
+    "soos_ramirez",
+    "stan_pines"
+  ],
+  "sections": [
+    {
+      "title": "Profile",
+      "text": "First: The Legend of the Gobblewonker\nLast: Weirdmageddon 3: Take Back The Falls\nInspiration: Loch Ness Monster, Ogopogo\nSpecies: Lake monster\nAbilities: Swimming\nEnvironment: Lakes\nHome: Lake Gravity Falls"
+    },
+    {
+      "title": "Introduction",
+      "text": "The Gravity Falls is a legendary lake monster that is thought to live at the bottom of Lake Gravity Falls. In the episode \"The Legend of the Gobblewonker\", Dipper, Mabel, and Soos embark on a mission to get proof of the legendary lake monster in order to win $1000 for the monster photo contest."
+    },
+    {
+      "title": "History",
+      "text": "The Gobblewonker is first seen when Grunkle Stan takes Dipper and Mabel to Gravity Falls Lake for some \"family bonding time\". Old Man McGucket runs into the pier, warning everyone that he's seen the Gravity Falls Gobblewonker, to which the gathered crowd reacts with skepticism since McGucket also says that he has \"proof this time\". After Dipper, Mabel and Soos are chased by the monster into a cave, where it crashes and short-circuits, they discover that the \"Gobblewonker\" they saw is actually a robot built by Old Man McGucket, who often creates extremely dangerous and destructive robots when he feels neglected or upset. The Gobblewonker robot in particular was due to being neglected and ignored by his son. However, it is revealed that the lake does house a real Gobblewonker, which is shown swallowing Dipper's dropped camera while swimming at the bottom of the lake at the end of the episode.\n\nIn \"Society of the Blind Eye,\" when the memories removed from McGucket are played back, the recording of \"day 273\" of the memory gun experiment features him saying that he saw \"something big\" at the lake. It's likely that he saw the real Gobblewonker, which explains the resemblance between the monster and the robot replica that the old man created years later."
+    },
+    {
+      "title": "Appearance",
+      "text": "The Gobblewonker has a long neck and green, scaly skin. Its eyes are dark green and its lower jaw overlaps its upper jaw. It has two tusks along with other sharp teeth, and its head has two fish hooks stuck on it: one on its nostril and one just above its eye. It has short legs with webbed feet, and its tail has a fin. It has a long mane that runs all the way down its back."
+    },
+    {
+      "title": "Trivia",
+      "text": "- The Gobblewonker is based on the many legendary lake monsters often reported by eyewitnesses in several countries but never proven, such as the Loch Ness Monster and the Ogopogo.\n- In a deleted scene of \"Weirdmageddon 3: Take Back The Falls\", the real Gobblewonker briefly appears behind Dipper while he is skipping stones.\n- The sounds that the Gobblewonker robot makes are the same as the Tyrannosaurus Rex from Jurassic Park."
+    }
+  ]
+}

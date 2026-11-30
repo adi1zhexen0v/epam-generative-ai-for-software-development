@@ -1,0 +1,94 @@
+{
+  "id": "time_tape",
+  "type": "artifact",
+  "title": "Time tape",
+  "url": "https://gravityfalls.fandom.com/wiki/Time_tape",
+  "revision_id": 601705,
+  "revision_timestamp": "2024-12-24T18:09:04Z",
+  "appearances": [
+    {
+      "episode_id": "s01e01",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e02",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e03",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e09",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e20",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e04",
+      "kind": "flashback"
+    },
+    {
+      "episode_id": "s02e08",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e17",
+      "kind": "appears"
+    }
+  ],
+  "infobox": {
+    "type": "Futuristic time travel device",
+    "first": "Tourist Trapped",
+    "last": "Dipper and Mabel vs. the Future",
+    "times": "8"
+  },
+  "links": [
+    "bill_cipher",
+    "blendin_blandin",
+    "dipper_pines",
+    "gideon_gleeful",
+    "mabel_pines",
+    "pacifica_northwest",
+    "robbie_valentino",
+    "s01e01",
+    "s01e02",
+    "s01e03",
+    "s01e09",
+    "s01e20",
+    "s02e04",
+    "s02e08",
+    "s02e17",
+    "time_baby",
+    "waddles",
+    "wendy_corduroy"
+  ],
+  "sections": [
+    {
+      "title": "Profile",
+      "text": "Type: Futuristic time travel device\nFirst: Tourist Trapped\nLast: Dipper and Mabel vs. the Future\nTimes: 8"
+    },
+    {
+      "title": "Introduction",
+      "text": "The Time tape is a device made of future technology. It is a technological tape measure that allows its users to travel back and forward in time and space."
+    },
+    {
+      "title": "History / Season 1",
+      "text": "Blendin Blandin uses this time tape to travel to the events of \"Tourist Trapped,\" \"The Legend of the Gobblewonker,\" and \"Headhunters,\" in order to retrieve time anomalies left by Dipper and Mabel, though it is only seen briefly on Blendin's belt in \"Tourist Trapped\" and \"The Legend of the Gobblewonker\" respectively.\n\nIn \"The Time Traveler's Pig,\" after Robbie puts ice on the black eye Dipper accidentally gave Wendy, he uses this as an opportunity to ask Wendy out on a date. Dipper then seeks out a way to do the moment over and avoid hitting Wendy. He and Mabel confront Blendin Blandin, whom Dipper blames for the incident, as the two bumped into each other when Dipper was trying to bring Wendy some ice, and learn that Blendin has just the device Dipper seeks. They steal the time machine and travel back to earlier that day, Dipper so he can fix his error and Mabel so she can relive winning Waddles, and do so again each time Dipper messes up the throw. While Mabel helps Dipper carry out his complicated throw, Pacifica wins Waddles instead, which causes Mabel to panic and ask to go back in time again.\n\nDipper denies his sister her request, and the two fight for control of the device, traveling the various moments of history, including pioneer times, the distant future, etc. Once they return to the present in which Dipper has avoided hitting Wendy and Mabel lacks Waddles, the twins continue to fight for a bit before Mabel goes into a depression which, as shown in Dipper's travel to the future, she does not apparently recover from. Not wanting to see his sister heartbroken, Dipper goes back to the day of the Mystery Fair so Mabel can win her pig, sacrificing Wendy's affections in the process. Mabel thanks him profusely, and the twins and their new pet are met by Blendin, who is angry due to Dipper and Mabel stealing his time machine. At that moment, the Time Paradox Avoidance Enforcement Squadron arrives to arrest Blendin, who is charged with Dipper's and Mabel's violation of the Time Traveler's Code of Conduct. Blendin tries to explain as agents Lolph and Dundgren take him away, but they do not believe him (most likely because he said that Waddles was the twins' leader). Back in the future, the Time Baby sends Blendin back to fix the anomalies.\n\nFar after its use in \"The Time Traveler's Pig,\" Blendin Blandin uses the device to travel to the events that transpired after Gideon's robot crashes in \"Gideon Rises.\""
+    },
+    {
+      "title": "History / Season 2",
+      "text": "In \"Sock Opera,\" Bill Cipher shows Dipper a flashback of when he used the tape measure in \"The Time Traveler's Pig\" to get Mabel Waddles back. Bill pointed out that while Dipper sacrificed preventing Robbie from asking Wendy out, Mabel didn't seem to do anything to thank him for that; in Bill's manipulation, he left out the fact that afterwards, Mabel made Waddles chase after Robbie that day.\n\nIn \"Blendin's Game,\" the twins take Dundgren's time tape when fleeing from Blendin and accidentally travel back 10 years into the past. They end up breaking it, but Dipper fixes it by taking it to the past Mystery Shack, where Mabel encounters a young Soos. It's unknown what happened to this time tape.\n\nIn \"Dipper and Mabel vs. the Future,\" Blendin is carrying the device when he appears before Mabel while possessed by Bill."
+    },
+    {
+      "title": "History / Lost Legends",
+      "text": "At the \"Table of Contents\" page, Shmebulock is shown to have a time tape."
+    },
+    {
+      "title": "Operation",
+      "text": "The user selects an amount of time indicated on the tape and releases it into the main body, then presses a button to go either back or forward the selected amount of time. In a flash of light, the individual goes to their desired time. If multiple people wish to travel together, they can either all touch the time machine or be in contact with the person operating the device, however using it multiple times makes it overheat. Use of the device can also set fire to the user's clothing from time to time.\n\nAfter the device is used the user is presumably shielded or made aware of timeline changes, given that Mabel was able to know that Dipper changed the timeline for her to win Waddles despite living in an alternate timeline where she did not win Waddles."
+    }
+  ]
+}

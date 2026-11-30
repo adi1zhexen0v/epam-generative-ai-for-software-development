@@ -1,0 +1,270 @@
+{
+  "id": "mystery_shack",
+  "type": "location",
+  "title": "Mystery Shack",
+  "url": "https://gravityfalls.fandom.com/wiki/Mystery_Shack",
+  "revision_id": 614835,
+  "revision_timestamp": "2026-11-09T08:11:11Z",
+  "appearances": [
+    {
+      "episode_id": "s01e01",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e02",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e03",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e04",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e05",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e06",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e07",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e08",
+      "kind": "mentioned"
+    },
+    {
+      "episode_id": "s01e09",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e10",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e11",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e12",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e13",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e14",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e15",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e16",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e17",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e18",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e19",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s01e20",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e01",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e02",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e03",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e04",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e05",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e06",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e07",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e08",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e09",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e10",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e11",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e12",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e13",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e14",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e15",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e16",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e17",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e18",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e19",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e20",
+      "kind": "appears"
+    }
+  ],
+  "infobox": {
+    "type": "Tourist trap/Public residence",
+    "owner": "Ford Pines (formerly, prior to events of show), Stan Pines (formerly), Gideon Gleeful (briefly), Soos Ramirez (currently)",
+    "employees": "Wendy Corduroy (status unknown), Melody, Dipper Pines (formerly), Mabel Pines (formerly), Edwin Durland (formerly), Soos Ramirez (formerly)",
+    "address": "618 Gopher Road, Gravity Falls, Oregon",
+    "first": "Tourist Trapped",
+    "last": "Weirdmageddon 3: Take Back The Falls",
+    "times": "40"
+  },
+  "links": [
+    "bill_cipher",
+    "bud_gleeful",
+    "candy_chiu",
+    "deputy_durland",
+    "dipper_pines",
+    "ford_pines",
+    "gideon_gleeful",
+    "gravity_falls_oregon",
+    "journal_1",
+    "journal_3",
+    "mabel_pines",
+    "old_man_mcgucket",
+    "s01e01",
+    "s01e03",
+    "s01e07",
+    "s01e08",
+    "s01e11",
+    "s01e14",
+    "s01e17",
+    "s01e19",
+    "s01e20",
+    "s02e01",
+    "s02e02",
+    "s02e11",
+    "s02e12",
+    "s02e13",
+    "s02e15",
+    "s02e16",
+    "s02e19",
+    "s02e20",
+    "soos_ramirez",
+    "stan_pines",
+    "the_undead",
+    "wax_figures",
+    "wendy_corduroy"
+  ],
+  "sections": [
+    {
+      "title": "Profile",
+      "text": "Type: Tourist trap/Public residence\nOwner: Ford Pines (formerly, prior to events of show), Stan Pines (formerly), Gideon Gleeful (briefly), Soos Ramirez (currently)\nEmployees: Wendy Corduroy (status unknown), Melody, Dipper Pines (formerly), Mabel Pines (formerly), Edwin Durland (formerly), Soos Ramirez (formerly)\nAddress: 618 Gopher Road, Gravity Falls, Oregon\nFirst: Tourist Trapped\nLast: Weirdmageddon 3: Take Back The Falls\nTimes: 40"
+    },
+    {
+      "title": "Introduction",
+      "text": "The Mystery Shack, briefly named Murder Hut, is a house and tourist trap located in Gravity Falls, Oregon. It was formerly owned by Ford Pines, who initially built it as his main base of research and residence. After his disappearance, his twin brother Stan Pines took over the house and transformed it into a tourist trap. It is the main residence for Dipper and Mabel throughout the series, and after the summer, Soos Ramirez took over the Shack when the Stan brothers set off for their voyage. The Shack's full address is 618 Gopher Road, Gravity Falls, Oregon. Occupying at least 3 square miles (7.77 sq km), it has two upper stories and three basement levels."
+    },
+    {
+      "title": "History",
+      "text": "The shack was originally the home of Ford Pines, during his studies of Gravity Falls. The estate was bought from \"Northwest Realty\" at a low price, and the shack was built by a young Manly Dan. Through Ford's investigation of the Great Flood of 1863, he learnt that the land the Shack was built on was a mass grave of victims from the Flood. After his disappearance, his brother, Stan Pines, began to inhabit the shack in order to rescue his brother. As a business, the Mystery Shack, originally \"The Murder Hut\", was first created by Stan Pines, in an attempt to raise money to pay his brother's mortgage. He started the business by faking his identity, pretending to be his brother, Ford. Tourists decided to visit the shack to see what was inside the mysterious man's home. His first tour was successful and fulfilled Stan's goal of raising money for the rent.\n\nStan has lived in the Mystery Shack for decades, and at some point, he added a museum to it after people showed their interest in knowing what was inside. For some time, one of the most lucrative exhibits was the Wax Museum of Mystery, though Stan closed it after tourists stopped coming to see all of it. There was also a costume store near the site fifteen years ago. At some point Stan hired a teenage Durland as handyman but later fired him and replaced him with Soos Ramirez 10 years ago. Stan runs and resides at the Shack, and Dipper and Mabel Pines spent their first summer away from home there as of 2012. The Pines, Wendy Corduroy, and Soos Ramirez make up the staff.\n\nIn \"Dreamscaperers,\" Gideon Gleeful has his father partially demolish the Shack with a wrecking ball after he successfully steals the deed to the building. Gideon had made plans to build an amusement park called \"Gideon Land\" over the property in \"Gideon Rises.\" The Shack was quickly rebuilt soon after Gideon was arrested.\n\nIn \"Scary-oke,\" the shack was wrecked again by a zombie attack but it was fixed soon after. Stan claimed it was a \"big woodpecker\" when a construction worker asked.\n\nIn \"Not What He Seems,\" the Shack suffers extensive damage due to the gravity anomalies caused by the Universe portal.\n\nBy the events of \"Dungeons, Dungeons, and More Dungeons,\" the Shack has been temporarily closed for repairs. Later in the episode, a wall is destroyed by Probabilitor's \"math ray\" which pushes back construction even more.\n\nDuring the events of \"The Last Mabelcorn,\" the Mystery Shack is shown to have been fully repaired. Ford is shown to possess the Mystery Shack's architectural plans. Dipper and Ford managed to create an invisible Bill-proof shield around it to prevent anyone within the Mystery Shack from being manipulated by Bill Cipher.\n\nIn \"Roadside Attraction,\" when the Pines family, Grenda and Candy return to the Shack, they witness it being vandalized by the victims of Stan's pranks. Despite those pranks being out of revenge.\n\nIn \"Weirdmageddon 2: Escape From Reality,\" it is revealed that Stan, as well as a number of people and creatures, have taken refuge within the Shack due to its protection from Bill.\n\nIn \"Weirdmageddon 3: Take Back The Falls,\" the survivors inside the Shack use one of McGucket's plans to turn it into a mech to rescue Ford.\n\nIn \"Weirdmageddon 4: Somewhere In The Woods,\" at Dipper and Mabel's birthday party, Stan reveals that he and Ford are going to go sailing around the world and planned to shut the Mystery Shack down permanently, a decision which greatly upset Soos. After Soos' sentimental words, Stan decided to name Soos the new owner. The S that fell also got fixed, and (possibly) never fell after Soos became the new owner."
+    },
+    {
+      "title": "Architecture / General layout",
+      "text": "The Shack is intended to be an \"ever changing, inconsistent, labyrinthine location.\" It does have a loose layout that was developed while the show went on, but ultimately, it's meant to feel \"mysterious and magical.\""
+    },
+    {
+      "title": "Architecture / Exterior",
+      "text": "The Mystery Shack has no less than four exits. The main entrance, the porch entrance, a small door which leads directly to the floor room, and the gift shop door. There's also a cellar door under the gift shop window. One side of the sloping roof has the Mystery Shack name (The \"S\" in \"Shack\" having been knocked off by Wax Sherlock Holmes during his fight with Dipper in \"Headhunters\"), and the other has a small platform with a cooler that Wendy often hangs out on. The roof with the \"GIFT\" sign also has a weather vane that has the letters W, H, A, and T, along with a question mark, instead of the usual W, S, N, and E (respectively, assuming the 'W' stands for West).\n\nDuring the Weirdmageddon parts 1, 2, and 3, the W, H, A, and T in the opening theme are replaced with a B, I, L, and another L, to signify Bill Cipher's reign over Gravity Falls."
+    },
+    {
+      "title": "Architecture / Interior",
+      "text": "There are at least three floors that we know of:"
+    },
+    {
+      "title": "Architecture / First Floor",
+      "text": "The first floor has two levels, one where most of the rooms are located and a slightly lower level for the floor room.\n- Museum - The main exhibition is located here, showcasing oddities including the Sascrotch, the pterosaur, and jackalopes. Originally Ford's \"inventing room\".\n- Gift shop - Mystery Shack merchandise is found here. It is normally where Wendy works behind the counter. This room has five exits. One is the main exit of the shop. The second is a curtained doorway to the museum. A third door leads to the living room (\"Employees Only\"). The fourth is a ladder that goes up to the roof. And the last is a mysterious entrance behind the vending machine which Stan entered during \"Tourist Trapped\" and \"Gideon Rises\".\n- Living room - This is where the Pines often watch TV. Some features include: a table; a large cabinet with two shrunken heads on top of a fish tank; a large yellow chair; a glass light over the chair, and behind it a bag full of money; and a dinosaur skull. There are two exits that we know of. One leads to the gift shop, and the second is a doorway to the staircase entryway. Stan also mentions a trapdoor while pawing at the stone wall when trying to escape who he at first believed to be a tax collector. Originally Ford's \"thinking parlor\", as revealed in Journal 3.\n- Stan's office - Where Stan keeps a \"Miser and Son\" safe and the Mystery Shack deed, and the Cloning copy machine. The office is located next to the living room, as revealed in \"Dreamscaperers,\" when Gideon blew up the safe which blew out a hole in the wall between these two rooms.\n- Staircase entryway - It is a relatively small entryway which features a stuffed \"dodo\" perched on a table and a ball hanging in a net from the ceiling. This room has four exits besides the staircase that leads upstairs. First is the exit to the back porch. The second is a door that leads to a hallway past the stairs. The third is the doorway to the living room. And the fourth is a doorway to the kitchen directly in front of the stairs.\n- Kitchen - It features the kitchen table; a wide window; a refrigerator with a stuffed wolf head sitting on it; a very old fashioned stove whose smoke pipe can be seen going through the roof from the outside; and a dead or stuffed possum. There is one exit that leads to the staircase entryway.\n- Hallway - The hallway connects the floor room to the staircase entryway. There's also another door that leads to the bathroom, and another that leads to the storage room.\n- Bathroom - The bathroom has a small window; a bathtub; toilet; sink; cabinet; and a single light bulb. The tub is propped up by a stack of bricks on one side to keep level.\n- Break room - It is just a door that opens to a system of pipes that Soos was using as a \"break room.\" Dipper donates his newly found secret hidden room to Soos after realizing he'd rather keep sharing a room with Mabel.\n- Storage room - Originally wallpapered over after Stan put the wax figures in it. There's a window where Wax Abraham Lincoln stood under and then melted under the sunlight.\n- Parlor - It has a window and a fireplace. It is the location of Wax Stan's memorial, and where he was made by Mabel.\n- Floor room - Mostly multipurpose, it's been converted to a dance floor and a hall of mirrors. There is also a bell rope that goes through the ceiling into the attic. This room has, at least, two exits, one small door leading directly outside and another above a short set of stairs that leads to the hallway. There is another door, but where or what it leads to is unknown.\n- Ford's room - Ford Pines' old room whose entrance was found by Soos behind a large shelf. This is where the Electron Carpet was originally discovered by Dipper and Mabel. The calendar there implies the last time anyone entered was July 4, 1982. Interestingly, old glasses are found on a cupboard in the room. The room also has an attached bathroom and a single stained glass window. There is also a portrait of a woman hanging on one of the walls, couches, a large tri-fold mirror, a closed off fireplace, a catalog cabinet, an old trophy, and several clocks. The door to the room itself is also intricately designed in the European style. It also has a sloping ceiling."
+    },
+    {
+      "title": "Architecture / Second Floor",
+      "text": "- Attic floor - A spacious room where the staircase leads. It has a large stained-glass window, designed with the commonly seen Eye of Providence, and a plush red window seat. The window overlooks the back porch.\n- Mabel and Dipper's bedroom - It features a triangular window that faces the same direction as the main entrance, multiple old arcade games, the bell rope that comes through the floor from the floor room, an alcove that has a fortune telling machine, as well as a coffin used as a TV table, and a small area with a second window (stained glass). There are two closets, one next to the exit (which didn't appear until \"Little Dipper\") and one in the alcove, where the Dipper clones shut in \"Dipper Classic.\"\n- Stan's bedroomLocation of his room is stated as the attic. - This is where Stan sleeps. It features a painting of dogs playing poker over his bed. Also, by the bed is an end table where Stan keeps his dentures before he goes to sleep."
+    },
+    {
+      "title": "Architecture / Underground",
+      "text": "- Underground laboratory - It is accessed via a passageway behind the vending machine in the gift shop. It contains a number of electronic devices and computers, as well as a desk with several books that Stan keeps a copy of Journal 1 in between. Beyond the desk is a large room containing the Universe portal, which is activated by using all three journals. There is a symbol on the console to run the portal from which Stan got his burn scar.\n\n- Ford's private study - On the floor above the laboratory and accessed by the elevator. Ford keeps his \"most secret knowledge\" here. It has many covered paintings and sculptures of Bill Cipher from the time they were partners. It was seen briefly in \"A Tale of Two Stans\" and apparently is the room where he created the journals. At one end is a large computer and Project Mentem.\n\n- Elevator - The elevator is the only way to reach laboratory and Ford's private study. It has 3 floors that it stops at. The first floor is the floor that includes doorway behind the vending machine and the entire shack. The second floor includes Ford's private study. The third floor consists only of the underground laboratory.\n- Secret stairs - The secret stairs is the hallway behind the vending machine. If you go down the stairs, you are at the elevator. There are 2 exits; the vending machine into the gift shop, or the elevator to Ford's private study, and the underground laboratory."
+    },
+    {
+      "title": "Architecture / Unknown locations",
+      "text": "- Boiler room - It features a mattress, television, game system, bookshelf, dartboard, basketball hoop over a trashcan, and the Tumbleweed Terror pinball machine. It was shown in Soos's story in the episode \"Bottomless Pit!\""
+    },
+    {
+      "title": "Rivals",
+      "text": "- Tent of Telepathy\n- Mystery Mountain"
+    },
+    {
+      "title": "Trivia",
+      "text": "- The Mystery Shack was inspired by a combination of tourist traps and the attic of a \"big old victorian-style house\" next to Alex Hirsch's school that was used for an after-school program for kids who had to wait for their parents to pick them up. He and Ariel had to spend a lot of time there as kids.\n- Since \"Headhunters,\" the \"S\" in \"Shack\" hangs off, spelling \"Mystery Hack,\" which is a joke referring to the fact that every exhibition at the Shack is a hoax.\n- Soos is the \"Employee of the Month\" as shown in \"Double Dipper.\" But as shown in \"A Tale of Two Stans,\" Stan is the \"Employee of the Month\" in the past due to him working alone in his flashback, but now Soos is the \"Employee of the Year.\"\n- The Mystery Shack's address is 618, a reference to June 18, the birthday of Alex Hirsch and Ariel Hirsch.\n- The television's brand is \"Worrel,\" named after production artist Ian Worrel.\n- One of the tiles on the wall of the living room opens a trapdoor if you push it.\n- Stan hides his arrest warrants under the carpet in the gift shop.\n- According to the Mystery Shack Mystery game on the official site, Mabel's bed smells like peach lip gloss and graham crackers.\n- A real life counterpart of the decorative stained glass lamp that hangs behind the living room couch hangs in Alex Hirsch's office.\n- Stan traded beads and jackalope pelts to get the totem pole in front of the shack.\n- The letter \"H\" appears in various locations throughout the Mystery Shack. The \"H\" is for Hirsch.\n- While called a shack, the Mystery Shack more closely fits the definition of a cabin.\n- There is a mysterious handprint on the side of the wall in the stairway leading to the basement.\n- As revealed in \"A Tale of Two Stans,\" the Mystery Shack was originally named the Murder Hut.\n- There are tablets with runic letters inscribed on them. The runic tablets (see list of items in the Mystery Shack) includes the runes (top to bottom, left to right): unknown, odal, madr, (variation of) Sigrune, and logr.\n- - All of these runes, except for the one that is a backwards N (a variation of Sigrune) are all from Elder Futhark.\n- - Unknown Rune: The name is not known anymore, but the symbol likely means giant or titan.\n- - Madr: The symbol means man.\n- - Unnamed variation of Sigrune: This symbol is the victory rune. It is the only rune on the tablet to not originate from Elder Futhark.\n- - Odal: This symbol means real estate or non-movable property. It is the last symbol in the futhark.\n- - Logr: This symbol is probably the rune \"logr\", but is no longer known to be fully true. This rune either means onion, or water, stream or sea.\n- With the exception of \"Irrational Treasure\" and \"Tooth,\" the Mystery Shack has been physically in every single episode and cartoon short for the show.\n- The letters of the question mark weather vane often spell \"WHAT\" for the spectator, with W and H at the left side, and A and T at the right side. For this to be possible, the letters H and A switch positions, depending on whether the shot shows the vane from above or below.\n\n- The Curiosity Hut, a location from Gravity Falls''' storyboard artist Matt Braly's Disney Channel show Amphibia'', is a direct homage to the Mystery Shack, hinted by Braly and Hirsch to be a Mystery Shack from another dimension."
+    },
+    {
+      "title": "Trivia / Continuity errors",
+      "text": "- In the last scene of the first episode, Stan goes through the main entrance to get directly into the Gift Shop.\n- Although there's a chimney stack going through Dipper's side of the attic, logically there's no chimney on the right side of the roof, near the front of the Mystery Shack. However, there is a chimney leading from the kitchen, possibly attached to the wood burning stove.\n- Nearly every episode has the same error concerning the staircase entryway, in that several reoccurring backgrounds have the stairs flat against the wall without any space for the door that's past it.\n- The back door has been seen with hinges on both the right and left sides.\n- In when Soos runs out the back door in \"Dipper Vs. Manliness\", the door is depicted as a swinging door, as opposed to other episodes like \"Dreamscaperers\" and \"Northwest Mansion Mystery\" where the door is shown to close from the inside.\n- In \"Double Dipper,\" the layout of the dance floor room is inconsistent with the rest of the Mystery Shack. Based on how the ticket table is by the door on the backside of the Shack, the small stairway leading to the hallway should be on the opposite side of the dance floor. But from its shown position, it technically would lead to the museum.\n- The stairs are supposed to face the kitchen's entryway, but in every shot from the inside of the kitchen, the stairs are facing sideways. This was finally changed in \"Boyz Crazy.\"\n- In \"Sock Opera,\" Bipper and Dipper's ghost are in the attic with their back to the window that faces the back porch and the staircase to their left. When Dipper flies through the floor, the living room couch is behind him, when it should be to his left, with the back door behind him.\n\n- Though the appearance of the Mystery Shack Gift Shop remains the same throughout the series, the placement of the curtained doorway to the museum doesn't make any sense, as it leads to the opposite side of the Mystery Shack, meaning that there would be no direct route to get to the museum to the gift shop without walking through the private areas of the shack or coming in the gift shop's main door. A more logical location for it would be inbetween the door to the living room and the vending machine.\n- Every time the Mystery Shack has been destroyed in the events of the show, it's always somehow restored to exactly as it was before, including the worn down elements."
+    }
+  ]
+}

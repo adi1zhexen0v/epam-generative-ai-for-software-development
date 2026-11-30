@@ -17,3 +17,5 @@ build/
 .idea/
 .DS_Store
 */*.txt
+*/**/*.md
+!**/README.md

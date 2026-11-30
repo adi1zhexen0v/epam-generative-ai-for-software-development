@@ -1,0 +1,79 @@
+{
+  "id": "unicorns",
+  "type": "creature",
+  "title": "Unicorns",
+  "url": "https://gravityfalls.fandom.com/wiki/Unicorns",
+  "revision_id": 606507,
+  "revision_timestamp": "2025-07-27T23:00:54Z",
+  "appearances": [
+    {
+      "episode_id": "s02e06",
+      "kind": "likeness"
+    },
+    {
+      "episode_id": "s02e11",
+      "kind": "pictured"
+    },
+    {
+      "episode_id": "s02e13",
+      "kind": "pictured"
+    },
+    {
+      "episode_id": "s02e15",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e19",
+      "kind": "appears"
+    },
+    {
+      "episode_id": "s02e20",
+      "kind": "appears"
+    }
+  ],
+  "infobox": {
+    "first": "Little Gift Shop of Horrors (likeness)",
+    "last": "Weirdmageddon 3: Take Back The Falls (no lines)",
+    "voice": "Sam Marin (Celestabellebethabelle), Alex Hirsch (Pink Unicorn)",
+    "abilities": "Glowing horns, Play rave music, Point to the nearest rainbow, Telepathic speaking",
+    "weaknesses": "Fairy dust",
+    "environment": "Forest",
+    "home": "Realm of the Unicorns",
+    "enemies": "Mabel Pines, Wendy Corduroy, Grenda Grendinator, Candy Chiu",
+    "dislikes": "Humans",
+    "quote": "\"We're jerks, okay? We have more hair than we know what to do with, and we keep it to ourselves just to tick humans off.\" –Celestabellebethabelle"
+  },
+  "links": [
+    "bill_cipher",
+    "candy_chiu",
+    "ford_pines",
+    "grenda_grendinator",
+    "mabel_pines",
+    "s02e06",
+    "s02e15",
+    "s02e20",
+    "wendy_corduroy"
+  ],
+  "sections": [
+    {
+      "title": "Profile",
+      "text": "First: Little Gift Shop of Horrors (likeness)\nLast: Weirdmageddon 3: Take Back The Falls (no lines)\nVoice: Sam Marin (Celestabellebethabelle), Alex Hirsch (Pink Unicorn)\nAbilities: Glowing horns, Play rave music, Point to the nearest rainbow, Telepathic speaking\nWeaknesses: Fairy dust\nEnvironment: Forest\nHome: Realm of the Unicorns\nEnemies: Mabel Pines, Wendy Corduroy, Grenda Grendinator, Candy Chiu\nDislikes: Humans\nQuote: \"We're jerks, okay? We have more hair than we know what to do with, and we keep it to ourselves just to tick humans off.\" –Celestabellebethabelle"
+    },
+    {
+      "title": "Introduction",
+      "text": "Unicorns are mythological creatures who make their first physical appearance in \"The Last Mabelcorn.\""
+    },
+    {
+      "title": "Appearance",
+      "text": "Unicorns are composed of various bright and vivid colors, with their manes usually composed of differing shades of their main color, with some exceptions where their manes are rainbow-colored. Unlike horses, they have long tails that resemble mules' and white spiral horns protruding from their foreheads, which glow with a different color for each unicorn whenever they talk or play rave music.\n\nTheir tears and blood are liquid rainbows, which can kill plant-life. In \"Weirdmageddon 3: Take Back The Falls\", a red unicorn is seen partially frozen to stone by Eye-Bats, indicating that some non-human creatures have also been captured by Bill Cipher's gang."
+    },
+    {
+      "title": "Behavior",
+      "text": "Externally, unicorns appear to be majestic beings who are said to be \"pure of heart.\" However, during \"The Last Mabelcorn,\" it is shown that unicorns are actually rude and aloof, with Ford claiming that dealing with unicorns is actually very frustrating. They have been known to lie to humans, claiming that the human is not \"pure of heart,\" in an attempt to get them to leave. They are also extremely selfish and refuse to share their belongings (especially their hair) with humans. They seem to dislike the presence of humans in general, as they make repeated attempts to get them to leave and act hostile towards them. They can also be violent when angered and are not adverse to fighting others. however, if they have met their match, they are more than willing to give up their valuables, just to make them leave."
+    },
+    {
+      "title": "Horns",
+      "text": "In \"The Last Mabelcorn,\" Celestabellebethabelle claims that a unicorn's horn can see deep into a person's soul and see if they are pure of heart or not. She repeatedly tells Mabel that she is not pure of heart; therefore, she cannot have a lock of her hair. Later on in the episode, other unicorns appear and reveal the actual purpose of their horns: to point to the nearest rainbow and play rave music (with flashing neon lights)."
+    }
+  ]
+}
