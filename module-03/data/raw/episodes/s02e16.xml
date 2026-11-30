@@ -1,0 +1,217 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Roadside Attraction</title>
+    <ns>0</ns>
+    <id>129192</id>
+    <revision>
+      <id>611857</id>
+      <parentid>611513</parentid>
+      <timestamp>2026-07-22T05:17:16Z</timestamp>
+      <contributor>
+        <username>Ryan2TheF892</username>
+        <id>37965616</id>
+      </contributor>
+      <comment>Updating info.</comment>
+      <origin>611857</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="17365" sha1="kbnzc9cg16a1zk5bek57bcscb1xm3jx" xml:space="preserve">{{Episode
+|season        = 2
+|number        = 16
+|image         = S2e16 Happy to be back.png
+|code          = 618G-217
+|story         = 
+|written       = [[Jeff Rowe]]&lt;br/&gt;[[Josh Weinstein]]&lt;br/&gt;[[Alex Hirsch]]
+|storyboards   = [[Emmy Cicierega]]&lt;br/&gt;[[Alonso Ramirez Ramos]]&lt;br/&gt;[[Vaughn Tada]]
+|directed      = [[Sunil Hall]]
+|aired         = September 21, 2015&lt;ref name="ABCpress"&gt;{{cite web|url=http://www.disneyabcpress.com/disneyxd/#|title=September 2015 Programming Highlights|accessdate=August 28, 2015|date=August 28, 2015|publisher=Disney–ABC Television Group|archiveurl=https://web.archive.org/web/20150828171241/http://www.disneyabcpress.com/disneyxd/|archivedate=August 28, 2015}}&lt;/ref&gt; (Disney XD)&lt;br/&gt;January 29, 2016 (Disney Channel)
+|ratings       = 0.9&lt;ref name="ratings"&gt;{{cite web|url=http://www.showbuzzdaily.com/articles/showbuzzdailys-top-100-monday-cable-originals-9-21-2015.html|title=SHOWBUZZDAILY’s Top 100 Monday Cable Originals (&amp; Network Update): 9.21.2015|accessdate=September 22, 2015|author=Metcalf, Mitch|date=September 21, 2015}}&lt;/ref&gt;
+|international = September 26, 2015 (Canada)&lt;br/&gt;October 8, 2015 (UK &amp; Ireland)&lt;br/&gt;October 15, 2015 (Russia)&lt;br/&gt;October 22, 2015 (Brazil)&lt;br/&gt;October 30, 2015 (Germany)&lt;br/&gt;November 7, 2015 (Switzerland)&lt;br/&gt;November 20, 2015 (Israel)&lt;br/&gt;March 7, 2016 (Japan)&lt;br/&gt;March 26, 2016 (Indonesia)&lt;br/&gt;March 26, 2016 (Philippines)&lt;br/&gt;April 10, 2016 (Spain)&lt;br/&gt;May 5, 2016 (Turkey)
+|previous      = [[The Last Mabelcorn]]
+|next          = [[Dipper and Mabel vs. the Future]]
+}}
+{{Transcript}}
+"'''Roadside Attraction'''"&lt;ref name="ABCpress"/&gt; is the 16th episode of the [[Season 2|second season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]'' and the 36th episode overall. It premiered on September 21, 2015 on Disney XD.&lt;ref name="ABCpress"/&gt;
+
+==Official overview==
+&lt;!--PLEASE READ: Overviews are taken verbatim from Disney Channel press releases. Please do not edit this.--&gt;
+[[Stan Pines|Grunkle Stan]] takes the kids with him on a road-trip to sabotage all the other [[Redwood Highway|tourist traps]] in Oregon.&lt;ref name="ABCpress" /&gt;
+&lt;!--Please do not edit this.--&gt;
+
+==Synopsis==
+[[File:S2e16 the ultimate roadtrip experience.png|thumb|left|Stan annouces that they are going on a road trip.]]
+
+The episode begins with everyone packing up their belongings into Stan's [[Stan's RV|RV]]. Stan announces that the crew of the [[Mystery Shack]] is going on a road trip across Oregon to visit all of the other tourist traps that are there. Every year, they all prank him, and this year, Stan's making sure he gets his revenge. Stan, [[Dipper Pines|Dipper]], [[Mabel Pines|Mabel]], [[Soos Ramirez|Soos]], [[Candy Chiu|Candy]], and [[Grenda Grendinator|Grenda]] are all heading on the trip.
+
+Mabel has packed everything, including a box belonging to Dipper labeled: "DO NOT TOUCH." Mabel drops it and the contents spill out onto the ground, revealing numerous photos of [[Wendy Corduroy|Wendy]], and the paper he had written about her in "[[Into the Bunker]]". Dipper scoops them up while Mabel and Soos tell him that he should really get over Wendy and that this road trip is a good chance to move on and meet other people. After drawing inspiration from a picture on a brochure, Dipper becomes enthusiastic, and they set off.
+
+[[File:S2e16 fail.png|thumb|Dipper's first attempt to get over Wendy by talking to other girls fails.]]
+
+Their first stop is [[Granny Sweetkin]]'s [[Granny Sweetkin's Yarnball|Yarnball]], its attractions include the world's biggest yarn ball, and the world's biggest knitting needles. Dipper tries to get over Wendy by talking to a [[Unnamed tourist|girl]]. However, he crumbles due to lack of confidence and is rejected. Dipper asks Stan for advice on girls, and gets told that the key is confidence and comedy. They unravel the ball of yarn by tying it to the RV, and leave while Granny Sweetkin launches a giant sewing needle at the back of the RV.
+
+Their second stop is [[Upside-Down Town]], and its attraction is a house that is upside-down, where one uses Velcro shoes to stick to the ceiling. Dipper tries out Stan's advice by talking to a girl name [[Emma Sue]] and receives her email address. Dipper's confidence is boosted and he greets Mabel, Grenda, and Candy, complimenting them while doing so and causing Candy to notice, happily, that he's "good different". Stan and Soos turn the attraction right-side up and leave in a hurry. [[Upside Down Town Boss|The boss]] yells "Stan Pines!", after a woman comments that his house was normal and lovely. Their third stop is Log Land. Stan releases a beaver to destroy it, as Dipper meets a [[Log Land girl|new girl]] and gets her phone number. Their fourth stop is the [[Corn Maze]]. Stan sabotages the maze by releasing corn weevils as Dipper meets [[Corn maze girl|another girl]]. Soos ends up getting stuck in the corn maze and is left behind.
+
+They stay overnight at Septic Ridge RV Park. In the hot tub, Stan tells Dipper some stories from his past (about him and girls). Dipper asks Stan if it is a good idea to lead the girls on, as he only wanted to move on from Wendy. Nearby, Mabel, Candy, and Grenda sit around a campfire eating marshmallows and playing Truth, Dare, or Don't. Mabel and Grenda learn that Candy now has feelings for Dipper, as Mabel devises a plan to get them together.
+
+[[File:S2e16 doomed.png|thumb|Candy asks Dipper out on a date.]]
+
+Their final stop is [[Mystery Mountain]]. On the way, Mabel and Grenda try to get Dipper and Candy together. Mabel tells Stan that she will get carsick at the back and she wants to sit at the front and Grenda questions if she can take two seats and Stan lets them, forcing Dipper and Candy to sit together in the back. Candy seizes the opportunity to ask Dipper out on a date when they get to the mountain. Afraid to hurt Candy's feelings, Dipper accepts.
+
+[[File:S2e16 new mummies daily.png|thumb|left|Dipper gets cornered by all the girls he was given numbers by on the trip.]]
+
+When Dipper questions Stan about his methods of getting girls at Mystery Mountain, Stan assures him that his methods are fine and demonstrates on a ticket booth worker named [[Darlene]]. They end up going out on a date at Widow's Peak. Dipper and Candy go to "Mummy Town, U.S.A", where Candy begins making advancements on Dipper. Suddenly, three of the girls that gave Dipper their phone numbers and email find him. They ask him to choose which one he likes, pressuring Dipper to confess that he didn't like any of them and that he was just trying to learn how to talk to girls. Angered, they all storm off, including Candy, leaving Dipper alone.
+
+[[File:S2e16 hot stuff.png|thumb|The spider woman traps Stan in her web.]]
+
+Meanwhile, Stan and Darlene are at a spider attraction, where Darlene reveals herself to be a spider-person and kidnaps Stan by trapping him in a web. Stan manages to radio Dipper and he alerts Mabel, Grenda, and Candy. When Darlene transforms into a full spider, she gets a drink to go with Stan. While she's away, Dipper, Mabel, Grenda, and Candy rescue Stan and run.
+
+[[File:S2e16 knock knock.jpg|thumb|left|After the kids rescue Stan, they all are pursued by Darlene.]]
+
+Unfortunately, the sky tram they ride is the slowest in the world, the Trambience, allowing her to catch up and cover the whole vehicle in spider silk. Candy, using the pamphlets she read in the RV, releases the Trambience. They fall down the mountain safely, as Darlene becomes trapped under the boot of a Paul Bunyan statue. Darlene attempts to trick Stan into releasing her, however, the kids stop him and they leave. In the RV, Dipper and Stan have a heart to heart about girls, as Dipper apologizes to Candy using a pamphlet he made. Candy then says that she lost interest in Dipper when she saw him run away from Darlene screaming, but they reconcile nevertheless. They return to the Mystery Shack, decimated by [[Corn costume guy|the owners]] of the previously pranked tourist attractions. They leave, and Dipper asks if they have to clean it up. Mabel responds that Soos can take care of it, before realizing that he is not with them.
+
+During the credits, Soos is standing in the center of the corn maze. He remembers when [[Abuelita]] told him that if he ever gets lost, he should stay exactly where he is, and does just that. He then remarks that he would make a great scarecrow.
+
+==Credits==
+*'''Written by:'''
+**[[Jeff Rowe]]
+**[[Josh Weinstein]]
+**[[Alex Hirsch]]
+*'''Directed by:'''
+**[[Sunil Hall]]
+*'''Storyboarded by:'''
+**[[Emmy Cicierega]]
+**[[Alonso Ramirez Ramos]]
+**[[Vaughn Tada]]
+*'''With the Voice Talents of'''
+**[[Kristen Schaal]] as [[Mabel Pines|Mabel]]
+**[[Jason Ritter]] as [[Dipper Pines|Dipper]]
+**[[Alex Hirsch]] as [[Stan Pines|Grunkle Stan]] and [[Soos Ramirez|Soos]]
+**[[Carl Faruolo]] as [[Grenda Grendinator|Grenda]]
+**[[Chelsea Peretti]] as [[Darlene]]
+**[[Niki Yang]] as [[Candy Chiu|Candy]]
+*'''Additional voices'''
+**[[Matt Chapman]] - [[Emma Sue's parents|Emma Sue's Father]], Fire Retardant Raccoon
+**Alex Hirsch - Recording Voice, [[Corn costume guy]]
+**Nicole Mitchell - [[Emma Sue]]
+**[[Kari Wahlgren]] - [[Unnamed tourist|Tourist Girl]], [[Granny Sweetkin]], Woman, [[Log Land girl|Log Girl]], [[Corn maze girl|Corn Maze Girl]]
+*'''Casting by:'''
+**[[Sara Jane Sherman]]
+
+==Production notes==
+{{production notes|2}}
+
+===Character revelations===
+*[[Candy Chiu|Candy]] is in the sixth grade. Though it is unspecified as to whether this means she is going into sixth or seventh grade in the fall.
+*[[Stan Pines]] was married to a woman named Marilyn, who divorced him after only six hours.
+*Stan had a girlfriend named Beatrice who slapped him for being a cad.
+*[[Soos Ramirez|Soos]] was duct taped to the ceiling of the Mystery Shack for 78 hours last summer.
+
+===Series continuity===
+*As established in "[[Dungeons, Dungeons, and More Dungeons]]" and "[[The Last Mabelcorn]]", Dipper hasn't completely gotten over his crush on Wendy.
+*The letter Dipper intended to give to Wendy in "[[Into the Bunker]]" is in his "Do Not Touch box" along with pictures of Wendy.
+*On Stan's map of tourist attractions around Oregon, the [[Tent of Telepathy]] is crossed off, as it is no longer a tourist attraction due to [[Gideon Gleeful|Li'l Gideon]]'s arrest.
+*[[Carla McCorkle]] is mentioned again as a previous love interest of Stan Pines, since her debut in "[[Boyz Crazy]]".
+*Mabel tries to get Candy and Dipper together. In "[[The Love God]]", Mabel put figurines of Candy and Dipper next to each other in her category "Future Matches?".
+*On Stan's map of tourist attractions in Oregon, there is [[Ye Royal Discount Putt Hutt]], seen in "[[The Golf War]]", and the [[Petting Zoo]] seen in "[[Mabel's Scrapbook: Petting Zoo]]".
+*In "[[Irrational Treasure]]", [[Quentin Trembley]]'s State of the Union speech focused on what he thinks is mankind's only true fear, "gigantic man-eating spiders." It should be noted that a species similar to giant man-eating spiders, [[Arachnimorphs]], are introduced in this episode, thus proving that President Trembley was just mistaken as an unintelligent man during his time.
+*Although it's not canon, the "Fire Retardant Racoon", found at Mystery Mountain, was first depicted as "Retardant Racoon" in the [[Unaired pilot|unaired pilot]].
+*A partial image of Candy from this episode was seen in Bill's eye in "The Last Mabelcorn" while he was picking his pawn.
+*The cryptogram references Old Goldie from "[[Soos and the Real Girl]]" as the best girlfriend Stan ever had, which refers to their trip in Las Vegas.
+
+===Trivia===
+*On the side of Stan's map of the tourist traps, there is a box with text in it which reads:&lt;br/&gt;''"Oregon is known for its natural beauty, but, lets be honest guys, trees get boring after a while."&lt;br/&gt;"That's why man created tourist traps. There's a really big shoe, for example. And the yarn ball is neat. I haven't been there but I've heard good things."''
+*[[Alex Hirsch]] and Rob Renzetti have been animated and can be seen riding the Trambience.
+*One of the numbers written on Dipper's arm ends with "0[[618]]."
+*In the Vigenere cipher for this episode, it is claimed that Soos has befriended a talking bulldog, though in "Dreamscaperers" Bill shows that Soos' nightmare is a talking British bulldog.
+*Stan's ex-wife, Marilyn, is mentioned in the episode's cryptogram, but she was actually supposed to first be mentioned in "[[Dreamscaperers]]." For a [[:File:S1e19 Elle Michalka bg2.jpg|production art shot]] of a hallway in [[Stan's mindscape]] there is a cryptogram that reads "EWTUG AQW OCTKNAP." Once decoded using a "two letters back Caesar cipher", it reads "CURSE YOU MARILYN." However, in the actual episode, this message is edited out.
+**Marilyn might be a reference to Alex Hirsch's Grandma Marilyn.&lt;ref&gt;{{cite web|url=https://twitter.com/_AlexHirsch/status/701980432523329537|title=Tweet number 701980432523329537|accessdate=November 13, 2020|author=[[Alex Hirsch|Hirsch, Alex]]|work=Twitter|date=February 23, 2016}}&lt;/ref&gt;
+*The Fire Retardant Raccoon was originally supposed to be named the "Fire Retardant Bear".&lt;ref&gt;{{cite web|url=http://alidanesh.tumblr.com/post/130014477782|title=Tumblr Post ID 130014477782|date=September 27, 2015|accessdate=2015-09-30|work=Tumblr|archiveurl=https://web.archive.org/web/20170808011215/http://alidanesh.tumblr.com/post/130014477782/roadside-attraction-gravity-falls-there-was-a#_=_|archivedate=2020-11-14}}&lt;/ref&gt;
+*Many of the locations the characters visit in the episode were inspired by locations visited by Alex and the crew during a 4 day long road trip they took in 2013 between production of Seasons 1 and 2, called [[Mystery Tour 2013|Mystery Tour]].
+*Darlene originally had a much more terrifying design.
+*This is the only episode since his reveal that Ford has not appeared in.
+[[File:Gravity Falls - Roadside Attraction - Deleted Scene - The Ice Cream Truck|thumb]]
+
+=== Cut Scenes ===
+*In the deleted scenes reel found in the [[Gravity Falls: The Complete Series|Complete Series Box Set]], it was revealed that the episode had a different cold open planned. In it, Dipper, Mabel, and Soos are getting ice cream and come short on the bill. They send a reluctant Dipper to see if he can get spare change from some girls. It ends poorly and they chase him away while throwing coins at him. With Soos and Mabel laughing, Dipper wishes for a distraction which arrives in the form of Stan with the RV.
+**This Cold Open differs greatly to the one in the episode as it removes Dipper not being over Wendy as the source of why he goes on the road trip and tries to talk to other girls.
+*Alongside the cold open, another cut scene showed the corn maze was meant to have a longer bit in the episode with Dipper meeting a group of German girls there who are unamused by the maze and talking and getting to know one of them. The girls are visiting all the worst museums in America and also share with Dipper their disinterest about corn mazes.
+*Candy also learns that if you laid all the corn in the maze end to end, you'd be wasting your time.
+[[File:Soos corn maze alt tag - Roadside Attraction|thumb|198x198px]]
+*Emmy Cicierega originally pitched a different end credits scene to the one in the episode. In it, Soos rolls around in the corn maze and eventually spells out '''"HELP! IM BORED."''' A passing helicopter sees the message and travels to it. The pilot then hands Soos something and flies off. Soos looks at what he is given and it ends up being a book full of maze puzzles and a pencil. The scene was never used due to how weird it was.
+
+===Cryptograms===
+[[File:S2e16 cryptogram.jpg|thumb]]
+
+[[File:S2e16 Vin key.jpg|thumb|Key: DOPPER]]
+
+*During the end credits of this episode, there is a cryptogram that reads "'''VCDH, PZNS P CSSOS VDPUHB GTXILSKTV, VYSCIYROZN USLQR WXW NDM WDQVZOGS, EEG PTUVZHBSTH R WOAZMEJ PJAPURU PCH JDGHN GRW OADRX WVT LEP.'''" Once decoded using the Vignère key '''DOPPER''' it reads, "'''SOOS, LIKE A NOBLE GOLDEN RETRIEVER, EVENTUALLY FOUND HIS WAY HOMEWARD, AND BEFRIENDED A TALKING BULLDOG AND SASSY CAT ALONG THE WAY.'''"
+**The keyword "'''DOPPER'''" can be found in the spider webs to the left and to the right of Dipper and Candy, near the mummies.
+[[File:S2e16 end page.png|thumb|End page]]
+*The cryptogram in the episode's end page reads, "'''21-23-6-12-23 11-21-21-9-6-13-12-19 6-19-4-3-6-10-19-20 23-12-12 16-15-5 18-12-9-1-19-6-5, 11-23-6-15-12-23-10 20-15-2-9-6-21-19-20 16-15-11 23-18-4-19-6 9-10-12-25 5-15-26 16-9-3-6-5, 22-19-23-4-6-15-21-19 5-12-23-8-8-19-20 16-15-11 18-9-6 22-19-15-10-17-23 21-23-20, 9-12-20 17-9-12-20-15-19'5 4-16-19 22-19-5-4 17-15-6-12-18-6-15-19-10-20 5-4-23-10 19-2-19-6 16-23-20.'''" Once decoded using the combined cipher it reads, "'''CARLA MCCORKLE RETURNED ALL HIS FLOWERS, MARILYN DIVORCED HIM AFTER ONLY SIX HOURS, BEATRICE SLAPPED HIM FOR BEING A CAD, OLD GOLDIE'S THE BEST GIRLFRIEND STAN EVER HAD.'''"
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Episodes}}
+
+[[de:Die Stan-Pines-Flirtmethode]]
+[[ru:Придорожный аттракцион]]
+[[es:Atracciones de Carretera]]
+[[nl:Attracties Langs De Weg]]
+[[it:Attrazione Stradale]]
+[[pt-br:Atrações de Estrada]]
+[[bg:Привличане на пътя]]
+[[Category:Episodes]]
+[[Category:Season 2 episodes]]
+[[Category:Episodes animated by Yearim Productions]]</text>
+      <sha1>kbnzc9cg16a1zk5bek57bcscb1xm3jx</sha1>
+    </revision>
+  </page>
+</mediawiki>

@@ -1,0 +1,206 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Waddles</title>
+    <ns>0</ns>
+    <id>12262</id>
+    <revision>
+      <id>614813</id>
+      <parentid>614670</parentid>
+      <timestamp>2026-11-07T22:47:24Z</timestamp>
+      <contributor>
+        <username>EmsStuffs</username>
+        <id>53918267</id>
+      </contributor>
+      <origin>614813</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="17515" sha1="dtcoq6u2xg1h4dv219zlfdkiz3j9kc0" xml:space="preserve">{{Character
+|name        = Waddles
+|featured    = yes
+|image       = S1e18 Waddles stare.png
+|first       = [[Tourist Trapped]] (intro)&lt;br&gt;[[The Time Traveler's Pig]]
+|last        = [[Weirdmageddon 3: Take Back The Falls]]
+|voice       = [[Dee Bradley Baker]]&lt;br /&gt;[[Neil deGrasse Tyson]]&lt;ref name="Ep206"&gt;{{Cite episode|206}}&lt;/ref&gt; (while smart)
+|inspiration = [[Ariel Hirsch|Ariel Hirsch's]] dream of owning a pig
+|fullname    = Waddles&lt;ref name="Ep206" /&gt;
+|alias       = {{Expand|Fifteen-Poundy (formerly)&lt;ref name=Ep109&gt;{{Cite episode|109}}&lt;/ref&gt;|Dr. Waddles &lt;ref name=Ep109/&gt;&lt;ref name=Ep206/&gt;|Waggles&lt;ref name=Ep118&gt;{{Cite episode|118}}&lt;/ref&gt;|Li'l Gideon Jr.&lt;ref name=Ep120&gt;| Mascot {{Cite episode|120}}&lt;/ref&gt;|Lord Mysteryham&lt;ref&gt;{{Cite episode|201}}&lt;/ref&gt;|The Hogg&lt;ref name=Ep206/&gt;|Jog Hog&lt;ref&gt;"[[Mabel's Guide to Dating]]." [[Jeff Rowe]] (writer). [[Gravity Falls (TV series)|''Gravity Falls'']]. Disney Channel. February 3, 2014. No. 7, [[shorts]]&lt;/ref&gt;}}
+|birthday    = 
+|occupation  = Pet
+|alliance    = 
+|goal        =
+|home        = [[Mystery Shack|618 Gopher Road]], [[Gravity Falls, Oregon]] (formerly)&lt;br&gt;Piedmont, California (currently)
+|family      = [[Gompers]] (husband)&lt;br&gt;[[Mabel Pines]] (owner)&lt;br&gt;[[Sprott]] (first owner)
+|friends     = {{Expand|[[Mabel Pines]]|[[Dipper Pines]]|[[Soos Ramirez|Soos]]|[[Stan Pines|Grunkle Stan]]|[[Ford Pines]]|[[Wendy Corduroy]]|[[Candy Chiu]]|[[Grenda]]|[[Gompers]]}}
+|enemies     = {{Expand|[[Blendin Blandin]] (formerly)|[[Pacifica Northwest]] (formerly)|[[Robbie Valentino]] (formerly)|[[Pterodactyl]]|[[Gideon Gleeful]]}}
+|likes       = Caramel apples&lt;ref name=Ep109/&gt;&lt;br&gt;Mabel|Rolling in mud&lt;ref name=Ep118 /&gt;|Corn&lt;ref name=Ep118/&gt;&lt;br /&gt;Potatos&lt;ref name=Ep206 /&gt;&lt;br /&gt;[[Mabel Pines]]
+|dislikes    = Being [[Pacifica Northwest|Pacifica's]] pet&lt;br&gt;[[Robbie Valentino|Being]] [[Gideon Gleeful|taken]] from [[Mabel]]&lt;ref name=Ep109/&gt;&lt;ref name=Ep120/&gt;
+|powers      = Being adorable, and persuading Mabel and Stan to do things with his face.
+|weapons     =
+|signature  = [[File:Waddles signature.png|150px|center|link=]]
+|quote       = "Mabel!" or maybe it's "Doorbell!"
+|fate = He goes home with Dipper and Mabel to Piedmont, California.
+}}'''Waddles''' (formerly '''Fifteen-Poundy''')&lt;ref name="Ep109" /&gt; is [[Mabel Pines|Mabel's]] pet pig, who she won at the [[Mystery Fair]] by guessing his weight.
+
+==History==
+Waddles' first appearance is with Mabel in the series [[Gravity Falls Main Title Theme|opening credits]], in which Mabel is hugging him.
+
+===[[Season 1]]===
+His official debut is in the episode, "[[The Time Traveler's Pig]]," where Mabel wins him in a "Guess the Critter's Weight" game run by [[Sprott]]. She looks at the pigs until one of them oinks, which she interprets as him saying either "Mabel" or "Doorbell." Taking this as a sign, Mabel asks Sprott to let her guess the pig's weight. He tells her his name, "15-Poundy," giving her the answer to his weight. As the pig's name is "15-Poundy," Mabel guesses correctly that he weighs 15 pounds. Sprott accuses Mabel of being a witch before giving her the pig. She takes the pig, renames him Waddles, and quickly forms a great friendship with him.
+
+[[File:S1e9 waddles eating pizza.png|thumb|left|Mabel and Waddles share a slice of pizza.]]
+The bond between Mabel and Waddles is strengthened each time the twins travel back through time as she wins him over and over again, and she and the pig do activities such as sharing pizza and taking photographs at photo booths. As a result, Mabel spirals into depression when she loses him to [[Pacifica Northwest|Pacifica]] in the only timeline [[Dipper Pines|Dipper]] finds successful to stop [[Robbie Valentino|Robbie]] from dating [[Wendy Corduroy|Wendy]]. After realizing how much Waddles means to her, Dipper goes back in time and sacrifices his chance with Wendy, allowing Mabel to re-win Waddles. To show her appreciation, Mabel sends Waddles to retrieve the caramel apple Robbie is sharing with Wendy, his new girlfriend. This startles Robbie, causing him to drop the apple and knock over a barrel of hot water, painfully shrinking his already tight pants. Cheering up, Dipper tells Waddles, "That'll do, pig."
+
+In "[[Fight Fighters]]," Waddles sits next to Mabel as she plays a card game with [[Stan Pines]], and, when Robbie appears at the [[Mystery Shack]], Mabel asks if Dipper wants her to sic Waddles on Robbie again, referring to "The Time Traveler's Pig." He later sits on the easy chair with Mabel while she watches TV. At another point, he sits next to Mabel at the table while Dipper worriedly paces about his upcoming fight with Robbie.
+
+[[File:S1e12 meme2.png|thumb|right|One of the pictures of Waddles shown in the end credits of Summerween.]]
+In "[[Summerween]]," Waddles stays at the [[Mystery Shack]] instead of going trick-or-treating with Mabel, [[Candy Chiu|Candy]], and [[Grenda]]. His [[Summerween (event)|Summerween]] costume is a suit.
+
+Stan later uses Waddles in attempting to scare off [[Mummy Kid|two]] [[Soldier Kid|kids]], and he makes it look like Waddles is coming out of his stomach. At the end of the episode, Waddles eats some of the candy Stan receives while everyone watches a horror movie for the remainder of the night.
+
+Grenda, Candy, and Mabel are later seen taking pictures of Waddles and adding captions, similar to internet memes such as the "lolcat."
+
+In "[[Boss Mabel]]," Waddles is first seen watching [[Cash Wheel]] with Dipper, Mabel, and Stan while eating [[Chipackerz]]. When Mabel becomes the boss of the Mystery Shack, she makes Waddles her secretary. He chews on the telephone when Mabel asks him to "hold [her] calls". Waddles then eats some money Mabel gives him to buy her a latte. Near the end of the episode, Mabel asks Waddles for his opinion on [[Stan Wrong Song|Stan's apology song]]. Waddles reets and Mabel declares, "take thirty".
+
+In "[[Bottomless Pit!]]," Waddles is first seen in Dipper's story, "Voice Over." Mabel, Wendy, and [[Soos Ramirez|Soos]] play a variant of spin the bottle called "Spin the Pig", in which they spin Waddles and whomever he lands on must kiss him. He is later seen in Mabel's story, "Trooth Ache," when Mabel asks Waddles for advice, and then pretends like Waddles is answering.
+
+[[File:S1e16 waddles glass lick.png|thumb|left|Waddles in Soos' body.]]
+In "[[Carpet Diem]]," Waddles is shown enjoying himself on the [[Electron Carpet|carpet]] and when Soos pats his head, they switch bodies. When this happens, Soos leaves the Mystery Shack on an "adventure" while Waddles walks around the Mystery Shack looking for things to eat. Eventually, Waddles ends up in the gift shop and starts chewing on some clothes. When Wendy walks in and sees Waddles (whom she mistakes as Soos obviously since Waddles is in Soos' body) she leaves, and next Grunkle Stan walks in. After explaining that Stan needs to cut Soos' pay, Waddles puts his hand on Stan's nose and starts disturbing him. Eventually, Stan gives in, creeped out, and gives Soos a raise instead. Soon, a [[Unnamed bandana lady|woman]] walks into the shack and asks for directions. Waddles (in Soos' body) sees the door open and walks through. The woman thinks he is showing her the way, and follows him. The lady also fell in love with Waddles. Later in the episode, Soos and Waddles switch back into their own bodies.
+
+Waddles is seen briefly in "[[Boyz Crazy]]," when he is sitting by Candy while the girls are getting ready to go to the [[Sev'ral Timez]] concert. He then is hugged by Dipper when he hears Wendy almost breaking up with Robbie. He is again seen when [[Sev'ral Timez|Deep Chris]] pets him on the head and says, "What up, girl?"
+
+[[File:S1e18 Here we go.png|thumb|right|Stan gets ready to fight and protect Waddles.]]
+In "[[Land Before Swine]]," Waddles is snatched up by a [[Pterodactyl]], and Mabel leads a mission to rescue him. In the end, Grunkle Stan has to rescue him by fighting the pterodactyl.
+
+In "[[Dreamscaperers]]," Waddles is briefly shown in the beginning of the episode. He is laying down behind to Mabel, sleeping, as Mabel and Dipper play [[Conflict Boat]]. Then, when Grunkle Stan calls down the Pines twins, Waddles perks up but doesn't leave with the twins.
+
+[[File:S1e20 Waddels as Gideon.png|thumb|left|Waddles dressed as Li'l Gideon Jr.]]In "[[Gideon Rises]]," Waddles first appears in the Mystery Shack's Grand Closing, where [[Gideon Gleeful]], who had taken possession of Waddles, presented him to his audience as Li'l Gideon Jr., Gideon Land's mascot. Later, when Li'l Gideon is looking through [[Journal 2]], Waddles tries to escape through a window, but Gideon uses a whistle to force Waddles back into a corner of the room, leaving Waddles cowering. Later, after Gideon is proven as a fake and is arrested, Mabel is seen holding Waddles in the air as his Li'l Gideon Jr. costume burns in the fireplace nearby.
+
+{{Clear}}
+
+===[[Season 2]]===
+In "[[Scary-oke]]," Waddles joined in the fun at the Mystery Shack's grand re-opening party. When zombies crashed the party everyone scattered. Waddles, Mabel, and Dipper hid in the Mystery Shack but it didn't stop the zombies from breaking in. Stan came to help and eventually the zombies were &lt;span style="font-size:1.04em;line-height:1.4em;"&gt;dealt with. Waddles also somehow made his way into Stan's office and sees Stan use the [[Cloning copy machine|copier machine]] to duplicate the pages of [[Journal 3]] for further use with the [[Interdimensional Portal|Portal]], to which Stan threatens, "You didn't see nothing."&lt;/span&gt;
+
+In "[[The Golf War]]," Waddles is shown in the beginning eating [[Overly Sensitive Owl]] with Dipper while watching TV, with Dipper using Waddles as a footstool. As the Pines Family and Soos march out, Soos mentions that Waddles would look after the shack, prompting the pig to reet.
+
+In "[[Sock Opera]]," Waddles plays a part in Mabel's [[Glove Story: A Sock Opera|sock puppet rock opera]]. At first, Mabel designs a cardboard to represent Waddles; in later acts, Waddles himself brings the rings for the wedding scene.
+
+In "[[Soos and the Real Girl]]," he is mentioned twice: first by Mabel when she gets stuck on the screen door and states that she's dictating her will to him. The second time is by Soos when he talks to a girl and mentions the time he and Waddles switched bodies.&lt;ref&gt;{{cite episode|116}}&lt;/ref&gt;[[File:S2e6_smart_waddles_appear.png|thumb|right|"Smart" Waddles.]]
+In the "[[Little Gift Shop of Horrors]]" segment "Abaconings," Waddles accidentally eats brain-enhancing jelly derived from [[percepshrooms|percepshroom]] that Dipper applied to his forehead overnight. Waddles becomes extremely intelligent and builds a machine to communicate with and drive around in. He also uses his intellect to finish the [[What-the-heck-ahedron]], build a jet pack, a laser gun and the [[Smarticle Accelerator]]. Waddles eventually presses a button that reverts him back to his normal pig intelligence level.
+
+In "[[Blendin's Game]]," Waddles appears in a flashback scene from "[[The Time Traveler's Pig]]."
+[[File:S2e9 wompers.png|left|thumb|180x180px|Waddles with his "wife" Gompers.]]
+Sometime before the events of "[[The Love God]]," he and [[Gompers]] got "married" with the assistance of Dipper, Mabel, Wendy, Candy, and Grenda. They were forced together using duct tape. Mabel calls them the "power couple."
+
+In "[[Not What He Seems]]," Waddles is secured by the special ops team along with the rest of the Mystery Shack.
+
+In "[[Dungeons, Dungeons, and More Dungeons]]," Waddles is seen sitting on the sofa in the living room when Mabel writes a letter to her parents.
+
+In "[[The Stanchurian Candidate]]," in the living room Wendy writes "Swines 4 Pines" on one side of Waddles and "Bud is a dud" on the other side. Waddles then runs off screen.
+
+He is seen briefly in "[[Dipper and Mabel vs. the Future]]", when Mabel is looking at her scrapbook.
+
+[[File:S2e19 pig stop.jpg|thumb|Giant Waddles in Mabeland.]]
+In "[[Weirdmageddon 2: Escape From Reality]]," Waddles while in [[Prison Bubble|Mabeland]] is gigantic, serving as a transportation for the creatures there. Waddles later escapes from the dream world with Dipper, Mabel, Wendy and Soos, returning to his normal size and losing the star shape around his left eye.
+
+In "[[Weirdmageddon 3: Take Back The Falls]] ", Waddles helped operate the giant [[Shacktron|Mystery Shack mech]]. While the family tried to recover Stan's memory, Waddles jumped onto Stan's lap and began to lick his face. Out of instinct, Stan told them to get Waddles off of him, kick-starting his memory to return.  At the end of the summer, Mabel attempted to say goodbye to him but couldn't bring herself to. She also adds that she can't take Waddles home because her parents won't let her do so, but Waddles refuses to be separated from Mabel. Filled with compassion, Stan feigned frustration of having to live with Waddles all summer, picked him up and put him on the bus, saying that Dipper and Mabel's parents will have to learn to have a pet pig whether they like it or not. When the bus driver tries to remove Waddles from the bus (as no animals are allowed by policy), Stan and Ford threatened him with a brass knuckle and laser gun respectively. This effectively changed the bus driver's mind, allowing Waddles onto the bus so that he could go home with Dipper and Mabel. He is last seen sleeping with the kids as they reach Piedmont while the final credits finish.
+
+{{Clear}}
+
+==Appearance==
+[[File:Waddles appearance.png|95px|left]]
+Waddles is a light pink pig with a darker pink spot on his left eye, and two spots on his left side, one large and one tiny, close to his tail, with some additional spots on his right side body. His snout is a slightly darker hot pink color. He has a short, curly tail and his hooves are grayish black. His face is plump and he weighs 15 pounds (hence his former name).
+
+==Sightings==
+{{Appear|intro}}
+{{Appear|109|110|112|113|114|115|116|117|118|119nl|120|short07|short08|short09|short10|short11|short16|201|203|204|205m|206|207p|208fnl|209|211|213nl|214|217nl|219|220}}
+{{Appear|PC|PQ|HH|LGSB|PPWBU|MD|GFLOTGG|WFF|PN}}
+
+== Quotes ==
+{{Quote|OINK|[[Waddles]]}}{{Quote|Greetings, friends. It is I, Waddles the pig.|Waddles|Little Gift Shop of Horrors}}
+{{Quote|Forgive me, my pig arms are cute and useless.|Waddles|Little Gift Shop of Horrors}}
+{{Quote|Now the pig goes wherever he can shine the light of knowledge into the darkness of ignorance.|Waddles|Little Gift Shop of Horrors}}
+{{Quote|It all makes sense now. What good is helping the world if I can't help my favorite person in the world?|Waddles|Little Gift Shop of Horrors}}
+
+==Trivia==
+*Waddles was named by [[Aury Wallington]], one of the writers for the show. She named him after her own pet pigs she owned during her childhood. Every year she'd raise, care, and love the pig for months, and every year her family would cook and eat Waddles. She'd get another pig for 4H and the cycle repeated itself for years.&lt;ref name="Michael"&gt;{{cite web |url= http://www.reddit.com/r/gravityfalls/comments/zzyin/im_michael_rianda_cartoonist_and_creative/c696gzz|title=I'm Michael Rianda, cartoonist, and creative director/writer on Gravity Falls. Ask me anything. |work=Reddit |date=September 17, 2012}}&lt;/ref&gt;
+*[[Alex Hirsch]] gave Mabel a pig because his sister, [[Ariel Hirsch]], always dreamed of having one and has a pig shrine in her room.&lt;ref&gt;{{cite web |url= https://youtu.be/Yd6F-LKDK_4|title= Gravity Falls 2013 Comic Con Panel [Complete Version]|work= YouTube|publisher= Squirrel On A Wire |date= July 22, 2013}}&lt;/ref&gt;
+*Waddles was nominated for "Favorite Animated Animal Sidekick," at the [[Wikipedia:2014 Kids' Choice Awards|2014 Kids' Choice Awards]], but lost to [[w:c:spongebob:Patrick Star|Patrick Star]] from ''SpongeBob SquarePants.''&lt;ref&gt;{{cite web |url= https://www.fanlala.com/news/kids-choice-awards-and-your-favorite-animated-animal-sidekick|title= Kids' Choice Awards and Your Favorite Animated Animal Sidekick|work= |author= |accessdate= November 13, 2020|format=broken link}}&lt;/ref&gt;
+*Waddles can somehow oink as the sound resembling an answer to someone's questions, such as "Mabel", "time curse", "thank you"&lt;ref name="Ep109" /&gt;, and "[[Tambry]]"&lt;ref name="Ep209"&gt;{{Cite episode|209}}&lt;/ref&gt;.
+*Waddles seems to only enjoy Mabel as an owner, because in one of the time travels in [[The Time Traveler's Pig]], [[Pacifica Northwest]] gets Waddles before Mabel does, and he is seen struggling to be released, but when Waddles is seen around Mabel for the first time, he seems to be okay with it.
+*In "[[Little Gift Shop of Horrors]]", when Waddles becomes smart and has a wheelchair with a computer voice, he might be a parody of {{w|Stephen Hawking}}.
+*In the Japanese dub, Waddles is known as "Yororotan". "Yororotan" is a combination of "Yororo", the Japanese onamatopoeia for waddling, and the diminutive prefix "-tan".
+*The way Mabel gets Waddles is similar to how Manny Heffley got his pig in the book, ''Diary of a Wimpy Kid: The Long Haul''.
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Characters}}
+[[de:Schwabbel]]
+[[es:Pato]]
+[[ro:Pufuleț]]
+[[ru:Пухля]]
+[[pt:Waddles]]
+[[nl:Waggel]]
+[[pt-br:Waddles]]
+[[Category:Season 1 characters]]
+[[Category:Shorts characters]]
+[[Category:Season 2 characters]]
+[[Category:Recurring characters]]
+[[Category:Games characters]]
+[[Category:Supporting characters]]
+[[Category:Males]]
+[[Category:Pines family]]
+[[Category:Animals]]
+[[Category:Pets]]
+[[Category:Pigs]]</text>
+      <sha1>dtcoq6u2xg1h4dv219zlfdkiz3j9kc0</sha1>
+    </revision>
+  </page>
+</mediawiki>

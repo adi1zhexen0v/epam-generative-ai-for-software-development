@@ -1,0 +1,162 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Shape Shifter</title>
+    <ns>0</ns>
+    <id>94035</id>
+    <revision>
+      <id>612582</id>
+      <parentid>612581</parentid>
+      <timestamp>2026-09-06T19:29:49Z</timestamp>
+      <contributor>
+        <username>CulturePop89</username>
+        <id>56014959</id>
+      </contributor>
+      <minor/>
+      <comment>/* Season 2 */</comment>
+      <origin>612582</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="9200" sha1="i59c3paogy0hp3gvjd1m7tricj8829j" xml:space="preserve">{{Creature
+|name        = Shape Shifter
+|image       = S2e2 experiment 210 creature.png
+|first       = [[Into the Bunker]]
+|last        = [[A Tale of Two Stans]] (flashback)
+|voice       = [[Mark Hamill]]&lt;br /&gt;[[Linda Cardellini]] ([[Wendy Corduroy|Wendy]] form)&lt;br /&gt;[[Jason Ritter]] ([[Dipper Pines|Dipper]] form)&lt;br /&gt;[[Alex Hirsch]] ([[Gnomes|Gnome]] form)
+|inspiration = {{w|The Thing (1982 film)|The Thing}}
+|#           = 210
+|case        = 
+|species     = 
+|abilities   = Shape-shifting&lt;br /&gt;Wall-climbing&lt;br /&gt;Brute strength&lt;br /&gt;Endurance&lt;br /&gt;Voice imitation
+|weaknesses  = Cryogenics
+|environment = Underground
+|diet        = 
+|alias       = Shifty&lt;ref name="GFJ"&gt;{{Cite episode|GFJ}}&lt;/ref&gt;
+|alliance    = 
+|goal        =  
+|home        = [[Bunker]]
+|friends     = [[Ford Pines]] (formerly) 
+|enemies     = [[Dipper Pines]]&lt;br /&gt;[[Wendy Corduroy]]&lt;br /&gt;[[Mabel Pines]]&lt;br /&gt;[[Soos Ramirez]]&lt;br /&gt;[[Ford Pines]]
+|likes       = 
+|dislikes    = 
+|weapons     = 
+|fate        = Frozen in cryogenic storage, while in the form of Dipper Pines.
+|quote       = "How do you like my true form? Go on, admit it, you like it!"}}
+{{Quote|So many wonderful forms to take!|Shape Shifter|Into the Bunker}}
+The '''Shape Shifter''', a.k.a. '''Experiment #210''', is a creature able to take on any form that it has seen.
+
+==History==
+===Background===
+[[File:S2e2 Shapeshifter book.png|thumb|left|The Author's warning.]]
+During the excavation for [[Ford Pines|Ford]] and [[Old Man McGucket|McGucket’s]] [[bunker]], Ford found a mysterious egg in the [[Gravity Falls Forest|forest]] that later hatched into what he would come to call the Shape Shifter.
+
+The two initially planned to use the creature to test their underground laboratory’s cryogenic stasis chambers, but Ford was fascinated by his ability to change forms and learn speech, and kept the Shape Shifter in a cage to study, much to his nervous assistant’s displeasure. Despite being fond of the Shape Shifter and thinking of him as a pet, Ford always wore a surgical mask while interacting with him and refused to show him any of the monsters contained within his [[Journal 3|journal]] as a precaution against any trouble he might cause.
+
+These precautions eventually angered the Shape Shifter, who decided to take McGucket’s form and trick Ford into giving him his journal so he could gain greater power, a trick which almost worked until Ford discovered a tied-up McGucket next to the Shape Shifter’s broken cage. The two then outsmarted the creature by leaving a decoy journal in one of the cryogenic tubes and freezing him when he came to collect it.
+
+Afterwards, Ford and McGucket agreed to seal the entire bunker off due to the unpleasantness of the experience. While they were unaware of this at the time, this action later prevented the Shape Shifter from leaving the bunker once he broke free of his stasis tube, keeping him trapped below ground until the present day.
+
+===[[Season 2]]===
+When [[Dipper Pines|Dipper]] and [[Wendy Corduroy|Wendy]] first met the Shape Shifter, it was in the form of a [[Baron Num Nums High Flyin' Beans|bean can]] mascot, known as "The Baron", pretending to be the author of the [[Journal (disambiguation)|journals]] in order to steal ''[[Journal 3|Journal #3]]'' from Dipper, who mistakenly gives the Shape Shifter his Journal. After looking through it, the Shape Shifter is fascinated by the many new forms it is able to take. After realizing the danger they are in, Dipper tries to take back the journal. Wendy is then able to stun the Shape Shifter so that it drops the journal, and the two flee.
+
+[[File:S2e2 wendy vs wendy.png|thumb|right|Which is the real Wendy?]]
+After running into [[Mabel Pines|Mabel]] and [[Soos Ramirez|Soos]], they formulate a plan to get rid of the Shape Shifter. Dipper, Mabel, and Soos blast a jet of water at the creature, accidentally hitting Wendy. The jet temporarily stuns the Shape Shifter, but it attempts to trick Dipper by taking Wendy's form in one last effort to steal the journal. The Shape Shifter attacks Wendy, and Dipper becomes confused by who is who, asking the real Wendy to give him a sign. When the real Wendy zips her lips, Dipper hits the Shape Shifter with Wendy's axe, and the two of them push the monster into the stasis tube to freeze it. Before becoming completely frozen, the Shape Shifter gives Dipper one last warning about prying too deeply into the mysteries of the town and the author, saying it will end with a fate that is worse than he could imagine. The last form it takes is Dipper screaming, saying it is "the last form [Dipper] will ever take" (an event that later happens in "[[Northwest Mansion Mystery]]", but is reversed in the same episode).
+
+It additionally appears in Ford's flashback in "[[A Tale of Two Stans]]" as a recently hatched specimen which took on the shape of the mug that was beside it prior to its hatching.
+
+{{Clear}}
+
+==Personality==
+The Shape Shifter is a cunning, quick-thinking and manipulative creature. Without even knowing Dipper, Wendy or their quest for the author, it was able to effectively set up an elaborate ruse to win their trust and gain the journal.
+
+==Appearance==
+[[File:Shape Shifter appearance.png|190x190px|right]]
+
+The Shape Shifter's default form is a pure white and slimy creature with a quartet of slender legs. Its right arm is slender with a three-fingered hand and its left arm is swollen with a clawed hand. It has a pair of baby pink eyes and a snout with a quartet of mandibles hanging on the outside of its maw and a sextet of smaller teeth on the inside. 
+
+{{Clear}}
+
+==Abilities==
+[[File:S2e2 hero.png|thumb|left|The shapeshifter as two things.]]
+Its abilities enable it to change not only its appearance but its entire form as well, including its voice. Thus, it can be as small as a [[Gnomes|Gnome]], as tall as the [[Hide Behind]] or as amorphous as fire. Its desire for the journals in order to assume different forms seemingly indicates that it cannot change into new forms unless it has "scanned" a form or has seen a picture of it. It can additionally "mix" forms to create new monsters or become two things at once. 
+
+{{Clear}}
+
+==Sightings==
+{{Appear|202|212fnl}}
+
+==Trivia==
+*The creature first appeared on the top right of the ''[[Gravity Falls (TV series)|Gravity Falls]]'' [[Season 2]] poster.
+*A note in the surveillance room says - EXPERIMENT #210 - "THE SHAPE SHIFTER" BECAME TOO &lt;u&gt;DANGEROUS!&lt;/u&gt; PLACED IN CRYOGENIC STASIS.
+*The Shape Shifter has been shown to turn into a man based on the mascot of a brand of canned beans, a [[Gremloblin]], a [[Gnomes|gnome]], the [[Hide Behind]], Mabel, Dipper, a Dipper-Mabel composite monster, Wendy and a sextet of currently unknown creatures: a spider-like creature (shadow only), a three-eyed anuran-like beast, a creature with a fist for a head, an insectoid creature that appears to be a cross between a [[wikipedia:Woodlouse|woodlouse]] and a [[wikipedia:myriapoda|myriapod]] with an [[wikipedia:Armadillo|armadillo]]-like exoskeleton, a golem-like creature and a creature that resembles some burning fire in "[[Into the Bunker]]." It can additionally turn into a cup similar to the one beside it when it hatched from an egg in Ford's flashback in "[[A Tale of Two Stans]]."
+**The Shape Shifter can transform into the [[Hide Behind]], despite the fact that ''Journal 3'' does not have a clear photo of the creature.
+*Its true form was additionally inspired by [[w:c:dcanimated:Clayface|Clayface]] from ''[[w:c:dcanimated:Batman: The Animated Series|Batman: The Animated Series]]'' and is based off of a Vietnamese eggroll that character designer Robertryan Cory once ate.&lt;ref&gt;{{Cite web|author=[[Robertryan Cory|Cory, Robertryan]]|url=http://robertryancory.tumblr.com/post/97128640708/hey-robert-amazing-designs-especially-the-ones-of|title=Tumblr Post ID: 97128640708|publisher=Tumblr|accessdate=September 20, 2015|format=broken link}}&lt;/ref&gt;
+**Another reference to that series is that it shares a similar, if not identical, roar as Man-Bat from the episode "[[w:c:batmantheanimatedseries:On Leather Wings|On Leather Wings]]."
+*According to ''[[Gravity Falls: Journal 3]]'', the Shape Shifter's DNA constantly changes, probably due to the many forms it takes.
+*The cryptogram on the Shape Shifter's entry in ''3'' reads: "AM I ME?, IS HE ME?"
+*In "[[Dipper and Mabel vs. the Future]]," it is possible that the Shape Shifter (or an ancestor of it) is mentioned in the cryptogram found in the [[Crash Site Omega|UFO]], which, once decoded, reads: "SPECIMEN HAS ESCAPED, IS CHANGING FORMS." This may be further implied as in Journal 3 Ford mentions that claw marks and shattered glass in the UFO's biological containment center seem familiar.
+*The white and slimy form the Shape Shifter is first seen in may not be its true form, as the illustration in the journal is accompanied by a caption reading "Form #6."
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Characters}}
+[[de:Gestaltwandler]]
+[[ru:Шейп Шифтер]]
+[[es:Cambiaformas]]
+[[vi:Quái Biến Hình]]
+[[pt-br:w:c:Shape Shifer]]
+[[Category:Season 2 creatures]]
+[[Category:Recurring creatures]]
+[[Category:Antagonists]]
+[[Category:Males]]</text>
+      <sha1>i59c3paogy0hp3gvjd1m7tricj8829j</sha1>
+    </revision>
+  </page>
+</mediawiki>

@@ -1,0 +1,209 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Grenda Grendinator</title>
+    <ns>0</ns>
+    <id>10433</id>
+    <revision>
+      <id>614736</id>
+      <parentid>614724</parentid>
+      <timestamp>2026-10-24T13:00:27Z</timestamp>
+      <contributor>
+        <username>EnphosianUnphosian</username>
+        <id>60202699</id>
+      </contributor>
+      <comment>removed as not confirmed</comment>
+      <origin>614736</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="17181" sha1="43p7oo8zei8j7ugtb6ezcd47lvekacu" xml:space="preserve">{{Character
+|name        = Grenda Grendinator
+|image       = S1e16 grenda happy.png
+|first       = [[Double Dipper]]
+|last        = [[Weirdmageddon 3: Take Back The Falls]]
+|voice       = [[Carl Faruolo]]
+|inspiration = 
+|fullname    = Grenda Grendinator
+|alias       = Grendo&lt;ref name=Ep204&gt;{{Cite episode|204}}&lt;/ref&gt;
+|birthday    = Presumed 11-13
+|occupation  = 
+|alliance    = 
+|goal        = 
+|home        = [[Gravity Falls, Oregon]]
+|family      = [[List of unseen characters#Grenda's mother|Unnamed mother]]&lt;ref name="Ep107"&gt;{{Cite episode|Ep107}}&lt;/ref&gt;
+|pets        = Grenda Jr. (iguana)&lt;ref name="Gnome Gemulets"&gt;{{Cite game|GFLOTGG}}&lt;/ref&gt;&lt;br/&gt;GrenDog (dog)&lt;ref name="Gnome Gemulets" /&gt;
+|friends     =[[Candy Chiu]] (best friend)&lt;br/&gt;[[Mabel Pines]] (best friend)&lt;br/&gt;[[Dipper Pines]]&lt;br/&gt;[[Stan Pines]]&lt;br/&gt;[[Soos Ramirez]]&lt;br/&gt;[[Wendy Corduroy]]&lt;br/&gt;[[Marius von Fundshauser]] (boyfriend)&lt;br/&gt;[[Gabe Benson]] (former crush)&lt;br/&gt;[[Sev'ral Timez]] (former crushes)
+|minions     = 
+|enemies     = [[Pacifica Northwest]] (formerly)&lt;br/&gt;[[Summerween Trickster]]&lt;br/&gt;[[Probabilitor the Annoying]]&lt;br/&gt;[[Ogres]]&lt;br/&gt;[[Griffin]]&lt;br/&gt;[[Celestabellebethabelle]] (formerly) &lt;br/&gt;[[Darlene]]&lt;br/&gt;[[Bill Cipher]]
+|likes       = {{Expand|Hanging out with Mabel and Candy&lt;ref name=Ep107 /&gt;|Her pet iguana&lt;ref name="Ep107" /&gt;|Romance novels&lt;ref name=Ep116&gt;{{Cite episode|116}}&lt;/ref&gt;|Breaking things&lt;ref name=Ep116&gt;&lt;/ref&gt;|[[Sev'ral Timez]]|Peanut butter|[[Marius von Fundshauser]] (love interest)|[[Hot Elf]]|[[Duck-tective (show)|Duck-tective]]}}
+|dislikes    = People making fun of her voice&lt;ref name=Ep112&gt;{{Cite episode|112}}&lt;/ref&gt;&lt;br/&gt;Being insulted by Pacifica Northwest&lt;br/&gt;[[Loser candy|"Loser" candy]]&lt;ref name=Ep112&gt;&lt;/ref&gt;&lt;br/&gt; Graph paper&lt;ref name=Ep213&gt;{{Cite episode|213}}&lt;/ref&gt;
+|powers      = Playing the lute&lt;ref name=Ep213 /&gt;
+|weapons     = Chair
+|quote       = "I wanna put [[Pacifica Northwest|her]] in a head lock and make her feel pain!"
+|signature   = [[File:GrendaSignature.png|center|110px]]
+}}'''Grenda Grendinator'''&lt;ref&gt;Grenda's Last Name[http://sailorleo.tumblr.com/post/148565950205/so-i-talked-to-alex][http://sailorleo.tumblr.com/post/148568606435/did-you-actually-talk-to-alex-or-was-that-just-a]&lt;/ref&gt; is [[Mabel Pines|Mabel Pines']] and [[Candy Chiu|Candy Chiu's]] best friend, notable for her obsession with boys, physical strength, and a deep, gruff, and raspy voice.
+
+==History==
+=== Early life ===
+At some point prior to the start of the series, Grenda became best friends with [[Candy Chiu]] as seen in the episode "[[Double Dipper]]." Her voice was not always deep, as mentioned in "Double Dipper," and at some point, her voice changed when she hit puberty.
+
+=== Season 1 ===
+[[File:S1e7 grenda's iguana.png|thumb|left|Grenda feeding her iguana.]]
+In "Double Dipper," Grenda and Candy go to the [[Party at the Mystery Shack|party]] that [[Stan Pines]] hosts at the [[Mystery Shack]] together, bringing what seems to be Grenda's pet iguana or an iguana that she is taking care of, and it is there that they meet Mabel. Grenda is the first to talk to her and introduces her to Candy. She and Candy cheer for Mabel while she tries to win the party crown in a competition against [[Pacifica Northwest]], the most popular girl in [[Gravity Falls, Oregon|town]].
+
+Grenda tells Mabel that she wants to put Pacifica in a headlock and "make her feel pain" after Pacifica insults Grenda's voice by saying that she sounds like a wrestler. After Pacifica wins the crown and leaves with most of the partygoers, Grenda and Candy announce their intent to have a sleepover with Mabel, and how happy they are that they are now friends. Then the three girls start dancing. Presumably, they spend the night at the Mystery Shack.
+
+[[File:S1e12 kids ready to fight.png|thumb|right|The kids prepare to attack.]]
+Grenda appears again in "[[Summerween]]," dressed as a witch, and goes trick-or-treating with Candy, [[Soos Ramirez|Soos]], [[Dipper Pines|Dipper]], and Mabel. Stan asks her if she has a cold due to her voice, which upsets her. She is one of the witnesses of the [[Summerween Trickster|Summerween Trickster's]] appearance and helps Dipper and Mabel collect five hundred pieces of candy to satiate the creature. Later, when they're fighting with the monster, she tastes him and exclaims, "Saltwater taffy? Gross!"
+
+In "[[Carpet Diem]]," Grenda and Candy go to Mabel's house to have a sleepover, where they are shown playing "[[Calling All Boys: Preteen Edition]]," and talking to a robotic-voiced boy named Kevin. Later, they find Dipper in Mabel's body and take him upstairs for a second sleepover. After Dipper and Mabel switch back, Mabel tells the girls about the [[Electron Carpet|electric carpet's]] magical properties. After trying to stop the twins from fighting, Grenda switches bodies with several other people, including [[Old Man McGucket]], [[Waddles]], and Mabel. In the end, everyone ends up back in their own bodies.
+
+[[File:S1e17 boyband racing.png|thumb|left|Grenda, Candy and Mabel having fun with Sev'ral Timez.]]
+In "[[Boyz Crazy]]," Grenda, Mabel, and Candy attempt to attend a [[Sev'ral Timez]] concert, only to find that it was sold out. Afterward, they sneak backstage, discovering that the boy band members are actually clones being held as slaves by their [[Ergman Bratsman|producer]]. They release the boys and bring them to the Mystery Shack. Soon after, Mabel becomes highly possessive of them, forcing Grenda and Candy away. Eventually, Mabel decides to let the band go, and the three release them into the wild.
+
+[[file:S1e20 Goodbye friends and family.png|thumb|right|A sad farewell.]]
+In "[[Gideon Rises]]," she and Candy reappear as Dipper and Mabel prepare to leave Gravity Falls. The two girls are seen comforting each other. They do not appear after that, not even when the rest of the town gathers around the remains of the [[Gideon-bot]] at the end of the episode.
+
+=== Shorts ===
+In the short "[[Mabel's Guide to Fashion]]," she commentates on Mabel's fashion show, and helps her in Soos' "flash makeover." She also comments favorably on Mabel drawing a face on Old Man McGucket's bald spot.
+
+In the short "[[Mabel's Guide to Color]]," Mabel asks her what her favorite color is, and she replies "Beige!" Later, when Mabel calls for ideas on how to get Stan to see a rainbow, Grenda says that she sometimes sees rainbows when she drinks expired milk and proceeds to do so while Candy draws up a plan to reflect a rainbow from a waterfall. Upon finishing the milk, she speaks up in agreement with Candy's plan before collapsing to the floor and falling asleep.
+
+=== Season 2 ===
+[[File:S2e6 take off.png|thumb|left|Grenda jets off.]]
+In "[[Scary-oke]]," Grenda attends the "[[Mystery Shack is Back]]" party along with Candy. When the [[The Undead|zombies]] struck the Shack, she lets Candy into her "Get-away-pouch" to escape.
+
+In "[[Sock Opera]]," she and Candy help Mabel with her puppet show, "[[Glove Story: A Sock Opera]]."
+
+Grenda briefly appears in the "[[Little Gift Shop of Horrors]]" segment ''Abaconings''. She tries out a jet pack built by the newly-super intelligent Waddles, announcing her intention to use it to look at boys through skylights.
+
+In "[[Blendin's Game]]," along with Dipper, Candy, and Mabel, she helps set up Soos' surprise birthday party and goes with the gang to [[Big Gunz Laser Tag]].
+
+{{Clear}}
+
+Grenda makes a brief cameo wearing a green/yellow dress in one of Waddles' and [[Gompers]]' wedding pictures during the credits of "[[The Love God]]."
+
+[[File:S2e10 phone number.png|thumb|right|Marius writes his phone number on Grenda's forehead.]]
+
+In "[[Northwest Mansion Mystery]]," Grenda attends the [[Northwest Fest]] with Candy and Mabel. The three friends are excited about the prospect of meeting cute rich boys at the party, and when they arrive, they find out about [[Marius von Fundshauser]], a 13-year-old baron from Austria. Grenda, Candy, and Mabel make a truce not to flirt with Marius because he is "out of their league," but Mabel and Candy flirt with him behind Grenda's back, rationalizing that Grenda's flirting technique is too aggressive. Grenda finds out about this and deliberately flirts with Marius in an aggressive way to get back at Mabel and Candy. Later, while arguing, Grenda, Candy, and Mabel are turned to wood by the [[Archibald Corduroy|Ghost of Northwest Manor]]. Once they are restored to normal, they make up, after which Marius approaches Grenda and says he can't stop thinking about her and gives her his phone number.
+
+In "[[Dungeons, Dungeons, and More Dungeons]]," she plans to watch the ''[[Duck-tective (show)|Duck-tective]]'' season finale with Mabel and Stan, only to find that Dipper and [[Ford Pines|Ford]] have taken over the living room with their [[Dungeons, Dungeons, and More Dungeons (board game)|game]]. Terrified, she stomps on their graph paper. After [[Probabilitor the Annoying]] kidnaps Dipper and Ford in order to eat their brains, Grenda joins Mabel and Stan on the rescue mission, bringing along a chair as a weapon. Later on, she uses the chair on an [[Ogres|ogre]], seemingly killing him. When Probabilitor is defeated, Grenda hugs the [[Hot Elf]] as he and his master fade back into their dimension. Afterward, she, Stan, and Mabel watch the ''Duck-tective'' finale. Grenda is angered by the reveal that Duck-tective was shot by his twin brother, calling it a rip-off.
+
+Mabel calls her, Candy, and [[Wendy Corduroy|Wendy]] in "[[The Last Mabelcorn]]" to accompany her on a magical quest to find a [[Unicorns|unicorn]] and acquire some of its hair to protect the Mystery Shack from [[Bill Cipher|Bill]]. Grenda uses her deep voice to their advantage, bellowing an ancient druid chant written in [[Journal 1|''Journal 1'']] to summon a unicorn glade. After [[Celestabellebethabelle]] makes Mabel doubt her morality, she and Candy follow along with Wendy's plan to take the unicorn's hair by force. The plan involves Grenda trading illegally trafficked butterflies with a [[Gnomes|gnome]] for fairy dust to knock Celestabellebethabelle out with, then turning the gnome over to the police with a bribe of half the dust she was given. When Mabel catches the other girls about to cut off some of the unconscious unicorn's hair and inadvertently wakes her up, two other unicorns show up to expose her "pure of heart" test as a sham. This leads to an all-out brawl between the girls and the unicorns that ends with all four covered in rainbow-colored fluids. They leave the enchanted glade with the desired unicorn hair and a large amount of treasure the unicorns gave them to get rid of them. Grenda also left wearing a set of unicorn eyelashes.
+
+In "[[Roadside Attraction]]," Grenda joins the Pines, Soos, and Candy on their [[Stan's RV|RV]] trip to prank various tourist traps around Oregon. On their travel, the children assist Stan on various pranks on the other tourist traps. During their stop before traveling to [[Mystery Mountain]], Mabel, Candy, and Grenda play "Truth or Dare or Don't." Candy tells the girls her crush on Dipper, so Mabel and Grenda helps Candy get closer to Dipper during their trip. When Candy returns after being heartbroken during her date with Dipper, Grenda and Mabel comfort her. Dipper comes and asks the girls for their assistance on helping Stan who got caught by [[Darlene]]. The kids run to the mountain and save Stan and as they escape, riding a slow-moving tram that Darlene encases with her webs when she catches up. Candy releases the tram, which sets off a chain of events that eventually leads to Darlene's demise. As they travel back, Grenda joins the others in front of the RV as they travel back to Gravity Falls. She, along with the Pines and Candy, see the Mystery Shack vandalized by the owners of the tourist traps they pranked.
+
+In "[[Dipper and Mabel vs. the Future]]," Grenda tells Mabel that she's going with Marius to Austria to hang out as his "castle or whatever." Mabel is disappointed that she won't be around to come to her and Dipper's 13th birthday.
+
+Grenda appears briefly in "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]" with a crowd of townsfolk to tell off Bill at the start of [[Weirdmageddon (event)|Weirdmageddon]].
+
+In "[[Weirdmageddon 2: Escape From Reality]]," Grenda and Candy are revealed to have avoided capture or madness and have joined Stan's Resistance Group, who reside in the Mystery Shack.
+
+Grenda appears for the last time in "[[Weirdmageddon 3: Take Back The Falls]]," helping the people of Gravity Falls fight back against [[Bill Cipher|Bill]] and his minions. After Bill's defeat, she celebrates Dipper and Mabel's thirteenth birthday and later says goodbye to Dipper and Mabel as they leave Gravity Falls. She is also seen in the credits on Marius's yacht, kissing him passionately.
+
+==Personality==
+[[File:S1e7 dance dance dance.png|thumb|left|Grenda and her friends dancing.]]
+
+Grenda is insecure about her low, gruff voice and is constantly belittled, as well as made to feel weird and out of place by popular girls such as Pacifica Northwest.&lt;ref name="Ep107" /&gt; This tends to make her uncomfortable, sad and angry. However, she seems very supportive of her friends,&lt;ref name="Ep107" /&gt; and while with them, she is usually happy. She, like the rest of her friends, likes to talk about boys. 
+
+{{clear}}
+
+==Appearance==
+[[File:Grenda appearance.png|thumb|left]]
+[[File:Dipper, Grenda, Mabel, Candy- Sleepover in Carpet Diem.png|thumb|Grenda in her nightwear.]]
+Grenda is a light-skinned, large girl with auburn colored hair and a ponytail. Grenda wears a pink shirt that reads "COOL," purple shorts, white socks, and pink and white sneakers. She also has a red mark on the right side of her cheek and a yellow barrette on the hair on the right side of her head. In "Carpet Diem," she was shown in her sleepwear: a long magenta nightdress with a purple bear head on it. Above the bear head, "BEAR" is written in purple, similar to her usual shirt. In "Northwest Mansion Mystery," she wears a homemade gold dress with aqua pearl earrings, a matching scrunchie and necklace, a single shoulder strap with a blue corsage, and blue strap shoes to Northwest Fest.
+
+{{Clear}}
+
+== Sightings ==
+{{Appear|intro}}
+{{Appear|107|112|116|117|120nl|short09|short10|201|204|206|207p|208|209nl|210|213|214nl|215|216|217|218|219nl|220}}
+{{Appear|GFLOTGG|WFF}}
+
+== Quotes ==
+{{Quote|I wanna put her in a headlock and make her feel PAIN!|Grenda to [[Mabel Pines]] and [[Candy Chiu]], about [[Pacifica Northwest]]|Double Dipper}}
+{{Quote|I used to sing like that. Before my voice changed.|Grenda|Double Dipper}}
+{{Quote|Who wants to smear makeup on my face?|Grenda|Carpet Diem}}
+{{Quote|Call me, Deep Chris!|Grenda, while being kicked out by [[Sev'ral Timez]]|Boyz Crazy}}
+{{Quote|Oh no! They're aggressively dancing at us!|Grenda|Boyz Crazy}}
+{{Quote|Sometimes, if I drink expired milk, I see rainbows! I'm gonna try right now!|Grenda|Mabel's Guide to Color}}{{Quote|Ahh! Graph paper! Kill it! Kill it! |Grenda|Dungeons, Dungeons, and More Dungeons}}{{Quote|Uh-oh, someone's blushing.|Grenda playing Truth or Dare or Don't|Roadside Attraction}}
+
+==Trivia==
+*At the 2013 San Diego Comic-Con ''[[Gravity Falls (TV series)|Gravity Falls]]'' panel, [[Alex Hirsch]] stated that Candy and Grenda are Mabel's "life-long friends."
+*In "[[Sock Opera]]," Bill called Grenda a monster. This made some fans believe that Grenda was actually a supernatural creature in disguise. However, in the commentary, Alex Hirsch said that Bill only said that because he's a jerk.
+*Grenda might shave, as she once took Stan's aftershave.&lt;ref&gt;"[[Mabel's Guide to Fashion]]." [[Gravity Falls (TV series)|''Gravity Falls'']]. Disney Channel. February 5, 2014. No. 9, [[shorts]].&lt;/ref&gt;
+*Her favorite color is beige.&lt;ref name="color"&gt;{{cite episode|short10}}&lt;/ref&gt;
+*She will apparently marry rich.&lt;ref name="book"&gt;{{cite episode|DAMGTMANF}}&lt;/ref&gt; Her relationship with [[Marius von Fundshauser|Marius]] seems to support this.
+*Grenda is strong enough to lift a recliner with relative ease&lt;ref name=Ep213 /&gt; and durable enough to smash a large rock on her face with no sign of pain.&lt;ref name="Ep215"&gt;{{Cite episode|215}}&lt;/ref&gt;
+*If she had a baby, she would name it "Grenda 2: The Sequel."&lt;ref&gt;{{cite episode|216}}&lt;/ref&gt;
+*Her last name comes from an alleged conversation between show creator Alex Hirsch and artist, [https://sailorleo.tumblr.com sailorleo], at the [[Farewell to the Falls: A Gravity Falls Art Show|Farewell to the Falls]] opening night.&lt;ref&gt;https://sailorleo.tumblr.com/post/148565950205/so-i-talked-to-alex&lt;/ref&gt;.
+*Grenda is one of the very few child characters to have five fingers instead of four like most child characters. This also applies to [[Gideon Gleeful|Gideon]].
+
+{{Gallery}}
+==References==
+{{Reflist}}
+{{Characters}}
+
+[[de:Grenda]]
+[[ru:Гренда]]
+[[es:Grenda]]
+[[nl:Grenda]]
+[[pt-br:Grenda]]
+[[pt:Grenda]]
+[[Category:Season 1 characters]]
+[[Category:Shorts characters]]
+[[Category:Season 2 characters]]
+[[Category:Recurring characters]]
+[[Category:Games characters]]
+[[Category:Supporting characters]]
+[[Category:Females]]
+[[Category:Kids]]</text>
+      <sha1>43p7oo8zei8j7ugtb6ezcd47lvekacu</sha1>
+    </revision>
+  </page>
+</mediawiki>

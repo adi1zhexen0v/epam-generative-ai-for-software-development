@@ -1,0 +1,261 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Pacifica Northwest</title>
+    <ns>0</ns>
+    <id>10385</id>
+    <revision>
+      <id>614928</id>
+      <parentid>614914</parentid>
+      <timestamp>2026-11-23T01:21:36Z</timestamp>
+      <contributor>
+        <username>Septemberguyhi</username>
+        <id>58680823</id>
+      </contributor>
+      <origin>614928</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="40538" sha1="hwoekadshkercosp81rwo8c0prq2qo6" xml:space="preserve">{{Character
+|name = Pacifica Northwest
+|image = S2e20 Pacifica llama sweater.png
+|first = [[Double Dipper]]
+|last = [[Weirdmageddon 3: Take Back The Falls]]
+|voice = [[Jackie Buscarino]]
+|inspiration = Diametric opposite of [[Mabel Pines]]&lt;ref name="AMA"&gt;{{Cite web |url=http://www.reddit.com/r/gravityfalls/comments/1kgq85/i_am_alex_hirsch_creator_of_gravity_falls_ask_me/cbotzzv |title=I am Alex Hirsch, creator of Gravity Falls. Ask me anything! |work= Reddit|date=August 16, 2013}}&lt;/ref&gt;
+|fullname = Pacifica Elise Northwest&lt;ref name="Ep210"&gt;{{Cite episode|210}}&lt;/ref&gt;
+|alias = Party Queen&lt;ref name="Ep107"&gt;{{Cite episode|107}}&lt;/ref&gt;&lt;br&gt;Miss [[Gravity Falls, Oregon|Gravity Falls]]&lt;ref name="Ep210"&gt;&lt;/ref&gt;&lt;br&gt;Jackie the Elf-Bandit&lt;ref name="GFLL"&gt;{{Cite book|GFLL}}&lt;/ref&gt;&lt;br&gt;PLATINUMPAZ&lt;ref name="PEN"&gt;{{Cite web |url=https://partners.disney.com/shmeb-you-unlocked/book-4|title=Shmeb You Unlocked: Book 4|accessdate=July 31, 2018 |archiveurl= https://web.archive.org/web/20201114180555/https://partners.disney.com/shmeb-you-unlocked/book-4|archivedate= 2020-11-14}}&lt;/ref&gt;
+|birthday = 12-13
+|occupation = The most popular girl in Gravity Falls (formerly)&lt;br&gt;Waitress at [[Greasy's Diner]] (post series)&lt;ref name="PEN" /&gt;
+|alliance = [[:Category:Northwest family|Northwest family]]
+|home = [[Northwest Manor]], [[Gravity Falls, Oregon]] (former)
+|family = {{Expand|[[Preston Northwest]] (father)|[[Priscilla Northwest]] (mother)|[[List of unseen characters#Auldman Northwest|Auldman Northwest]] (paternal grandfather)|[[Nathaniel Northwest]] (great-great grandfather)|||[[List of unseen characters#Dr. Northwest|Dr. Northwest]] (ancestor)|[[List of unseen characters#Mr. Northwest|Mr. Northwest]] (ancestor)}}
+|pets = [[Northwests' dog|Unnamed dog]]&lt;br&gt;Unnamed chicken&lt;ref name=Ep109&gt;{{Cite episode|109}}&lt;/ref&gt;&lt;br&gt;Unnamed ponies (mentioned)&lt;br&gt;[[Waddles]] (alternate timeline)
+|friends = [[Dipper Pines]] (crush)&lt;br&gt;[[Mabel Pines]]&lt;br&gt;[[Pacifica's friends]] (including Tiffany)&lt;ref name="Ep203"&gt;{{Cite episode|203}}&lt;/ref&gt;
+|enemies = {{Expand|[[Mabel Pines]] (former) |[[Dipper Pines]] (former)|[[Candy Chiu]] (former)|[[Grenda Grendinator]] (former)|[[Stan Pines]] (former)|[[Franz]]|[[Lilliputtians]] (former)|[[Preston Northwest]]|[[Priscilla Northwest]]|[[Archibald Corduroy]] (former)|[[Bill Cipher]]|[[Mr. What's-His-Face]]}}
+|likes = {{Expand|Fashion|Singing|Llamas|Mini-golf| Being set apart from the other Northwests|Being the best|Sev'ral Timez|Hot pink|Ponies|Beauty pageants&lt;ref name="PEN" /&gt;|Winning|Pony stacking&lt;ref name="PEN" /&gt;|Foxhunting&lt;ref name="PEN" /&gt;|Bloodcraft: Overdeath&lt;ref name="PEN" /&gt;|Puns&lt;ref name="PEN" /&gt;|Deep-fried anything&lt;ref name="PEN" /&gt;}}
+|dislikes = {{Expand|Losing|The pits in [[Pitt Cola]]|Being wrong|Her family's negative history&lt;ref name=Ep108&gt;{{Cite episode|108}}&lt;/ref&gt;ref name="Ep210"|Mabel's silliness&lt;ref name=Ep108 /&gt; |Being called a fake|Wrinkles on her face}}
+|powers = Manipulation&lt;br&gt;Mini-golf&lt;br&gt;Singing&lt;br&gt;Gift-wrapping&lt;br&gt;Lying
+|weapons = 
+|quote = "Our family name is broken, and I'm gonna fix it!"
+|signature = [[File:Image (13).png|150px|link=]]
+|featured = Yes
+|minions = [[Pacifica's Friends|Her friends]] (former)
+|fate = Family lost some of its money and doesn't live at Northwest mansion anymore&lt;br&gt;Works at Greasy's Diner
+}}'''Pacifica Elise Northwest'''&lt;ref name="Ep210" /&gt; is the most popular girl in [[Gravity Falls, Oregon|Gravity Falls]]&lt;ref name="Ep107" /&gt; and the great-great-granddaughter of supposed town founder [[Nathaniel Northwest]].&lt;ref name="Ep108" /&gt; In the [[Timeline|summer of 2012]], during the stay of [[Dipper Pines|Dipper]] and [[Mabel Pines]] in Gravity Falls, Pacifica ended up forming a great rivalry with them, especially with Mabel. However, more interactions with her former foes and common people have led Pacifica to abandon her family's conceited attitude and their long, [[Northwest Cover-up|hidden history of crime]], treachery and cover-ups.&lt;ref name="Ep210" /&gt;
+
+Pacifica represents the llama symbol associated with the [[The Bill Cipher Zodiac|Bill Cipher Zodiac]], due to her being given one of Mabel's [[List of Mabel's sweaters|sweaters]] that bears said symbol in [[Weirdmageddon 3: Take Back The Falls|the finale]].
+
+==History==
+===Season 1===
+Pacifica first appears in "[[Double Dipper]]" at the [[Party at the Mystery Shack|Mystery Shack's party]]. [[Soos Ramirez]], the DJ for the evening, announces that there will be a karaoke contest and that the winner will win the party crown. Pacifica walks up to demand the crown, as she believes nobody can beat her at all. When Mabel asks [[Candy Chiu]] and [[Grenda Grendinator]] who she is, Candy explains that Pacifica is the most popular girl in town. When Soos explains that he can't simply give Pacifica the crown because she has to win the contest, she scoffs, asking Soos who would dare to compete against her; she uses Candy and Grenda as examples, derisively referring to them as "Fork Girl" (Candy) and "Lizard Lady" (Grenda).
+
+When Mabel steps up to the challenge and introduces herself, Pacifica refuses her offered handshake and scoffs, saying that "[Mabel] sounds like a fat old lady's name." She competes against Mabel in various events to decide who parties the hardest, refusing Mabel's attempts at friendliness and even commenting that Grenda's voice is "like a professional wrestler's." When Mabel receives louder applause at the end of the night, Pacifica glares at the crowd intimidatingly, which brings the results to a tie. Pacifica then approaches a sleeping [[Old Man McGucket]] with a dollar bill bribe, which convinces him to clap and tip Soos' improvised applause meter in her favor. After winning the party crown contest and the crown, she mistakenly thanks Soos as "Jorge" and invites the party-goers to an after-party on her parents' yacht, which makes the majority of them leave and brings the Mystery Shack party to a close.
+
+[[File:S1e8 pacifica.png|thumb|Pacifica's Pioneer Day speech.]]
+The victory does little to assuage Pacifica's dislike towards Mabel, however. During "[[Irrational Treasure]]," Pacifica and her parents, [[Preston Northwest|Preston]] and [[Priscilla Northwest]], are the guests of honor for the [[Pioneer Day]] event, as they are descendants of the supposed town founder, [[Nathaniel Northwest]]. From the stage, Pacifica encourages people in the crowd to come on and share their "Pioneer Day spirit," though her enthusiasm changes into anger when an excited Mabel climbs up and engages the crowd, leading the crowd in a chant of "USA!" Furious at being robbed the spotlight, Pacifica interrupts, informing Mabel that Pioneer Day is for "serious people" and declaring Mabel's nacho earrings and [[List of Mabel's sweaters|sweater]] of a puppy playing basketball silly. She further humiliates Mabel by commenting that she's "embarrassed for her." Pacifica then enthusiastically asks that everyone applaud a now-hurt Mabel off the stage. Once the spotlight is again hers, Pacifica animatedly asks the crowd, "Who wants to hear more about me?" Later in that same episode, when finding [[Stan Pines]] trying to pick the lock of the stocks he's being held in, Pacifica assures him that she will let him out if he says "that the Northwest family is the best family in Gravity Falls." When Stan asks if she wants that in writing, she hands him a piece of paper and pen; upon seeing that a disdainful remark against her was written instead, Pacifica calls the attention of several of the townsfolk and gets them to pelt Stan with tomatoes. Pacifica is later seen asking who is the [[Quentin Trembley|pantsless man]] that is chasing after a [[List of animals#Eagles|bald eagle]]. She dismisses Mabel's (accurate) explanation condescendingly, also telling her to "enjoy walking home" upon seeing Stan's car trapped in the mud. As she is driven away in her [[Northwest family's car|family's sedan]], an angry Dipper catches up to the car, informing her that "Nathaniel Northwest didn't found Gravity Falls, and [her] whole family is a sham," handing her the [[Northwest Cover-up|secret cover-up document]]. As the sedan drives away, Pacifica examines the proof and can be heard calling out to her mother in distress.
+
+[[File:S1e9 waddles hates pacifica.png|thumb|left|During their time travel, Pacifica wins [[Waddles]].]]
+During "[[The Time Traveler's Pig]]," Pacifica appears at the [[Mystery Fair]] and makes a rude remark about Mabel "[finding] her real twin" with some pigs. During one of the alternate timelines created by Mabel and Dipper's time-traveling, Pacifica is shown to have gotten to the weight-guessing game before Mabel and won Mabel's prized pig, [[Waddles]]. This horrifies Mabel, who convinces Dipper to go back in time and reverse the incident. At the end of the episode, Pacifica is seen being attacked by the chicken she won instead.
+
+Pacifica makes an extremely short cameo in "[[The Deep End]]" at the [[Gravity Falls Pool]], where only her hair can be seen.
+
+She makes another cameo in "[[Boyz Crazy]]," entering the [[Gravity Falls Civic Center and Buffet]] with [[Pacifica's friends|her friends]] to watch the [[Sev'ral Timez]] concert. Pacifica is seen buying tickets, then watching the concert while holding up a sign that says "Sev'ral Timez."
+
+In "[[Gideon Rises]]," Pacifica is shown at home through one of [[Gideon Gleeful|Gideon's]] surveillance cameras, throwing darts at a picture of Mabel.
+
+===Shorts===
+In "[[Mabel's Guide to Color]]," Pacifica takes part in Mabel's survey of Gravity Falls' favorite colors, declaring hers to be "hot pink."
+
+===Season 2===
+[[File:S2e3 paz about to hit.png|thumb|Pacifica demonstrates her high skills in miniature golf.]]
+In "[[The Golf War]]," Pacifica and her family arrive at the [[Ye Royal Discount Putt Hutt|mini-golf course]] just as Mabel missed a hole-in-one shot on the windmill hole. They proceed to face off with the Pines family and Soos, with Pacifica giving a different insulting nickname to each one. Dipper makes a retort about how she's doing, now that she knows her great-great-grandfather is a fraud. Pacifica happily replies that it has all worked out, stating that her family's wealth "makes problems go away." Soon after, Mabel publicly insults Pacifica and challenges her to a rematch. After discovering the [[Lilliputtians]], Mabel has them sabotage Pacifica's game for her. However, one group decides to kill Pacifica instead, requiring Mabel to save her. After they work together to escape from the Lilliputtians, Pacifica grudgingly accepts both Mabel's apology and an offer of a ride home. It is shown in the episode that Pacifica's life, despite being filled with riches and luxury (she lives in [[Northwest Manor|a mansion]] with fountains and peacocks), isn't as great as it seems; for example, she is unfamiliar with common behavior like eating in the car or even sharing. Pacifica's parents also pressure her to uphold the family name and don't provide much moral support, as they often put important parties and business matters before their daughter.
+
+In “[[Society of the Blind Eye]]” she is mentioned on a memory tube alongside her father, showing that they both had traumatic pasts, which they wanted to forget.
+
+In the episode "[[Northwest Mansion Mystery]]," the Northwest family has a practice dinner for their [[Northwest Fest|annual party]] taking place the following day. Suddenly, various objects around the manor float and attack Pacifica and her parents. She is then told by her father to enlist Dipper Pines to get rid of the "[[Archibald Corduroy|problem]]." Dressing up in attire so she isn't recognized at the shack, she does as told and approaches Dipper with the request at the [[Mystery Shack]]. Though he refuses at first, Dipper ultimately accepts, in return for Pacifica inviting Mabel and her friends to the party.
+
+Arriving at the manor, Pacifica changes Dipper's outfit into a formal one, suited for the occasion. Pacifica then points him in the direction where the paranormal activity has been happening the most. Dealing with a category 10 ghost, they run for their lives, looking for a silver mirror to trap the ghost in. When they reach a sparkling clean white room, Pacifica prevents herself and Dipper from entering, as their shoes were dirty and she didn't want to mess up her parents' most prized carpet pattern. The two have an argument, which lands them into a secret room. The ghost finds them and flies at Pacifica, but she is saved by Dipper, who traps the ghost in a silver hand mirror. Grateful, Pacifica hugs Dipper, but not for too long as she realizes what she is doing and tries to pay him to not talk about it. With her parents receiving the news, Pacifica bids Dipper farewell so he could finish off the ghost although she wanted him to stay for the party. Not long after, Dipper returns, being informed by the ghost that he only attacked for revenge because of the promise the Northwests broke 150 years ago. Pacifica begins to despair that Dipper is mad at her for her deception; although she knew the truth, she couldn't tell him because of her parents. Later, the ghost escapes and attacks everyone in the manor, turning them into wood. With Dipper's encouragement, Pacifica, wanting to change the error of her ancestors' ways, does the only thing that will stop the ghost: opening the manor gates and allowing common folk into the party. With this done, the curse is lifted, the ghost moves on, and everyone reverts to their original state. Later, Pacifica and Dipper enjoy each other's company and gleefully mess up the Northwests' rug with their muddy shoes.
+
+In "[[The Last Mabelcorn]]," a picture of her from "Northwest Mansion Mystery" is shown as [[Bill Cipher]] mentions picking his next pawn.
+
+In "[[Dipper and Mabel vs. the Future]]," Pacifica makes a very brief appearance in town alongside her parents, as Dipper flies over the townsfolk.  
+[[File:S2e19 stan the resistance chef.jpg|thumb|Pacifica among other townsfolk ]]
+In "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]," Pacifica attempts to stop her father from offering his servitude to Bill Cipher, only to witness her father's face be disfigured by Bill.
+
+In "[[Weirdmageddon 2: Escape From Reality]]," Pacifica is revealed to have avoided capture or madness and has joined Stan's group of survivors, who reside in the Mystery Shack. However, she was revealed to have been dressing in a potato sack by that time, as opposed to her usual sophisticated fashions.
+
+[[File:S2e20 This is freaky.png|thumb|left|Pacifica learns about her connection to the zodiac.]]
+In "[[Weirdmageddon 3: Take Back The Falls]]," Pacifica is part of the resistance against Bill Cipher. After tearfully witnessing her parents on the [[Bill's Throne|throne of agony]], she joins the rescue group when they all agree to save [[Ford Pines|Ford]] and the other captured civilians. After a happy reunion with her family, she takes part in the [[Zodiac]] ritual by representing the llama symbol (made ironic by her wearing Mabel's llama sweater at the time). However, when the ritual fails (due to Stan's stubbornness), Pacifica is turned into a banner alongside [[Robbie Valentino]], [[Gideon Gleeful]], [[Wendy Corduroy]], [[Soos Ramirez]] and [[Old Man McGucket]].
+
+After [[Bill Cipher]] is defeated, Pacifica is seen with her parents outside the sold [[Northwest Manor]], and she is seemingly horrified when her mother informs her that she can only have one pony now. She later attends Dipper and Mabel's birthday party, where Pacifica bought each of them gifts (a Ghost Harassers' box set for Dipper and a golf club for Mabel), jokingly stating that she broke a nail while wrapping them. Pacifica's signature is seen alongside many other signatures on a note which was given to Dipper by Wendy as a parting gift so that he can remember all of his friends in Gravity Falls.
+
+==Personality==
+Up until "[[Northwest Mansion Mystery]]," Pacifica was a stuck-up, egotistical, arrogant, snotty and mean girl who was also a stereotypical popular girl as she had money, style and talent. She was a diva who looked down badly on "weirdos" such as [[Mabel Pines|Mabel]] and her friends, [[Candy Chiu|Candy]] and [[Grenda Grendinator|Grenda]],&lt;ref name="Ep107" /&gt; and lorded her ancestry over the people of [[Gravity Falls, Oregon|Gravity Falls]].&lt;ref name="Ep108" /&gt; Her parents spoiled her and seemed to encourage her behavior,&lt;ref name="Ep108" /&gt; which had greatly affected her psyche, to the point of valuing what her parents drive into her: money, winning, and looks.&lt;ref name="Ep203" /&gt; In "[[The Golf War]]," Pacifica showed minor signs of humbling after almost being left for dead at the hands of the [[Lilliputtians]]. She is shown to be still adjusting to her new lifestyle after the events of "[[Northwest Mansion Mystery]]," which is shown when she is not helping build the [[Shacktron|robot]] and refusing to touch [[Old Man McGucket|McGucket]]'s hand. After [[Bill Cipher]] is defeated, Pacifica willingly attends [[Dipper Pines|Dipper]] and Mabel's birthday party and bought each one of them gifts which she had wrapped herself. Pacifica is smiling as she notes this and proudly shows off her hands covered in strips of tape and glue stains, indicating that she is happy to be adjusting to doing actual work now.
+
+Pacifica seemed to think that her family is better than everybody else's and that they are perfect. When Dipper gave her undeniable proof of her family's fraudulence, she did not take it very well initially but eventually got over it because "[money] makes problems go away."&lt;ref name="Ep203" /&gt; It is revealed in "[[Northwest Mansion Mystery]]" that Pacifica is a tragically misguided character who only acts the way she does because her parents keep her in line with their tight standards on what being a Northwest entails with Pavlovian behavioral conditioning, possibly combined with abuse, to which she is always forced to obey despite her objection. Ultimately, with Dipper's support, Pacifica makes a breakthrough by setting herself aside from the other Northwests, displaying altruistic traits when her parents tried to dissuade her otherwise. She also has a complete change of heart towards everyone and becomes a friend to the common folk of the town, including the Pines family. At the end of "[[Northwest Mansion Mystery]]," she is even seen enjoying trashing her parents' favorite carpet with Dipper.
+
+Under her strict upbringing, Pacifica has been taught that certain actions are unfitting of the upper class, such as eating in the car. She has also shown a certain amount of naivety in regards to common acts of kindness such as sharing,&lt;ref name="Ep203" /&gt; which she struggled to break out of.
+
+Pacifica's sarcastic attitude and short-temper continue despite her eventual change of heart. In "[[Weirdmageddon 3: Take Back The Falls]]," she is aggressive towards Mabel and Dipper during [[Weirdmageddon (event)|Weirdmageddon]], such as threatening to sue the resistance members if she dies during the rescue mission. Furthermore, Pacifica remains interested in fashion and strongly dislikes wearing something she considers "unfashionable," with few exceptions. For example, in "[[The Golf War]]," she compliments [[Soos Ramirez|Soos]]' "W-neck" idea. Pacifica was reluctant to wear Mabel's llama sweater despite the necessity for the Zodiac ritual but relents after Mabel glares at her.
+
+In the ''[[Gravity Falls: Lost Legends]]'' story "Face It," Pacifica is shown to be obsessed with her looks as she was raised by parents to be perfect no matter what and that beauty is everything. By the end of the story, though, she understands that looks aren't everything. On the site [[Shmeb-You-Unlocked]], it is also revealed that Pacifica is secretly very good at puns, is a "Level 100 DeathSlayer" on the videogame ''Bloodcraft: Overdeath'', she works at [[Greasy's Diner]] after Weirdmageddon, and her favorite food is anything that is deep-fried.&lt;ref&gt;https://partners.disney.com/shmeb-you-unlocked/book-4&lt;/ref&gt;
+
+==Appearance==
+[[File:Pacifica Northwest flaunt.png|right|162x162px]]
+Pacifica has long bleach blonde hair with bell-shaped bangs and dark blue eyes. Pacifica usually wears a purple jacket with a short lavender dress, a periwinkle belt, and black leggings with off-white boots. She wears heavy purple eyeshadow and lavender hoop earrings.
+
+During Pioneer Day, Pacifica wore a light turquoise dress with a purple belt around it, and a yellow belt buckle in the front. She also wears black leggings underneath her off-white boots and has a coonskin cap. Attached to her ears are purple arrowhead earrings, and she has a skinny purple bracelet around her arm. She is still wearing the heavy purple eyeshadow.
+
+Pacifica experiences a design change going into Season 2. Her hair has a strip in it and more hollow, as you can see under it. Her eyes are no longer partially covered by her hair, which is now fully seen.
+
+When playing miniature golf, Pacifica wears a purple polo shirt (with her monogram stitched in pink on the right side of her chest), a white skirt, a white glove on her right hand, a purple wristband on her left arm, pink socks with purple diamond patterns, diamond earrings, and white golfing shoes. At her fancy party, Pacifica started off wearing a simple "lake foam green" dress and has notable waves in her hair. The dress additionally has a green waistband with darker green trim, matching green gloves, a matching choker with a diamond set in it and the diamond earrings from her golfing outfit. She later wears a purple dress with black puffy shoulder sleeves (and a similar black rim at the bottom of the gown), an oval purple neck-piece, and earrings sporting two diamonds per ear. She wears lighter purple-pinkish high heel shoes with a diamond on each.
+
+However, during Weirdmageddon, when she joined the band of survivors associated with Stan taking shelter inside the Mystery Shack, Pacifica was reduced to wearing a potato sack that was remade into a makeshift dress, as opposed to her usual fine clothing. Later, she wore a yellow llama sweater provided to her by Mabel. Afterwards, she resumed wearing her typical outfit.
+
+==Relationships==
+===[[Preston Northwest]] and [[Priscilla Northwest]]===
+[[File:S2e3 Northwest parents.png|thumb|left|Pacifica's parents would rather attend a party than watch her mini golf tournament.]]
+Pacifica's relationship with her parents is strained. While they appear united in their disdain for ordinary people, Preston and Priscilla pressure their daughter, reminding her to place a high value on winning and looks. They do not provide emotional support for her as their own matters, to the point that they do not witness her Golf-Off against Mabel in favor of attending a party.
+
+It is revealed in "[[Northwest Mansion Mystery]]" that her parents are very controlling, having conditioned Pacifica to immediately fall into line at the sound of a bell, which her father rings when she is somehow defying orders. Her mother is also seen to be very fussy and picky about Pacifica's manners and attire, scolding her for wearing a "lake foam green" dress as opposed to "sea foam green," and remaining uncaring when Pacifica insists she likes the first dress (though Pacifica ends up wearing a different dress entirely). These circumstances explain Pacifica's inability to defy her parents, though by the end of the episode, with Dipper's support, she chooses to open the mansion gates to save everyone, against her father's orders. Afterward, she takes joy in stepping on her parents' favorite carpet pattern with muddy shoes, asserting her newfound freedom.
+
+By "Weirdmageddon Part 1," Pacifica has seemingly conquered her fear of Preston, as she doesn't hesitate to disagree with him when he offers Bill Cipher his allegiance and her father does not use the bell to silence her. She reacts with horror when Bill disfigures him, but makes no move towards him and instead runs to her mother. This interaction implies that Pacifica is closer to her mother than she is to her father, as Priscilla is the one Pacifica goes to when she is distressed.
+
+Pacifica is visibly affected by her parents' being made a part of [[Bill Cipher]]'s throne: while she recognizes they're "bad," she believes even they don't deserve such a fate. After the throne is dismantled, Pacifica and her parents are happily reunited. She also looks to them for approval to take McGucket's when taking her place as part of the zodiac. They encourage her, telling her to do what "nobody in [their] family has done: touch the hillbilly."
+
+In the ''Gravity Falls: Lost Legends'' story "Face It," it is revealed that Pacifica's parents put pressure on her to maintain her looks, telling her that beauty is everything. It's also shown that while Pacifica was younger, Priscilla only read her the first part of "The Ugly Duckling," then ripped out the remaining pages of the book so that Pacifica wouldn't learn about the real ending of the story, instead believing that the duckling never made any friends because of its looks.&lt;ref name="GFLL" /&gt;
+
+===[[Mabel Pines]]===
+[[File:S2e3 glaring each other down.png|thumb|Mabel and Pacifica's opposite personalities tended to clash.]]
+It's noted that Pacifica's serious and proud demeanor is arranged to be a complete contrast to Mabel's sillier and empathetic nature. Since first meeting her at a party, Pacifica had been a rival towards Mabel, disliking that Mabel was getting more attention than her. She's very competitive, wanting to beat Mabel by any means and have people recognize her instead. She doesn't hesitate to insult or humiliate Mabel, calling her "silly" and embarrassing her in front of the audience during Pioneer Day, despite Mabel's repeated attempts at friendship.
+
+While their rivalry comes to its critical point during the mini-golf competition, Pacifica seems to let some of the animosity go by the end of "The Golf War," complimenting Mabel on her mini-golfing abilities as they work together to defeat the Lilliputians. She is also less reluctant to being taken back to Northwest Manor by the Pines family and to Mabel's offer of a taco. In "Weirdmageddon 3: Take Back The Falls," Pacifica attempts to maintain a facade of superiority by refusing to wear a sweater that Mabel gave her at first, even saying that she still dresses better than Mabel, despite being dressed in a potato sack at the time. However, Pacifica is part of the rescue team sent in to save Ford Pines. After Bill's defeat, she attends Dipper and Mabel's birthday party and has bought both of them gifts, which she wrapped by herself. Her gift to Mabel is a set of mini-golf clubs.
+
+Mabel is also aware of Pacifica's close friendship with Dipper and takes pleasure in teasing them, with their hug in "Northwest Mansion Mystery" being a primary example. In "Lost Legends," she makes a sweater for Pacifica and accidentally takes a spell from [[Mr. What's-His-Face]] when she distracted him at the last second. At the end of the story, Pacifica accidentally texts Mabel about her and Dipper's hug, which leads to Mabel teasing her. She denies their hug and ends the conversation by threatening to send her butler to break Mabel's legs. A cryptogram reveals that Pacifica thinks about the twins daily while working at Greasy's Diner after the end of summer.&lt;ref name="PEN" /&gt;
+
+===[[Dipper Pines]]===
+[[File:S2e10 and then theres me.png|thumb|left|A despairing Pacifica opens up to Dipper.]]
+&lt;!-- DO NOT ADD ANYTHING ABOUT DIPPER AND PACIFICA HAVING ANY SORT OF ROMANTIC RELATIONSHIP OR CRUSH, NOT EVEN "POSSIBLY," NO MATTER WHAT YOUR ARGUMENT IS. "Relation Shipping" IS THE ONLY RELEVANT POST REGARDING THIS. --&gt;
+Pacifica did not associate much with Dipper, dismissing him as "lame." They possessed a mutual dislike for each other mainly due to Pacifica's early mistreatment of Mabel as well as her snobby personality and wealthy lifestyle. Despite Mabel and Pacifica overcoming their differences in "The Golf War," Dipper remained reluctant to accept her, reminding others that she's "the worst." It would not be until "Northwest Mansion Mystery," when she enlists Dipper's help to get rid of a ghost in her home, that they began to be amicable: after the two of them work together to capture the ghost, Dipper declares her "not that bad," a sentiment that Pacifica seems to share, as she welcomes him to stay at the party and seems glad when he appears to accept.
+
+This acceptance nearly became strained when Dipper discovered the Northwest family (with Pacifica's active participation) had tricked him into dealing with the ghost to save themselves the "shame" of inviting regular townspeople to the party, with Dipper calling her "another link in the world's worst chain." She is remorseful of both her and her family's long list of crimes and is shown to have taken Dipper's words to heart when she rebels against her parents' wishes and lets the townspeople in to defeat the ghost. She and Dipper make amends after that, even sharing a moment of rebellion as they stomp mud on her parents' favorite carpet pattern.
+
+In "Weirdmageddon 3: Take Back The Falls," Pacifica is slightly less aggressive to Dipper in comparison to her interactions with Mabel, though she still threatens to sue him and the other resistance members if she dies during the rescue. After Bill is defeated, she is seen at Dipper and Mabel's birthday party, having brought presents for them and regarding that, she wrapped both of them herself. Her gift to Dipper is a DVD set of his favorite show, [[Ghost Harassers]]. Pacifica's signature is seen alongside many others on the note given to Dipper by Wendy as a parting gift so that he can remember them.
+
+Pacifica and Dipper are mentioned in the [["Old Man" McGucket's Conspiracy Corner Marathon|Conspiracy Corner]] segment "[[Relation Shipping]]," where McGucket implies that the two may be romantically interested in each other. However, this is followed by a clip of Dipper and Mabel recoiling in disgust. In [[Gravity Falls: Journal 3|Journal 3]], Dipper mentions that Pacifica "looks kind of okay in an evening dress" and "smells like champagne and flowers" when she hugged him. He then questions if there was "some vibe" between the two of them. However, this sentence is crossed out, similar to earlier sentences about Wendy, though Mabel read the sentence, wrote a poem, and told Dipper to start combing his hair.
+
+In the ''[[Gravity Falls: Lost Legends]]'' story "Face It," Dipper becomes angry with Pacifica when [[Mr. What's-His-Face]] takes Mabel's face after Pacifica uses [[Journal 1]] to summon him. Later, after they get captured while trying to save Mabel, Pacifica reveals that she's under a lot of pressure from her parents, believing that without her looks, she isn't sure who she is. Dipper reassures Pacifica that she is more than just a pretty face and shouldn't care what her family thinks. After Pacifica gives up a chance for Mr. What's-His-Face to improve her looks, instead choosing to save Dipper and Mabel, they all escape. Pacifica thanks the twins for helping her realize that she shouldn't obsess over her looks. At the end of the story, [[Shmebulock]] reveals a text conversation between Mabel and Pacifica, with Pacifica believing it was Dipper before Mabel reveals that Dipper doesn't have a phone. Regarding Pacifica's relationship with Dipper. Mabel suggests that Pacifica has romantic feelings for Dipper, which Pacifica vehemently denies.
+
+In ''[[Don't Color This Book! It's Cursed!]]'', Mabel suggests Dipper and Pacifica as a future couple. While Dipper's first response is to reject the idea, Mabel establishes that such a relationship would be after Pacifica is fully "cured" of her rich-kid egotism by the twin's friendship with her. Dipper's following reaction is "hmmm..." before the book moves on.
+
+==Sightings==
+{{Appear|107|108|109|115nl|117nl|120nl|short10|203|207m|209l|210|215p|217nl|218|219|220}}
+{{Appear|MDB|GFLOTGG}}
+
+==Quotes==
+{{Quote|Honestly, who's gonna compete against me? [[Candy Chiu|Fork girl]]? [[Grenda|Lizard lady]]? Ha ha ha!|Pacifica Northwest|Double Dipper}}
+{{Quote|Aw, 'it' thinks it's gonna win. Wait, did you hear that? People cheering for the weird girls? Yeah, me neither.|Pacifica insulting Mabel|Double Dipper}}
+{{Quote|Well, if it isn't the Pines family. [[Soos Ramirez|Fat]], [[Stan Pines|old]], [[Dipper Pines|lame]], [[Mabel Pines|braces]].|Pacifica insulting Soos, Stan, Dipper, and Mabel|The Golf War}}
+{{Quote|Great, actually! That's the thing about money! It makes problems go away!|Pacifica to Dipper|The Golf War}}
+{{Quote|Like, let's do this.|Pacifica Northwest|The Golf War}}
+{{Quote|Can I pay you to pretend that never happened?|Pacifica to Dipper|Northwest Mansion Mystery}}
+{{Quote|You wanna know why this room was locked up? This is what I found in here. A painted record of every horrible thing my family's ever done: lying, cheating. And then there's me: I lied to you just because I'm too scared to talk back to my stupid parents. You were right about me, I ''am'' just another link in the world's worst chain.|Pacifica to Dipper|Northwest Mansion Mystery}}
+{{Quote|My mom always said people judge a book by its cover. I need my cover, Dipper. Because without it... I'm not sure who I really am.|Pacifica to Dipper|Gravity Falls: Lost Legends}}
+{{Quote|Hey! Even in a sack, I still look better than you!|Pacifica to Mabel|Weirdmageddon 3: Take Back The Falls}}
+{{Quote|Just so you all know: if I die, I'm suing all of you!|Pacifica Northwest|Weirdmageddon 3: Take Back The Falls}}
+{{Quote|The world's endless game of hopscotch?|Pacifica, after Ford drew the Zodiac|Weirdmageddon 3: Take Back The Falls}}
+{{Quote|Ah, my hair!|Pacifica, after getting her hair burnt|Weirdmageddon 3: Take Back The Falls}}
+{{Quote|Hey, you two. When are you gonna open your presents already? I broke a nail wrapping them.|Pacifica to Dipper and Mabel at their birthday party|Weirdmageddon 3: Take Back The Falls}}
+
+==Trivia==
+*Her name is a pun on the "{{w|Pacific Northwest}}" region of North America, a region containing Oregon, the state in which the show is based and where creator [[Alex Hirsch]] spent his summers as a kid with his family. The name "'''Pacifica'''" means "peaceful." 
+*During [[Season 1]], Pacifica became a relatively popular character.
+*Alex Hirsch didn't like the character because she was created as Mabel's diametric opposite and as such was a total terror compared to Mabel. She began getting further character development in [[Season 2]], partially because of this and partially because it was decided in making that season to give most characters more depth.&lt;ref name="AMA" /&gt;
+*Pacifica's favorite color is hot pink, despite the fact that purple is her signature color.&lt;ref&gt;{{Cite episode|short10}}&lt;/ref&gt; In contrast, Mabel's favorite color is purple, despite pink being the color of her signature sweater.
+*She is unfamiliar with the concept of sharing and can't even pronounce the word correctly—when Pacifica did try to pronounce it, she pronounced it as "SHAW-ring."&lt;ref name="Ep203" /&gt;
+*In "[[Society of the Blind Eye]]," one of the memory tubes in "The Hall of the Forgotten" has "Pacifica Memories" written on it, meaning that Pacifica had her memory erased at least once.
+*There are several indications of Pacifica's connection to the Zodiac, as she was given the llama sweater in "[[Weirdmageddon 3: Take Back The Falls]]." In addition, there is a painting featuring llamas in Northwest Manor's hidden room in "[[Northwest Mansion Mystery]]." In ''[[Gravity Falls: Lost Legends|Lost Legends]]'', she owned a stuffed llama toy.
+*In the [[Shmeb-You-Unlocked|website]] unlocked from a series of codes in ''Lost Legends'', the following trivia about Pacifica was revealed:
+**Pacifica's blood-type is 'Blue', which is a play on words; "Blue blood" means a line of royalty or noble birth, as her [[Nathaniel Northwest|ancestor]] is known as the town founder to the people of Gravity Falls.
+**Her net worth is ''"YOWZA,"'' implying she is insanely wealthy. 
+**She is the winner of the Little Miss Gravity Falls Preteen Beauty Pageant and a winner of the Northwest Scholarship for Northwests to Northwest Private School sponsored by the Northwests.
+**She has been featured in Wealthstyles of the Rich and Cashulous on the Jealousy Network.
+**Her hobbies are mini golf, beauty pageants, pony stacking and foxhunting.
+**Her natural hair color is "inconclusive," likely a reference to both her parents being brunettes, giving credence to the idea that her blonde hair is dyed or she may have inherited that trait from a recessive gene (1:4 odds). Mabel and Dipper also remarked regarding it, as Mabel says ''"Your parents are both brunettes. Let's get real, girl,"'' and Dipper says ''"....out of your probably fake blond hair.""''
+***It is also implied along with it that she might be adopted or that Preston is not her biological father, as in a secret story from [[This Is Not A Website Dot Com]], Bill Cipher (pretending to be a statue of Nathaniel Northwest) calls her a "little fake blonde impending paternity test." Besides the fact that Preston and Priscilla fight and Preston's weird "grown up masquerade parties."
+**Despite saying her favourite food is "Pheasant stuffed with lobster stuffed with ravioli stuffed with only the most ironic New Yorker cartoons," Pacifica's secret actual favorite food is deep-fried anything.
+**She has a secret hobby of playing a first-person shooter called ''Bloodcraft: Overdeath''. She is a level 100 Deathslayer, and her gamertag is "PLATINUMPAZ". ''Bloodcraft: Overdeath'' may be a reference to the video game franchise ''Warcraft'' and the game ''Overwatch'', both developed by Blizzard Entertainment.
+[[File:Pacifica working at Greasey’s Diner concept art.png|thumb|Concept art of Pacifica's post-[[Weirdmageddon (event)|Weirdmageddon]] life, working at [[Greasy's Diner]].]]
+* At Momocon in 2017, Alex Hirsch stated that he imagined Pacifica getting a side job at [[Greasy's Diner]] and working with [[Susan Wentworth|Lazy Susan]] post her family losing all their money and Northwest Manor. &lt;ref&gt;{{cite web |url= https://vraikaiser.com/2017/07/06/an-interview-with-alex-hirsch/|title= An Interview With Alex Hirsch|author=Vrai Kaiser |date= July 6, 2017|archiveurl= https://web.archive.org/web/20201114235330/https://vraikaiser.com/2017/07/06/an-interview-with-alex-hirsch/|archivedate= 2020-11-14}}&lt;/ref&gt;&lt;ref&gt;https://x.com/TheMysteryofGF/status/883005799328604160&lt;/ref&gt; This was confirmed in a code found on the [[Shmeb-You-Unlocked]] website that states, Pacifica did get a job there and still thinks about the Pines twins daily. Bill also references this future in the secret story hidden in [[This Is Not A Website Dot Com|ThisIsNotAWebsiteDotCom.com.]]
+*Pacifica was an inspiration for [[Matt Braly]] when creating [[w:c:amphibia:Anne Boonchuy|Anne Boonchuy]], the protagonist of his own show ''[[w:c:amphibia:Amphibia (series)|Amphibia]]'', as he wanted Anne to go through a similar arc as Pacifica, from being a self-centered girl to improving and becoming a better person.&lt;ref name="anneboonchuy"&gt;{{Cite web|url=https://twitter.com/DisneyChannelPR/status/1136683048345395201|title=Some of #Amphibia creator @radrappy's inspirations for Anne stemmed from his work on the character Pacifica Northwest in #GravityFalls. He wanted Anne to go through a similar redemption arc &amp; become a character people rooted for. The series premieres June 17 on #DisneyChannel.|format=Tweet|website=Twitter|author=Disney Channel TV PR [@DisneyChannelPR]|date=June 6, 2019|archiveurl=https://web.archive.org/web/20220613160744/https://twitter.com/DisneyBrandTVPR/status/1136683048345395201|archivedate=2022-06-13}}&lt;/ref&gt;
+*In the This Is Not A Website Dot Com website, Pacifica's full name is misspelled as "Pacifica ''Elisa'' Northwest". 
+*In the This Is Not A Website Dot Com website, a hidden code states that Archibald and the other "lumberfolks spirits" are protecting Pacifica.
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Characters}}
+[[de:Pacifica Northwest]]
+[[es:Pacífica Noroeste]]
+[[ru:Пасифика Нортвест]]
+[[nl:Pacifica Northwest]]
+[[pt-br:Pacífica Noroeste]]
+[[pt:Pacifica Northwest]]
+[[Category:Season 1 characters]]
+[[Category:Season 2 characters]]
+[[Category:Supporting characters]]
+[[Category:Females]]
+[[Category:Former antagonists]]
+[[Category:Kids]]
+[[Category:Northwest family]]
+[[Category:Teenagers]]</text>
+      <sha1>hwoekadshkercosp81rwo8c0prq2qo6</sha1>
+    </revision>
+  </page>
+</mediawiki>

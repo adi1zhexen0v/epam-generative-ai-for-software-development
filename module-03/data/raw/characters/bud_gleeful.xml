@@ -1,0 +1,169 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Bud Gleeful</title>
+    <ns>0</ns>
+    <id>2150</id>
+    <revision>
+      <id>614738</id>
+      <parentid>609954</parentid>
+      <timestamp>2026-10-24T21:06:21Z</timestamp>
+      <contributor>
+        <username>R34l R1ch4rd N1x0n</username>
+        <id>33041306</id>
+      </contributor>
+      <minor/>
+      <origin>614738</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="12957" sha1="mn6r12o7fo7lzgynvq7u3p9adbkpd0f" xml:space="preserve">{{Character
+|name        = Bud Gleeful
+|featured = yes
+|image       = S1e4 bud talks to stan.png
+|first       = [[The Hand That Rocks the Mabel]]
+|last        = [[Weirdmageddon 3: Take Back The Falls]]
+|voice       = [[Stephen Root]]
+|inspiration = "The Family Man" from Family Auto Mart&lt;ref name="Inspiration"&gt;{{Cite web |url=http://www.reddit.com/r/gravityfalls/comments/1kgq85/i_am_alex_hirsch_creator_of_gravity_falls_ask_me/cbotjao |title=I am Alex Hirsch, creator of Gravity Falls. Ask me anything! |work=Reddit|accessdate=April 12, 2015 |date=August 16, 2013}}&lt;/ref&gt;&lt;ref&gt;{{Cite web |url=http://www.familyautomart.com/history.php |title=Family Auto Mart |accessdate=April 12, 2015 |author="The Family Man"}}&lt;/ref&gt;
+|fullname    = Buddy Gleeful&lt;ref name=Ep104&gt;&lt;/ref&gt;
+|alias       = 
+|birthday    = 
+|occupation  = Piano player&lt;br&gt;Used car salesman&lt;br&gt;[[Tent of Telepathy]] employee&lt;br&gt;[[Blind Eye Society]] member (former)
+|alliance    = [[Gleeful's Auto Sale]]&lt;br&gt;Tent of Telepathy&lt;br&gt;Blind Eye Society (former)
+|goal        = To make money&lt;ref name=Ep104&gt;{{Cite episode|104}}&lt;/ref&gt;&lt;br&gt;To erase memories of the supernatural (former)&lt;br&gt;To become mayor of [[Gravity Falls, Oregon|Gravity Falls]]&lt;ref&gt;{{cite book|DAMGTMANF}}&lt;/ref&gt;
+|home        = [[Gleeful residence]], [[Gravity Falls, Oregon]]
+|family      = [[Mrs. Gleeful]] (wife)&lt;br&gt;[[Gideon Gleeful]] (son)
+|pets        = 
+|friends     = {{Expand|[[Blind Ivan]] (former)|[[Tats]] (former)|[[Sprott]] (former)|[[Toby Determined]] (former)|[[Woodpecker guy]] (former)|[[Unnamed woman in blue]] (former)|[[Unnamed man in pink]] (former)}}
+|minions     = 
+|enemies     = [[Stan Pines]] (former)
+|likes       = 
+|dislikes    = The supernatural
+|powers      = Piano and organ playing&lt;ref name=Ep104/&gt;&lt;ref name=Ep120&gt;{{Cite episode|120}}&lt;/ref&gt;
+|weapons     = 
+|quote       = "Why, [[Stan Pines|Stanford Pines]], what a delight!"
+|signature   = [[File:Bud Gleeful signature.png|80px|center]]
+}}'''Buddy "Bud" Gleeful''' is the father of [[Gideon Gleeful]], who, despite his friendly nature, is a known con-man who supports questionable business, such as his son's [[Tent of Telepathy|fraudulent psychic act]] and his own [[Gleeful's Auto Sale|shady car business]]. He's also a former member of the [[Blind Eye Society]].
+
+==History ==
+=== Early life===
+[[File:S2e8 robbie squirt.png|thumb|left|Gleeful's Auto Sale advertises the birth of Gideon Gleeful.]]10 years prior to [[Dipper Pines|Dipper]] and [[Mabel Pines|Mabel's]] arrival in [[Gravity Falls, Oregon|Gravity Falls]], Bud founded and ran [[Gleeful's Auto Sale]], and later, his [[Mrs. Gleeful|wife]] gave birth to their only son, [[Gideon Gleeful|Gideon]]. Through his son's manipulation of the paranormal in Gravity Falls, the Gleeful family successfully created the [[Tent of Telepathy]], a tourist trap advertising Gideon as a child psychic. Due to his son's horrific tantrums, however, Bud sought to join the illicit [[Blind Eye Society]] under the leadership of [[Blind Ivan]], intending to suppress the memories of these violent outbursts alongside keeping the town's supernatural secrets hidden. It is quite possible he oversaw the brainwashing of his wife, whose memories can be seen in the [[Headquarters of the Blind Eye Society]] beneath the [[Gravity Falls Museum of History]].
+
+===Season 1===
+[[File:S1e4 Why Stanford Pines.png|thumb|right|Bud giving Stan a big welcome.]]Bud can be heard narrating a TV advert for the Tent of Telepathy in "[[The Hand That Rocks the Mabel]]," and joyfully welcomes spectators into the attraction himself, instructing guests to place their cash into Gideon's "psychic sack." He then accompanies Gideon on playing the piano during his performance, and later meets with [[Stan Pines|Stan]] over Mabel's date with his son. While the two eventually agree to forge a business partnership between their tourist traps during the relationship, Gideon quickly breaks off the engagements after swearing vengeance on the entire [[:Category:Pines family|Pines family]]. Bud swiftly sides with his son, thus ending the terms of their contract and making the two enemies once more.[[File:S1e11 wish i was a highway.png|thumb|left|Bud trying to sell one of his cars.]]Later, in "[[Little Dipper]]," it is revealed that Bud sells used cars, although most of the vehicles are worn-out and broken. While Bud's wife seems to be terrified by her own son, Bud thinks otherwise, even though Gideon often manipulates his father and verbally abuses him. Later in the episode, after Gideon's plan to take over the [[Mystery Shack]] fails, Bud tells his son he'll get his revenge on the Pines family one day, but Gideon angrily tells him it's not just about revenge: he wants the Shack because of the hidden secret inside the Shack.
+
+In "[[Dreamscaperers]]," Bud is heard once again narrating a commercial for Tent of Telepathy. Far later in the episode, he partially destroys the Mystery Shack sign with a wrecking ball on his son's orders.[[File:S1e20 Bud gets his painting back.png|thumb|right|Bud gets his painting back.]]In "[[Gideon Rises]]," Bud is first seen playing the piano for Gideon when he unveils the Mystery Shack's Grand Closing and their new temporary mascot [[Waddles]] (or "Li'l Gideon Jr." as they call him). Soon after, he retrieves his clown painting that was stolen by Stan, and asks Gideon why he is spending his time reading ''[[Journal 2]]'' instead of celebrating his newly gained property. Gideon then reveals to him the secret behind the journals and what his true intentions are. Afterward, when Gideon is searching for the other journals, he tells him that he has "guests," who are actually Dipper and Mabel trying to regain the Mystery Shack by force. After they fail, Gideon runs in the Shack with ''[[Journal 3]]'' and yells at Bud and his wife to get out; they are then frightened and quickly leave without hesitating. Later, right after the explosion of the [[Gideon-bot]], he is seen trying to sell a Gideon T-shirt. Near the end of the episode, Bud is quoted in the [[Gravity Falls Gossiper#Known Articles|newspaper]] supporting Gideon's arrest, implying that it was time for his son's attitude to change.
+
+===Shorts===
+In "[[TV Shorts 1]]," Bud provides the voiceover when ''[[Li'l Gideon's Big House!]]'' experiences "technical difficulties," telling viewers that the show will return after the [[Gravity Falls Maximum Security Prison|prison]] riot has been contained.
+
+===Season 2===
+In "[[Society of the Blind Eye]]," it is revealed that Bud is a member of the Blind Eye Society. However, after Dipper, Mabel, [[Soos Ramirez|Soos]], [[Wendy Corduroy|Wendy]], and [[Old Man McGucket]] find the society, and the society members are defeated by them, his memories about the society are erased along with the other members. According the [[List of cryptograms/Episodes#Society of the Blind Eye|cryptogram at the end]], Bud wanted to forget about Gideon's tantrums.
+
+When Dipper and Mabel travel ten years into the past in "[[Blendin's Game]]," a younger Bud is briefly seen, first on an ad for his car dealership, then alongside his wife, with baby Gideon in a carriage.
+
+Bud appears near the end of "[[Not What He Seems]]," holding onto one of his cars as it flies into the air during an anomaly occurrence.
+
+In "[[The Stanchurian Candidate]]," with the [[Mayor Befufftlefumpter|mayor's]] death, Bud runs for the position but finds his efforts hindered by Stan, along with some other candidates. It is then revealed that he ran for mayor in order to pardon and release Gideon from jail. With Stan eventually leading in the polls, however, Gideon then resorted to taking control over Bud's body during the final debate to win over the town.
+
+In "[[The Last Mabelcorn]]," while [[Bill Cipher]] is deciding on who to be his next pawn, Bud appears among the characters shown in Bill's eye, which, additionally, is a scene taken from "The Stanchurian Candidate".
+
+In "[[Dipper and Mabel vs. the Future]]," Bud Gleeful makes another appearance as he watches a tear open in the sky due to the [[interdimensional rift|interdimensional rift's]] casing being shattered.
+
+In "[[Weirdmageddon 3: Take Back The Falls]]," Bud makes a fire out of Gideon dolls to warm himself during the [[Weirdmageddon (event)|apocalypse]]. After Bill's defeat, Bud attends Dipper and Mabel's thirteenth birthday party alongside his son and wife.
+
+==Personality==
+Unlike his son, Bud is very polite, kind, and friendly. He isn't afraid to act like a father towards his son, from nurturing him&lt;ref&gt;{{Cite episode|111}}&lt;/ref&gt; to yelling at him, but he usually gives up and sides with Gideon by giving him whatever he wants. It is hinted that Bud could be scared of his [[Mystic Amulet|amulet]], as this was most noticed when Gideon was ruining his room with the amulet's power. It is also hinted that he was starting to get annoyed with his son's behavior, telling by his quote in an article of the [[Gravity Falls Gossiper]] detailing Gideon's arrest, where he quotes, "He could use a time out."
+
+In Season 2, Bud is revealed to be a well-intentioned extremist. When he joined the Blind Eye Society he believed that he was helping his town by removing their memories of the supernatural, but was actually giving the residents brain damage as a result, which could have resulted in the residents descending into madness if Mabel and Dipper hadn't stopped them. He has been an antagonist to Dipper and Mabel but without any directly malicious intentions due to only acting out on the orders from his superiors, such as Gideon or Blind Ivan.
+
+When Stan challenges him for the mayoral position, Bud shows a malicious and spiteful side of himself, threatening that Stan wouldn't like the Gravity Falls that would come about from his victory, and punching the image of the Mystery Shack in the map behind him for emphasis. He also proves himself to still be terrified of Gideon and following his orders, in spite of the fact that Gideon is locked up in prison.
+
+==Appearance==
+[[File:Bud Gleeful appearance.png|left|120px]][[File:S2e14 a humble bud.jpg|thumb|right|Bud without his hat.]]Bud Gleeful is a large, slightly portly, balding man with long brown sideburns going down his face. His eyebrows appear to be very bushy. He has a Southern U.S. accent and wears a salmon floral button-up shirt with a collar, a white undershirt, a straw hat, tan pants, and white pointed shoes. Ten years prior to the present, Bud had a full head of hair, in a similar (albeit much smaller) pompadour style to that of his son's.{{Clear}}
+
+==Sightings ==
+{{Appear|104|111|119|120|short14vo|207|208nl|211nl|214|215p|217nl|220}}
+
+==Quotes ==
+{{Quote|Step right up here, folks! Put your money in Gideon's psychic sack!|Bud Gleeful to Tent of Telepathy attendees|The Hand That Rocks the Mabel}}
+{{Quote|From now on, it's all name-brand food and clown paintings!|Bud to Stan after they became allies|The Hand That Rocks the Mabel}}
+{{Quote|Friends, I wish I was a highway so I could be rode upon by automobiles as fine as these ones right here. *pats a car, which causes the hood to fly open and a possum to jump out* Engine possums for no extra charge.|Bud Gleeful|Little Dipper}}
+{{Quote|...your head is more ears than face!|Bud Gleeful to [[Stan Pines|Stanley Pines]]|The Stanchurian Candidate}}
+{{Quote|Forgive me, boy. Your hyper-flammable merchandise is the only thing keepin' me going.|Bud Gleeful|Weirdmageddon 3: Take Back the Falls}}
+
+==Trivia==
+*He narrates Gideon's commercials for the Tent of Telepathy and plays the piano for the shows.
+*He and his auto sales store were inspired by a commercial of a cheap car dealership in Melbourne, Florida, that [[Alex Hirsch]] saw while he was on his family vacation to Orlando.
+*At the end of the ad for the Tent of Telepathy, he says, "No C.O.D's accepted. The letter "p" in the word psychic is silent and used for entertainment purposes only. If unsatisfied, please return unused portion for a full refund. Side effects include but are not limited to: prosperity, wads of cash, fun at parties, tight pants, 6.2% APR, no money down! Psychic readings may cause a warm sensation in the abdomen. If pain persists, consult your physicist immediately. Carla I've always loved you, but never had the guts to say it."
+* One of the reasons he joined the Blind Eye Society was to forget about Gideon's tantrums. This is revealed in the cryptogram at the end of "Society of the Blind Eye."
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Characters}}
+[[ru:Бад Глифул]]
+[[es:Buddy Alegría]]
+[[nl:Bud Vrolijk]]
+[[it:Bud Gleeful]]
+[[pt-br:w:c:pt-br.umveraodemisterios:Bud Gleeful]]
+[[Category:Season 1 characters]]
+[[Category:Shorts characters]]
+[[Category:Season 2 characters]]
+[[Category:Recurring characters]]
+[[Category:Supporting characters]]
+[[Category:Males]]
+[[Category:Adults]]
+[[Category:Former antagonists]]
+[[Category:Gleeful family]]
+[[Category:Blind Eye Society]]
+[[Category:Featured]]</text>
+      <sha1>mn6r12o7fo7lzgynvq7u3p9adbkpd0f</sha1>
+    </revision>
+  </page>
+</mediawiki>

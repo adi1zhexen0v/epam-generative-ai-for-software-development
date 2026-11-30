@@ -1,0 +1,244 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Dipper and Mabel vs. the Future</title>
+    <ns>0</ns>
+    <id>132096</id>
+    <revision>
+      <id>614907</id>
+      <parentid>614751</parentid>
+      <timestamp>2026-11-21T00:43:07Z</timestamp>
+      <contributor>
+        <username>Septemberguyhi</username>
+        <id>58680823</id>
+      </contributor>
+      <origin>614907</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="22510" sha1="8rtqw5ohm55q2jy1kmrlh102kr0dbma" xml:space="preserve">{{Episode
+|image         = S2e17 teens now.png
+|season        = 2
+|number        = 17
+|code          = 618G-218
+|story         = 
+|written       = [[Matt Chapman]]&lt;br/&gt;[[Josh Weinstein]]&lt;br/&gt;[[Alex Hirsch]]&lt;br/&gt;'''Outline by'''&lt;br/&gt;[[Mark Rizzo]]&lt;br/&gt;Alex Hirsch&lt;br/&gt;'''Additional Written Material by'''&lt;br/&gt;[[Jeff Rowe]]
+|storyboards   = [[Ben Holm]]&lt;br/&gt;[[Dana Terrace]]&lt;br/&gt;Luke Weber
+|directed      = [[Stephen Sandoval]]
+|aired         = October 12, 2015&lt;ref name="press release"&gt;{{cite web |url=http://www.disneyabcpress.com/disneyxd/ |title=October 2015 Programming Highlights |accessdate=September 30, 2015 |archiveurl=https://web.archive.org/web/20150930233328/http://www.disneyabcpress.com/disneyxd/ |archivedate=September 30, 2015 |publisher=Disney–ABC Television Group}}&lt;/ref&gt; (Disney XD)&lt;br/&gt;January 29, 2016 (Disney Channel)
+|ratings       = 0.9&lt;ref name="ratings"&gt;{{cite web |url=http://www.showbuzzdaily.com/articles/showbuzzdailys-top-100-monday-cable-originals-network-update-10-12-2015.html |title=SHOWBUZZDAILY's Top 100 Monday Cable Originals &amp; Network Update: 10.12.2015 |accessdate=October 13, 2015 |author=Mitch Metcalf |date=October 13, 2015|archiveurl=https://web.archive.org/web/20151014003700/https://www.showbuzzdaily.com/articles/showbuzzdailys-top-100-monday-cable-originals-network-update-10-12-2015.html|archivedate=October 14, 2015}}&lt;/ref&gt;
+|international = October 22, 2015 (Russia)&lt;br/&gt;October 31, 2015 (Germany)&lt;br/&gt;November 27, 2015 (Israel)&lt;br/&gt;December 22, 2015 (Switzerland)&lt;br/&gt;February 25, 2016 (UK &amp; Ireland)&lt;br/&gt;March 14, 2016 (Japan)&lt;br/&gt;April 17, 2016 (Spain)&lt;br/&gt;April 28, 2016 (Italy)&lt;br/&gt;May 6, 2016 (Turkey)&lt;br/&gt;May 7, 2016 (Latin America)&lt;br/&gt;July 2, 2016 (Philippines)
+|previous      = [[Roadside Attraction]]
+|next          = [[Weirdmageddon 1: Xpcveaoqfoxso]]
+}}{{Transcript}}
+"'''Dipper and Mabel vs. the Future'''"&lt;ref name="press release" /&gt; is the 17th episode of the [[Season 2|second season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]'' and the 37th episode overall. It premiered on October 12, 2015 on Disney XD.&lt;ref name="press release" /&gt; This episode serves as the prelude to the [[Weirdmageddon (event)|Weirdmageddon]] story arc.
+
+==Official overview==
+&lt;!--- PLEASE READ: Overviews are taken verbatim from Disney Channel press releases. Please do not edit this. ---&gt;
+[[Mabel Pines|Mabel]] decides to plan for her and [[Dipper Pines|Dipper's]] thirteenth birthday party. Meanwhile, Dipper ventures below the [[Gravity Falls, Oregon|town]] to find its most shocking secret.&lt;ref name="press release" /&gt;
+&lt;!--- Please do not edit this. ---&gt;
+
+==Synopsis==
+[[File:S2e17 cake sweater.jpg|thumb|left|Dipper and Mabel making preparations for their thirteenth birthday.]]
+The episode begins with Mabel waking Dipper up in the attic of the [[Mystery Shack]]. Having a pair of googly-eyes on her chin, Mabel talks as "Mr. Upsidedownington," leaning over Dipper, who tells Mabel that she has not done that since third grade. Mabel reminds Dipper that their 13th birthday (which is August 31st, the last day of summer) is only a week away, which Dipper had hardly realized. Suddenly, [[Soos Ramirez|Soos]] and [[Grunkle Stan]] enter the room, with both of them talking about events happening in the near future. Soos remarks on how the future is coming for them all and everyone echoes him.
+
+Dipper and Mabel head downstairs to begin planning, with Mabel believing that the big birthday party will be thrown at the Mystery Shack. However, Stan says they are not allowed to have another party at the Shack after the events of "[[Scary-oke]]." Soos recommends the [[Gravity Falls High School]] gym as a good place to have the party. The twins are about to head there together, but [[Ford Pines|Ford]] calls Dipper over, saying his face is on fire.
+
+[[File:S2e17 cracked rift.png|thumb|right|The [[interdimensional rift]]’s containment is becoming unstable.]]
+Dipper runs to help Ford, but he has everything under control. He then shows Dipper something extremely urgent - the containment of the interdimensional rift is becoming unstable. He then explains that if [[Bill Cipher]] manages to get the rift once the containment completely deteriorates, he would unleash a catastrophic event that will unravel reality dubbed [[Weirdmageddon (event)|Weirdmageddon]]. Dipper is hesitant, wondering what he should do with Mabel and his birthday party. Mabel walks in, telling Dipper that he can go on his quest with Ford, and saying that the two of them can stay in touch using walkie-talkies. Ford runs off, telling Dipper to hurry. Dipper psyches himself up for his first mission with Ford and promptly walks into the doorframe before actually heading out the door. The two of them go on a quest to patch the rift and Ford will explain the exact nature of his plan along the way.
+
+[[File:S217 old age in highschool.jpg|thumb|left|Mabel being told by [[Wendy Corduroy|Wendy]] that high school is not so fun like how it is potrayed in fiction.]]
+Mabel and Soos head to Gravity Falls High School, where [[Lee]] and [[Nate]] are rearranging the letters on the school's sign. The two go into the gym, finding lines of despondent high-schoolers. Mabel finds Wendy and asks her what is happening. Wendy explains that it is registration day and that no one is happy about it. Mabel is confused, thinking high school is fun and song-filled, just like in fiction. Wendy says that portrayal is false and that if Mabel can avoid growing up, she should. Everyone in the gym promptly laughs at Wendy as the man in charge of registration mispronounces her name, leaving her embarrassed.
+
+Mabel exits the gym, becoming depressed. She tries to radio Dipper via walkie-talkie, saying that they can have the party at the gym but the future of high school is becoming bleak. Dipper is unable to respond, as there's too much interference on his end. Soos sits next to Mabel, suggesting that she delivers invitations to her friends. As the duo drive away, Mabel sees the high school sign has been changed to read "NO ESCAPE."
+
+[[File:S2e17 space ship.png|thumb|right|The odd-shaped cliffs had been created by a spacecraft that crashed millions of years ago.]]
+Ford and Dipper reach their destination - a large hill overlooking the floating cliffs of Gravity Falls. Ford remarks on how the cliffs look seemingly unnatural and oddly shaped and Dipper realizes what Ford means when he holds a UFO keychain in front of him. Ford reveals to Dipper that the valley of Gravity Falls was formed millions of years ago, when a [[Crash Site Omega|spacecraft]] of some kind crash-landed into the area, creating the shape in the cliffs while the craft became buried under the land. Ford has had a lot of experience with the craft, having raided its parts to build [[Interdimensional Portal|his portal]]. He assures Dipper that all of the aliens inside have "probably" been dead for millions of years. Ford opens a hatch on the hill using a magnet gun and the duo head down into the depths of the spacecraft.
+
+Inside the spacecraft, Ford and Dipper walk around, attempting to search through its halls. The duo pass through the craft, which is dominated by huge open spaces that contain mysterious message written in code, ruined machines and skeletal remains of the crafts' inhabitants. Ford tells Dipper that the spacecraft contains [[Alien Adhesive|a special adhesive]] powerful enough to seal the crack in the rift and their job is to look for it. Ford uses his [[Magnet guns|magnet gun]] to slide down several metal columns in order to head further into the craft, but Dipper is hesitant to follow him. He uses the magnet gun, but it ends up attaching him to the ceiling instead of pulling him down.
+
+[[File:S2e17 group hug.png|thumb|left|Mabel being told by [[Candy Chiu|Candy]] and [[Grenda Grendinator|Grenda]] that they will not be able to come to her birthday party.]]
+Meanwhile, Mabel goes to see Grenda and [[Candy Chiu|Candy]] in the hopes of giving them invitations to the birthday party. Unfortunately, Grenda will be visiting [[Marius von Fundshauser]] in Austria, and Candy will be at music camp. Mabel is sad that neither of her best friends will be able to come to her party or wish her goodbye when she leaves for home. They share a hug and Mabel leaves. She tries to radio Dipper, but he does not answer.
+
+[[File:S2e17 droids.jpg|thumb|right|Dipper and Ford encountering some security droids.]]
+As they search, Ford offers to make Dipper his apprentice in learning about the secrets of Gravity Falls. Dipper is unsure since he would have to part with Mabel when she returned to California. As he speaks, he uses the magnet gun on one of the alien plates, revealing the adhesive. They are about to leave with the adhesive when suddenly, a pair of [[security droids]] appear. Ford tells Dipper that they focus on adrenaline and if you are not scared, they will not hurt you. However, Dipper is unable to keep his fear in check and realizing this Ford strikes first, destroying one of the droids with the magnet gun and the other droid attacks Dipper. Ford pushes him out of the way, but he is injured and captured by the droid. Dipper chases the droid through the saucer. The droid puts Ford into a different and ship-like droid that will take Ford far away. As it prepares to take off through a hatch in the saucer, Dipper attaches himself to the ship with the magnet gun as it takes off, streaking over the town and destroying the water tower as Dipper desperately tries to disable the ship. Ford hits his head in his cell-like bubble and is knocked out. Dipper uses the pulse option on the gun to disable the ship, which sends it crashing down in the woods.
+
+After recovering, Dipper opens the pod and frantically tries to revive Ford. The malfunctioning prison droid that had captured Ford returns to take Ford and Dipper away. Dipper stands up to the droid, yelling that he is not scared and that nothing will take away his uncle. The droid does not detect any adrenaline and disables itself. Ford finally recovers and praises Dipper.
+
+Back at the Shack, Mabel is sad that summer is almost over and that high school is awful. Stan comes in to cheer her up, reminding her that growing old does not mean you have to grow up and that it is okay to have fun even as an adult. Mabel says that she does not want to say goodbye to Gravity Falls, but Stan reminds her that she still has her brother, no matter what. Mabel is cheered up by this. However, her walkie-talkie starts to crackle, broadcasting a conversation between Dipper and Ford.
+
+[[File:S2e17 I don't want it to work.png|thumb|left|Mabel upset about Dipper staying with Ford as his apprentice instead of going home with her.]]
+Ford again extends the opportunity to stay in Gravity Falls to Dipper. Dipper decides to take the offer and they return to the Shack. Dipper bursts into the attic, eager to share the news with Mabel, but Mabel already knows, having overheard it on the walkie-talkie. Mabel is despondent, explaining what she went through and that when summer is over, the only thing she will not have to leave behind is her brother. However, if Dipper stays, she would have to leave absolutely everything behind. Dipper reminds her that things change and summer ends. Distraught, she grabs a bag and runs away crying into the woods.
+
+[[File:S2e17 Blendin&amp;Mabel.png|thumb|right|"[[Blendin Blandin|Blendin]]" offering to help Mabel.]]
+After sitting down against a tree, Mabel looks through the bag, only to find that she had grabbed Dipper's bag by mistake. She wishes for summer to last forever. Blendin Blandin appears, offering to help her make a "time bubble" that will make time stop, letting summer last as long as Mabel wants it to. All he needs is something from her uncle - describing the rift. She finds it in Dipper's bag, oblivious of its importance.
+
+In the basement, Dipper wonders if he is making the right decision by staying. Ford reminds him that they need to save the world and asks for the rift. He reaches into his bag, only to pull out a birthday party invitation instead. He realizes that he has Mabel's bag, but it is too late.
+
+[[File:S2e17 BillNRealm.png|thumb|left|Bill freed as Weirdmageddon begins.]]
+Mabel hands the rift over to Blendin, who takes it and smashes it on the ground, stomping it under his foot. The liquid of the rift surges across the ground as an unearthly wind howls with Blendin beginning to cackle before he takes off his goggles to reveal that he is possessed by Bill. Mabel realizes that she has made a horrible mistake, but before she can react, the Bill-possessed Blendin snaps his fingers, knocking Mabel unconscious. Bill leaves Blendin's body and enters the physical world, shouting about how the gateway between the Nightmare Realm and the real world has been opened after being prophesied for a billion years. Bill rises to the sky as the freed rift causes a gateway to the Nightmare Realm to appear up there. Dipper and Ford run outside to investigate the chaos, whereupon the latter discovers that they have failed; Weirdmageddon has begun, the family is split up, the town is in peril and everything is about to change.
+
+The credits show one of Mabel's invitations on the ground, ruffling in the breeze. There is screaming and other sounds of distress fill the air. The paper blows away before the cryptogram appears.
+
+==Credits==
+* '''Written by:'''
+**[[Matt Chapman]]
+**[[Josh Weinstein]]
+**[[Alex Hirsch]]
+
+* '''Outline by:'''
+**[[Mark Rizzo]]
+**Alex Hirsch
+
+* '''Directed by:'''
+**[[Stephen Sandoval]]
+
+* '''Storyboarded by:'''
+**[[Ben Holm]]
+**[[Dana Terrace]]
+**[[List of Gravity Falls Staff|Luke Weber]]
+
+* '''Additional Written Material by:'''
+**[[Jeff Rowe]]
+
+* '''With the Voice Talents of'''
+**[[Kristen Schaal]] as [[Mabel Pines|Mabel]]
+**[[Jason Ritter]] as [[Dipper Pines|Dipper]]
+**[[Alex Hirsch]] as [[Stan Pines|Grunkle Stan]] and [[Soos Ramirez|Soos]]
+**[[Linda Cardellini]] as [[Wendy Corduroy|Wendy]]
+**[[T.J. Miller]] as [[Robbie Valentino|Robbie]]
+**[[J.K. Simmons]] as [[Ford Pines|Ford]]
+**[[Carl Faruolo]] as [[Grenda Grendinator|Grenda]]
+**[[Michael Rianda]] as [[Lee]] and [[Thompson]]
+**[[Niki Yang]] as [[Candy Chiu|Candy]]
+**[[Justin Roiland]] as [[Blendin Blandin|Blendin]]
+*'''Additional Voices'''
+**[[Matt Chapman]]
+**Alex Hirsch as [[Bill Cipher]] and [[Sprott]]
+* '''Casting by:'''
+** [[Sara Jane Sherman]]
+
+==Production notes==
+{{production notes|2}}
+
+===Character revelations===
+*Dipper and Mabel were born on August 31, 1999 and they are going to 8th grade in the fall.
+*When they were younger, Mabel used to glue googly eyes to her chin and talk as Mr. Upside-downington, but she hasn't done that since third grade.
+*Instead of shaving, Ford sets his face on fire since he finds it to be faster.
+*Wendy's last name is Corduroy.
+*Wendy and her friends are in High School and they hate it.
+*Ford has 12 Ph.Ds.
+*Ford and McGucket raided the UFO spacecraft for many years and even used some of the parts to create the universe portal.
+*Candy's parents make her go to music camp each summer.
+*Grenda finds Marius von Fundshauser clingy.
+
+===Series continuity===
+* Mabel's scrapbook of summer memories, which is first seen in "[[Dipper vs. Manliness]]" and later shown in "[[Society of the Blind Eye]]," makes an appearance.
+**There are pictures of the fishing trip in "[[The Legend of the Gobblewonker]]."
+**The group picture at the end of "[[Mabel's Scrapbook: Petting Zoo]]" is seen.
+* Grenda's pet iguana, which first appeared in "[[Double Dipper]]," makes an appearance.
+* On Mabel's miniature [[Mystery Shack]] there is a banner that reads "[[Sev'ral Timez]]."
+* Stan complains that he is still finding pieces of [[The Undead|the undead]] under the cushions after "[[Scary-oke|that zombie incident]]."
+* [[Tyler Cutebiker]] is shown as Gravity Falls' mayor after winning the election in "[[The Stanchurian Candidate]]."
+* The fishing hat Stan made for Mabel in "The Legend of the Gobblewonker," can be seen on Mabel's bedpost.
+* The green bottle [[Mermando]] sent Mabel with his note (from "[[Society of the Blind Eye]]") can be seen behind the left post of Mabel's bed.
+* Blendin still has the hair the twins gave him in "[[Blendin's Game]]." In fact, Bill claims through Blendin that what the twins did to him in that episode is the reason for "helping" Mabel in this one.
+* During the cold open, next to the calendar in the twins' room is a picture of Mabel and Waddles from "[[Land Before Swine]]."
+* The UFO key chain seen in "[[The Hide-Behind]]," “[[Scary-oke]]” and "[[Dungeons, Dungeons, and More Dungeons]]" makes an appearance.
+* Grenda is still in a relationship with Marius from the events of "[[Northwest Mansion Mystery]]."
+**She is seen with a cellphone, indicating that she got one after exclaiming that she didn't have one at the time.
+* Bill Cipher possesses Blendin Blandin, who was one of Bill's "options" to possess, as seen in "[[The Last Mabelcorn]]."
+* Near the end of the episode, Mabel goes to what she calls "Sweater Town" just like she did in "[[The Hand That Rocks the Mabel]]."
+*Dipper says, "I was wrong about Stan's portal," referring to his suspicions in "[[Not What He Seems]]" when he thought that Stan was using the interdimensional portal as a doomsday device.
+*Dipper also makes a reference to "[[Sock Opera]]," where he said he was tricked by [[Bill Cipher]].
+*Several chewed pens are in Dipper's backpack. Dipper's habit of chewing them was first shown in "Society of the Blind Eye."
+*The end credit cryptogram, "DID YOU MISS ME?" is one of Bill's lines from "Sock Opera."
+
+===Trivia===
+*It is revealed that the [[Journal 1#Floating Cliffs|entire valley of Gravity Falls]] was formed when an extraterrestrial object crash-landed there millions of years ago.
+*The number [[618|816]] is written on Ford's [[:File:S2e17 Weirdmageddon full board.jpg|Weirdmageddon board]].
+*A scene where Mabel waves goodbye to Stan after their talk was cut from the episode's final production.&lt;ref&gt;{{cite web |url=http://danaterrace.tumblr.com/post/131126677495/board-highlights-from-dipper-and-mabel-vs-the|title=Tumblr post ID 131126677495|author = [[Dana Terrace|Terrace, Dana]]|accessdate=October 14, 2015 |date=October 13, 2015|archiveurl=https://web.archive.org/web/20201114171533/https://danaterrace.tumblr.com/post/131126677495/board-highlights-from-dipper-and-mabel-vs-the |archivedate=November 14, 2020}}&lt;/ref&gt;
+*Mabel thinks high school is a place where students sing about following their dreams "like some sort of musical", as she learned watching TV until Wendy tells her otherwise. This is a reference to the Disney Channel Original Movie'' {{w|High School Musical}}'' and the way it portrays teenagers, which is replicated in several other Disney shows and films broadcast on television.
+*When the townspeople are looking up at the rift in the sky, both of Lazy Susan's eyelids are open suggesting that either this is an animation error or Lazy Susan can open both her eyelids when she is extremely surprised or in awe.
+*In the commentaries on [[Gravity Falls: The Complete Series]], Alex Hirsch revealed that there was a plan for a scene before Mabel overhears that Dipper accepted Ford's apprenticeship offer, where she receives a phone call from her parents who tell her that she cannot bring Waddles back home to Piedmont. Although the scene was not included due to time, it was later reused in the finale.&lt;ref&gt;https://twitter.com/forever_gf618/status/1032712150966562816&lt;/ref&gt;
+*Dana Terrace created an action packed opening for the storyboard presentation of the episode.
+*In a cut scene revealed for the episode in the [[Gravity Falls: The Complete Series|Complete Series Box Set]], Stan's ponytail arrives and he tries it on to see how it looks. Pacifica and her friends see it who make fun of him for (Pacifica saying she had one when she was 5). Stan misinterprets it as an invitation to a party.
+
+===[[List of cryptograms|Cryptograms]]===
+[[File:S2e17 cryptogram.png|thumb]]
+[[File:S2e17 vin key bleu note.jpg|thumb|Key: BLUEBOOK]]
+* The [[:File:S2e17 Full code.jpg|symbols inside the UFO]] (that Dipper took a selfie with) are written in the Extraterrestrial symbol substitution cipher.
+** In black writing: "{{BSC|P|R|O|B|A|B|I|L|I|T|Y|space|D|R|I|V|E|space|E|N|G|I|N|E}}," "{{BSC|P|R|O|B|E|space|A|T|O|R|I|U|M}}," "{{BSC|B|L|E|R|G|space|B|L|O|T|H|space|A|N|D|space|B|E|Y|O|N|D}}," and "{{BSC|U|S|E|D|space|T|H|A|T|E|N|S|space|H|A|L|F|space|P|R|I|C|E}}" decodes to: "'''PROBABILITY DRIVE ENGINE'''," "'''PROBE ATORIUM'''," "'''BLERG BLOTH AND BEYOND'''," and "'''USED THATENS HALF PRICE'''."
+** In brown writing says "{{BSC|S|P|E|C|I|M|E|N|Space|H|A|S|Space|E|S|C|A|P|E|D|Space|I|S|Space|C|H|A|N|G|I|N|G|Space|F|O|R|M|S}}" decodes to: "'''SPECIMEN HAS ESCAPED IS CHANGING FORMS'''."
+* In the [[:File:S2e17 note pad code.jpg|notebook]] in Dipper's bag, "mycpe gt" is written in the author's symbol substitution cipher.
+* Along one of the [[:File:S2e17_BaBwh.png|pipes]] in the UFO, a cipher written in the Extraterrestrial symbol substitution cipher reads, "{{BSC|B|E|T|T|Y|space|A|N|D|space|B|A|R|N|E|Y|space|W|E|R|E|space|H|E|R|E}}" decodes to "'''BETTY AND BARNEY WERE HERE'''."
+* The cryptogram in the episode's credits reads, "'''ETX CPI ASTD GI?'''" Once decoded using the Vigenère cipher, it reads "'''DID YOU MISS ME?'''"
+**The key "'''BLUEBOOK'''" can be seen on the fences.
+[[File:S2e17 end page.png|thumb|End page]]
+*The cryptogram in the episode's end page reads, "'''4-16-19 8-6-9-8-16-19-21-25 5-19-19-11-19-20 18-23-6 23-1-23-25 22-3-4 18-15-10-23-12-12-25 1-19'2-19 6-19-23-21-16-19-20 4-16-19 20-23-25 17-15-2-19 3-8 4-16-19 8-23-5-4. 19-11-22-6-23-21-19 4-16-19 5-4-6-23-10-17-19. 19-2-19-6-25-4-16-15-10-17 25-9-3 21-23-6-19 23-22-9-3-4 1-15-12-12 21-16-23-10-17-19.'''" Once decoded using the combined cipher it reads, "'''THE PROPHECY SEEMED FAR AWAY BUT FINALLY WE'VE REACHED THE DAY. GIVE UP THE PAST. EMBRACE THE STRANGE. EVERYTHING YOU CARE ABOUT WILL CHANGE."'''
+{{Clear}}
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Episodes}}
+
+
+[[de:Dipper und Mabel gegen die Zukunft]]
+[[ru:Диппер и Мэйбл против будущего]]
+[[es:Dipper y Mabel versus el Futuro]]
+[[it:Il Compleanno di Dipper e Mabel]]
+[[pt-br:Dipper e Mabel vs O Futuro]]
+[[bg:Борба срещу бъдещето]]
+[[Category:Episodes]]
+[[Category:Season 2 episodes]]
+[[Category:Weirdmageddon]]
+[[Category:Episodes animated by Rough Draft Korea]]</text>
+      <sha1>8rtqw5ohm55q2jy1kmrlh102kr0dbma</sha1>
+    </revision>
+  </page>
+</mediawiki>

@@ -1,0 +1,207 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Land Before Swine</title>
+    <ns>0</ns>
+    <id>48480</id>
+    <revision>
+      <id>611886</id>
+      <parentid>611803</parentid>
+      <timestamp>2026-07-24T23:35:02Z</timestamp>
+      <contributor>
+        <username>JaxonMango99</username>
+        <id>52772037</id>
+      </contributor>
+      <comment>Changed the picture</comment>
+      <origin>611886</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="19255" sha1="ne3jr8aqr8ht18qyin54u98tuunarnv" xml:space="preserve">{{Episode
+|season        = 1
+|number        = 18
+|image         = S1e18 t-rex.png
+|code          = 618G-122&lt;ref&gt;{{Cite web|url = https://soundcloud.com/bradbreeck/gf-e122-pig-dance-party-alt-1?in=bradbreeck/sets/gravity-falls-season-1-soundtrack-excerpts-vol3|title = GF E122 Pig Dance Party Alt 1|author = [[Brad Breeck]]|date = March 29, 2015|format = audio file|publisher = SoundCloud|accessdate = April 5, 2015}}&lt;/ref&gt;
+|written       = [[Tim McKeon]]&lt;br&gt;[[Alex Hirsch]]
+|storyboards   = [[Matt Danner]]&lt;br&gt;[[Erik Fountain]]&lt;br&gt;[[Alonso Ramirez Ramos]]
+|directed      = [[John Aoshima]]
+|aired         = June 28, 2013&lt;ref name="disney"&gt;{{cite web |url=http://disneychannelmedianet.com/DNR/2013/DC_June_Programming_Highlights.pdf |title=June Programming Highlights|format=HTML}}&lt;/ref&gt;
+|ratings       = 3.5&lt;ref name="ratings"&gt;{{cite web |url= https://tvbythenumbers.zap2it.com/2013/07/01/friday-cable-ratings-wwe-friday-night-smackdown-and-jessie-tie-for-lead-mystery-diners-storage-wars-real-time-with-bill-maher-more/189758/|title= Friday Cable Ratings|work= TV by the Numbers|last=Kondolojy|first=Amanda|date=July 1, 2013|accessdate= November 14, 2020|format=broken link|archiveurl=https://web.archive.org/web/20130705011012/https://tvbythenumbers.zap2it.com/2013/07/01/friday-cable-ratings-wwe-friday-night-smackdown-and-jessie-tie-for-lead-mystery-diners-storage-wars-real-time-with-bill-maher-more/189758/|archivedate=July 5, 2013}}&lt;/ref&gt;
+|international = {{expand|July 5, 2013 (Canada)|September 25, 2013 (France)|October 24, 2013 (Russia)|November 9, 2013 (Europe)|November 14, 2013 (Poland)|November 22, 2013 (Germany)|January 1, 2014 (Asia)|February 5, 2014 (Italy)|March 12, 2014 (Schleswig-Holstein and Mecklenburg-Vorpommern)|June 29, 2014 (Japan)}}
+|previous      = [[Boyz Crazy]]
+|next          = [[Dreamscaperers]]
+}}
+{{Transcript}}
+"'''Land Before Swine'''"&lt;ref name="disney" /&gt; is the 18th episode of the [[Season 1|first season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]''. It premiered on June 28, 2013 on Disney Channel.&lt;ref name="disney" /&gt;
+
+==Official overview==
+&lt;!---PLEASE NOTE: Overviews are taken verbatim from Disney Channel press releases. Please do not edit this section.---&gt;
+When a [[Pterodactyl|prehistoric beast]] snatches [[Mabel Pines|Mabel’s]] beloved pig [[Waddles]], the Pines family must journey to a land trapped in time to rescue him.&lt;ref name="disney" /&gt;
+
+==Synopsis==
+[[File:S1e18 Claws.png|thumb|left|A flying creature rips the roof off of the police's car.]]
+As a car speeds down the road at night, [[Sheriff Blubs]] and [[Deputy Durland]] sit in their car and unsuccessfully attempt to complete [[Cap'n Brain-Teasers' Fun Maze|a maze]]. Durland is initially distraught by his failure and Blubs tries to cheer him up by telling his partner that their time together is more than satisfactory as it is. Suddenly, a rumbling is heard and an unseen flying creature rips the roof of the police car. Instead of reporting the incident, the duo decide to take a drive in their makeshift convertible. The creature flies across the night sky, and the theme song plays.
+
+[[File:S1e18 stan getting mad2.png|thumb|Stan gets angry at Waddles.]]
+In the following morning, at the [[Mystery Shack]], [[Stan Pines|Stan]] is taking a group of [[tourists]] through the [[Gravity Falls Forest|woods]] to see various oddities, and Mabel takes advantage of the empty house by having a dance party with Waddles until her great uncle's return. When Stan finds the girl lying with her pet on the floor, he makes a sarcastic remark about her being weird, and the two mock [[Dipper Pines|Dipper's]] behavior in comparison with Mabel's. Next, Waddles proceeds to chew on Stan's pant leg, thus ripping it. This annoys Stan, so he tries to send him outside, but Mabel scolds the old man for this proposal and walks away with her pig.
+
+[[File:S1e18 camera trip wires.png|thumb|left|The trap to get a picture of the creature.]]
+Meanwhile, Dipper and [[Soos Ramirez|Soos]] are preparing to investigate the mysterious creature that had ripped off the police officers' roof, thought to be hiding in the woods. They prepare a trap involving the beast taking a piece of meat and subsequently activating cameras so that Dipper and Soos could obtain a picture of it. Back at the Shack, Mabel sees a commercial for a [[Huggy Wuvvy Tummy Bundle|baby carrier]] that is also advertised to carry pigs, so she decides to get one for Waddles, and mistakenly trusts her reluctant, irresponsible, Grunkle Stan to watch her pet while she goes to the store.
+
+[[File:S1e18 Soos ruins the photo.png|thumb|Soos barges in as Dipper develops the film.]]
+Dipper and Soos soon return from their monster hunt, and Dipper volunteers to develop the film from their photos while Soos makes nachos in honor of their prevalence. While Dipper anxiously works to find a good picture of the beast and comes close to successfully revealing its existence, Soos instantly ruins the one good shot when he barges into the room to joke about eating all the nachos. The open door exposes the film to bright light, destroying the image. Dipper is upset and suggests that Soos, who claims to have been extremely excited by the nachos, should be more careful as he doubts that they will have another opportunity to photograph the creature.
+
+[[File:S1e18 Waddles is taken.png|thumb|left|The creature, revealed to be a pterodactyl, flies off with Waddles.]]
+Simultaneously, Stan guides a group of tourists through the Shack and makes no effort whatsoever to keep an eye on Waddles. However, he and his customers soon cross paths with the animal as they learn that Waddles has eaten Stan's fake unicorn made of corn (aka "cornicorn"). Disgusted by Stan's lies, the tourists storm off, and Stan angrily puts the pig outside for 10 minutes as a punishment, but mostly to avoid any other potential losses of profit. Despite his initial derision of his niece's warnings, Stan is shocked when the same beast that Dipper and Soos are hunting, a [[Pterodactyl]], captures Waddles and flies away with him.
+
+[[File:S1e18 Punch! Punch!.png|thumb|Stan lies about trying to fight off the pterodactyl.]]
+Dipper and Soos, who have caught a glimpse of the flying beast through the upstairs window, rush outside to learn of the strange occurrence, and Mabel returns from her errand to be informed of her pig's fate after an initial silence. Stan twists his actual actions of leaving Waddles outside into a fantasy situation of the pterodactyl breaking into the living room, thereby interrupting Stan nursing the pig and snatching him out of Stan's arms. Enraged, Stan proceeds to describe him fighting off the creature, albeit without success. Mabel is heartbroken, but Dipper protectively intervenes and offers to help retrieve Waddles and Soos joyously complies. Stan expresses doubt at first and suggests they stay and relax, but the others convince him to come along.
+
+[[File:S1e18 Can't take a hint.png|thumb|left|Aided by Old Man McGucket, the group enter the mine.]]
+The gang prepares [[Soos' pick-up truck]] for the big mission, and Dipper confides to Mabel his disbelief in Soos' abilities on such a risky adventure after the man-child nearly runs his head over. Mabel agrees and tells her brother to let him down easily, but Soos' enthusiasm renders Dipper unable to hurt his friend's feelings. Thus, the four follow the trail of yarn left behind to an [[abandoned church]] in the middle of the woods, where they meet [[Old Man McGucket]], who tells them that he watched the creature enter the [[abandoned mines]] below. They opt to go in, albeit with more opposition from Stan, and Old Man McGucket comes with to tell "weird personal stories".
+
+[[File:S1e18_dinosaurs.png|thumb|Dinosaurs trapped in tree sap.]]
+Within the depths of the mine, the group discovers various Jurassic plants and find [[Dinosaurs|various dinosaurs]] trapped in melting sap, which they deduce to be the beasts' method of survival. Most of them see the area as a danger zone, but Stan sees it as a unique business opportunity and envisions a theme park. However, he accidentally lets out the fact that he actually left Waddles outside in front of Mabel, much to her ire and pushes her over the edge, and she decides to never speak to her insensitive grunkle again. Soos tries to prevent them from arguing by remaining optimistic though his efforts prove ineffective when he ravels the yarn back up—thus ending the clear-cut path—and then accidentally breaks their lantern. Dipper grows to a level of anger equal to his sister, and he and Soos start to fight as Mabel and Stan's conflict escalates.
+
+[[File:S1e18 The creature found us.png|thumb|left|The pterodactyl encounters the group.]]
+Old Man McGucket interrupts to say that he fixed the lantern, but he finds the pterodactyl standing behind him. He instructs the others not to make any sudden movements or loud noises, though he himself does both and causes the dinosaur to chase after them. They then try in vain to formulate a plan of escape, though their arguing hinders them from accomplishing this. Mabel hears Waddles from a nearby nest and races down a set of rickety old train tracks to get him, and the boys closely follow her. She has only a brief moment to celebrate the reunion before the pterodactyl returns and frightens Waddles, who runs into Stan and makes both of them fall into the pits below and into a mud puddle.
+
+[[File:S1e18 The newborn is adorable.png|thumb|The baby pterodactyl eats McGucket.]]
+As Dipper, Mabel, Soos, and McGucket see the pterodactyl's egg hatch, they panic when it eats the old man. Down below, Stan tries to use Waddles as bait to distract the beast while he escapes, but he soon realizes how much the pig means to Mabel, and how much Mabel means to him, and warms up to the animal. He takes his actions a step further and acts as a human shield for Waddles and fights off the creature in a manner similar to his previous untrue tale. Dipper and Soos make up when Soos admits to and apologizes for his mistakes, and Dipper and Mabel take his advice to follow him in a straight line, as a dinosaur's eyes are "so far apart" that it cannot see directly in front of itself, and the plan succeeds, proving  Soos does not ruin everything.
+
+[[File:S1e18 Stab you.png|thumb|left|''"From heck's heart, I stab at thee!"'' —Stan]]
+Soon, the trio sees Stan heroically fighting the adult dinosaur, and he even goes to punch the menace in the face as he had previously said he did. Stan's blows are powerful enough to literally send the pterodactyl falling to the ground, and the others congratulate him, with Mabel and Stan bonding over Mabel's pet pig. But, the moment ends as quickly as it started, for the pterodactyl manages to climb back up and chase after the Pines and Soos. They run through the tunnels back to their starting point and, since their rope is broken, try to use a geyser to shoot themselves to the surface. To speed up the escape, Soos punches the geyser to activate it and the group finds itself wet and in various random places.
+
+[[File:S1e18 That thing destroyed my vest!.png|thumb|The group returns home.]]
+The rear of the church collapses into the hole, and the Pines exit the building. Mabel and Stan talk about the happenings, and play around with tree sap and ultimately get stuck. On the way home, Mabel, Stan, and Waddles sleep in the back seat, and Dipper and Soos are ecstatic to find an authentic dinosaur tooth in Dipper's destroyed vest. Dipper agrees to Soos' proposed nickname, the "Pterodactyl Bros," and Soos rejoices when he correctly pronounces "pterodactyl." The two disregard any danger of the other dinosaurs reawakening, and McGucket is shown to have escaped the baby pterodactyl and the mine by eating his way out of the former's stomach with his musical spoons. In the credits, Dipper and Soos watch an infomercial for "arm pants," which Soos was naive enough to order, and Mabel, Stan, and Waddles play a game of poker in which none of them follow the rules.
+
+==Credits==
+* '''Written by:'''
+** [[Tim McKeon]]
+** [[Alex Hirsch]]
+* '''Directed by:'''
+** [[John Aoshima]]
+* '''Storyboards by:'''
+** [[Matt Danner]]
+** [[Erik Fountain]]
+** [[Alonso Ramirez Ramos]]
+* '''With the Voice Talents of:'''
+** [[Kristen Schaal]] as [[Mabel Pines]]
+** [[Jason Ritter]] as [[Dipper Pines]]
+** [[Alex Hirsch]] as [[Stan Pines]], [[Soos Ramirez|Soos]] and [[Old Man McGucket]]
+** [[Kevin Michael Richardson]] as [[Sheriff Blubs]]
+** [[Keith Ferguson]] as [[Deputy Durland]]
+* '''Additional Voices:'''
+** [[Dee Bradley Baker]] as [[Waddles]] and [[Pterodactyl|The Pterodactyl]]
+** [[Corey Burton]] as [[Tourists]]
+** [[Grey DeLisle|Grey DeLisle-Griffin]] as [[Tourists]]
+** [[Keith Ferguson]] as [[Tourists]]
+** [[Justin Roiland]] as [[Bobby Renzobbi]]
+* '''Casting By:'''
+** [[Sara Jane Sherman|Sara Goldberg]]
+
+==Production notes==
+{{production notes}}
+
+===Character revelations===
+*According to [[Mabel Pines|Mabel]], [[Dipper Pines|Dipper]] kisses a pillow that has [[Wendy Corduroy|Wendy's]] face drawn on it.
+*Dipper knows how to develop film using the {{w|Analog photography|analog process}}.
+*Soos doesn't know how to pronounce pterodactyl.
+*Soos is clumsy.
+*The dinosaurs have survived for 65 million years due to being frozen solid in amber, but the heat of summer is slowly melting them loose.
+*Fiddleford McGucket accidentally kissed a raccoon while fighting with it over a piece of meat.
+
+===Series continuity===
+*Blubs' and Durland's patrol spot beside [[Gideon Gleeful]]'s billboard makes a reappearance from "[[The Deep End]]."
+*The photo Dipper takes of the pterodactyl is the same as a photo from the [[Gravity Falls Main Title Theme|opening]].
+*Dipper's [[BABBA]] CD from "[[Dipper vs. Manliness]]" appears amongst the garbage.[[file:S1e18 stan stunned.png|thumb|BABBA among the garbage.]]
+*Mabel's bike and helmet makes were previously seen in "[[The Hand That Rocks the Mabel]]."
+*The underground caverns with the dinosaurs trapped in sap were glimpsed in "[[The Time Traveler's Pig]]" when [[Blendin Blandin]]'s [[Camouflage suit|suit]] malfunctioned.
+*The ability for creatures to be put into suspended animation via encasement in a liquid transitioning to a solid was established with [[Quentin Trembley]] (peanut brittle in his case) in "[[Irrational Treasure]]."
+
+===Trivia===
+*'''Viewership:''' This episode was watched by 3.5 million viewers on its premiere night.&lt;ref name="ratings" /&gt;
+*The concept of "the real monster is you" by using a mirror as part of the Mystery Shack's exhibit was also the subject of [[Alex Hirsch|Alex Hirsch's]] art piece for Disney's "Some Kind of Monster" art show.&lt;ref&gt;{{cite web |url= http://fuckyeahgravityfalls.tumblr.com/post/34193883916/from-disneys-some-kind-of-monster-gallery|title= From Disney's Some Kind of Monster Gallery|work= Tumblr|author= |date= October 23, 2012 |archiveurl= https://web.archive.org/web/20201114155050/https://fuckyeahgravityfalls.com/post/34193883916|archivedate= 2020-11-14}}&lt;/ref&gt;
+**Alex Hirsch was also shocked to find a similar attraction at "[https://www.confusionhill.com/ Confusion Hill]" and was amused to see how well they had picked up on that kind of corny tourist trap humor.&lt;ref&gt;{{cite web |url= https://mediamikes.com/2013/04/alex-hirsch-talks-about-recent-trip-to-get-inspiration-for-disneys-gravity-falls/|title= Alex Hirsch talks about recent trip to get inspiration for Disney’s “Gravity Falls”|work= |author= Gencarelli, Mike|date= April 12, 2013|archiveurl=https://web.archive.org/web/20200328001809/https://mediamikes.com/2013/04/alex-hirsch-talks-about-recent-trip-to-get-inspiration-for-disneys-gravity-falls/ |archivedate= 2020-11-14}}&lt;/ref&gt;
+*When Soos opens the door, only the print is ruined. Dipper could have printed another photo from the negative.
+*Stan lands in a coffin after escaping the abandoned mines.
+*The [[Gravity Falls Gossiper#Known_Articles|articles]] Dipper collected on the mysterious creature covered stories about the patrol car's roof getting ripped off, sheep snatching, and miners going missing after uncovering the [[Abandoned mines|network of caverns]].
+*According to the Season 1 SoundCloud soundtrack, this episode was originally/tentatively titled "Dino Cave Mystery."
+*Originally, Grunkle Stan was going to intentionally get Waddles caught by the pterodactyl but this idea was scrapped for making Stan seem too "unsympathetic".{{Citation needed}}
+*There is a book based on this and "[[The Time Traveler's Pig]]" called "[[Once Upon a Swine]]."
+*In Stan's story, the pterodactyl pokes his eyes through his glasses without breaking them (as if they were lensless) which is impossible.
+*[[Alonso Ramirez Ramos]] storyboarded the Pterodactyl scenes which were regarded by Alex as being some of the best he had ever seen. But when the episode was animated, it didn't live up to that as it was "feature quality storyboarding with TV quality animation." Knowing the scene could look better, Alex got legendary animator [[James Baxter]] to come in and redo the animation for those scenes to reflect the quality of Alonso's storyboards.&lt;ref&gt;https://youtu.be/6lBWoJWRSU4&lt;/ref&gt;
+**Being a fan of the show, Baxter agreed to do it for a discounted amount.
+*When Mabel is reunited with Waddles, the animation is similar to the clip of Mabel and Waddles in the intro.
+*[[File:Matt Danner 6.jpg|thumb|Storyboard for a deleted ''ThunderCats'' parody scene]] In 2023, near the 10 year anniversary of the episode's premiere, storyboard artist [[Matt Danner]] shared original storyboards from Land Before Swine, including one from a previously unknown deleted scene.&lt;ref&gt;https://twitter.com/MattyDanner/status/1625911097852297217?s=20&lt;/ref&gt;&lt;ref&gt;https://twitter.com/MattyDanner/status/1625986279027654656?s=20&lt;/ref&gt;
+**In a reply, he explained the context: "Soos wanted to be “Dino Bros” with Dipper like his favorite ''{{w|ThunderCats}}''-style show. This was a cut-away to an 80s animated spoof."&lt;ref&gt;https://twitter.com/MattyDanner/status/1626119791793799168?s=20&lt;/ref&gt;
+*The episode title is based on the animated film ''The Land Before Time'', which also featured a Pterodactyl as one of the main characters.
+
+===Cryptogram===
+[[File:S1e18 ever notice stan's tattoo?.png|thumb]]
+*During Stan's fantasy sequence we see his back turned and his bare back. Where his burn mark should be is instead "'''OLHV'''," which has a remarkably similar shape to his actual burn mark. Once decoded using the [[List of cryptograms#Caesar ciphers|Caesar cipher]] it says, "'''LIES'''."[[File:S1e18 That's my girl.png|thumb]]
+*The cryptogram in the end credits reads "'''9-20 23-15-18-11-19 6-15-18 16-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-7-19!'''" Once decoded, it reads, "'''IT WORKS FOR PIIIIIIIIIIIIIIIIIGS!'''"
+{{Clear}}
+{{Gallery}}
+==References==
+{{Reflist}}
+{{Episodes}}
+
+[[de:Schwabbel in Not]]
+[[es:El Cerdito o la Vida]]
+[[ru:Земля до начала свиней]]
+[[nl:Het Zwijnen Tijdperk]]
+[[pt-br:w:c:pt-br.umveraodemisterios:A Terra Diante dos Porcos]]
+[[bg:Земя преди свинете]]
+[[Category:Episodes]]
+[[Category:Season 1 episodes]]
+[[Category:Episodes animated by Digital Emation]]
+[[Category:Episodes without Wendy Corduroy]]</text>
+      <sha1>ne3jr8aqr8ht18qyin54u98tuunarnv</sha1>
+    </revision>
+  </page>
+</mediawiki>

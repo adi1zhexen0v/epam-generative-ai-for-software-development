@@ -1,0 +1,319 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Weirdmageddon 2: Escape From Reality</title>
+    <ns>0</ns>
+    <id>137597</id>
+    <revision>
+      <id>611749</id>
+      <parentid>611159</parentid>
+      <timestamp>2026-07-10T02:09:47Z</timestamp>
+      <contributor>
+        <username>DaxBro</username>
+        <id>56750402</id>
+      </contributor>
+      <origin>611749</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="33122" sha1="t5j24btupqjgxxke2yyalwoxt7bcl7z" xml:space="preserve">{{Episode
+|name = Weirdmageddon 2: Escape From Reality
+|season = 2
+|number = 19
+|image = S2e19 mayor mabel.jpg
+|code = 618G-220
+|story = 
+|written = [[Jeff Rowe]]&lt;br/&gt;[[Alex Hirsch]]
+|storyboards = [[Emmy Cicierega]]&lt;br/&gt;[[Sage Cotugno]]&lt;br/&gt;[[Alonso Ramirez Ramos]]&lt;br/&gt;[[Ben Holm]]&lt;br/&gt;[[Vaughn Tada]] (uncredited)&lt;ref name= tweet1&gt;{{cite web |url=https://twitter.com/Radrappy/status/667455824718004224 |title=Tweet number 667455824718004224 |accessdate=November 19, 2015 |author=[[Matt Braly|Braly, Matt]]
+|date=November 19, 2015}}&lt;/ref&gt;&lt;ref name= tweet2&gt;{{cite web |url=https://twitter.com/EmmyCic/status/668151926450688000 |title=Tweet number 668151926450688000 |accessdate=November 24, 2015 |author=[[Emmy Cicierega|Cicierega, Emmy]]
+|date=November 21, 2015}}&lt;/ref&gt;
+|directed = [[Matt Braly]]
+|aired = November 23, 2015 (Disney XD)&lt;ref name="press"&gt;{{cite web | url = http://www.disneyabcpress.com/disneyxd/shows/gravity-falls/episodes/weirdmageddon-2-escape-from-reality/| archiveurl = http://web.archive.org/web/20160412200009/http://www.disneyabcpress.com/disneyxd/shows/gravity-falls/episodes/weirdmageddon-2-escape-from-reality/ | title = Weirdmageddon 2: Escape from Reality | archivedate = April 12, 2016 | author = Johnson, Cecilia | date = 2016 | work = Disney XD Press | publisher = Disney ABC Television Group}}&lt;/ref&gt;&lt;br/&gt;February 12, 2016 (Disney Channel)
+|ratings = 2.2&lt;ref name="ratings"&gt;{{cite web |url= http://thefutoncritic.com/ratings/2015/12/02/new-episode-of-gravity-falls-delivers-near-disney-xd-highs-814214/20151202disneyxd01/|title= Disney Channel press release|work= The Fulton Critic|author= |accessdate= November 14, 2020|date= December 2, 2015}}&lt;/ref&gt;&lt;ref&gt;{{cite web |url=http://www.showbuzzdaily.com/articles/showbuzzdailys-top-150-monday-cable-originals-network-update-11-23-2015.html |title=SHOWBUZZDAILY’s Top 100 Monday Cable Originals &amp; Network Update: 11.23.2015 |accessdate=August 17, 2016 |author=Mitch Metcalf |date=November 24, 2015}}&lt;/ref&gt;
+|international = {{expand|November 28, 2015 (Canada)|March 10, 2016 (UK &amp; Ireland)|March 25, 2016 (Germany)|April 27, 2016 (Switzerland)|April 29, 2016 (Italy)|May 8, 2016 (Turkey)|May 13, 2016 (Russia)|May 16, 2016 (Japan)|May 21, 2016 (Latin America)|May 28, 2016 (the Netherlands)|May 28, 2016 (Spain)|July 23, 2016 (Southeast Asia)|August 31, 2016 (Israel)}}
+|previous = [[Weirdmageddon 1: Xpcveaoqfoxso]]
+|next = [[Weirdmageddon 3: Take Back The Falls]]}}
+{{Transcript}}
+"'''Weirdmageddon 2: Escape From Reality'''"&lt;ref name="press" /&gt; is the 19th episode of the [[Season 2|second season]] of ''[[Gravity Falls (TV series)|Gravity Falls]],'' the 39th episode overall, and also the penultimate episode of the entire series. It premiered on November 23, 2015 on Disney XD.&lt;ref name="press" /&gt; This is the second episode in the [[Weirdmageddon (event)|Weirdmageddon]] story arc.&lt;ref&gt;{{cite web|url=http://geekdad.com/2015/10/weirdmageddon-gravity-falls/ |title=Weirdmageddon Descends on 'Gravity Falls' |accessdate=October 24, 2015 |author=Greene, Jamie |date=October 23, 2015 |archiveurl=https://web.archive.org/web/20151024041103/http://geekdad.com/2015/10/weirdmageddon-gravity-falls/ |archivedate=October 24, 2015 |quote=... Weirdmageddon is a massive, multipart mini-movie that rounds out and finishes Season 2...}}&lt;/ref&gt;
+
+==Official overview==
+&lt;!--- PLEASE READ: Overviews are taken verbatim from Disney Channel press releases. Please do not edit this. ---&gt;
+[[Dipper Pines|Dipper]], [[Soos Ramirez|Soos]], and [[Wendy Corduroy|Wendy]] must save [[Mabel Pines|Mabel]] from a strange new world, while [[Bill Cipher|Bill's]] forces plan their next move.&lt;ref name="press" /&gt;
+&lt;!--- Please do not edit this. ---&gt;
+
+==Synopsis==
+The episode begins on the fourth day of Weirdmageddon. [[Manly Dan]] is turned to stone, and [[Sprott]] is seen holding a triangular sign. He is convinced that if he accepts Bill Cipher's ways of life, he and others will be spared. However, he too is turned to stone and brought to Bill's pyramid fortress, the [[Fearamid]].
+
+Bill clinks a golden [[Ford Pines|Ford]] and announces the latest successes, which include turning citizens of the barren wasteland once known as [[Gravity Falls, Oregon|Gravity Falls]] into stone to be used as a throne for Bill. Suddenly, [[Lazy Susan]] is the one exception seen coming to, and then later going back into unconsciousness. He announces his plan to take Weirdmageddon worldwide, and the demons make their way toward the edge of Gravity Falls. But instead of escaping to the rest of the world, they hit a shield and ricochet back toward Bill's fortress. Bill is angry about the failure, and tells his injured friends to "walk it off!"
+
+[[File:S2e19 welcome to mabeland.png|thumb|left|"Welcome to Mabeland!"]]
+Meanwhile, Dipper, Wendy, and Soos enter Mabel's [[Prison Bubble]]. After taking a few steps, the floor begins to shatter and Soos grabs Dipper and Wendy, expecting a hard fall and exposing his wish to die hugging. Instead they land on a bounce house, surprised that this is Mabel's prison. Composed of animated plush animals and many of Mabel's idols and imaginary beings, such as [[Duck-tective]], [[Aoshima]], a gigantic [[Waddles]] (who serves as the world's transportation) and [[Xyler and Craz]] whom appear to offer to take the mesmerized group on a grand tour, an offer which cannot be rejected, literally.
+
+On the tour, Xyler and Craz introduce the group to Mabeland, "better than perfection," and with no rules, except one, which the two withhold, since they believed no one would ever want to break it. They arrive at a beach, crowded with more of Mabel's fantasy creatures. Penguins arrive with bowls of punch, which Soos nearly consumes before Dipper slaps it out of his hand, reminding them that this world was created by Mabel's delusions and brought to life with Bill's dark powers, advising them not to get comfortable in Mabeland. Asking where Mabel is, Xyler and Craz reveal she's in the tallest tower in Mabeland, guarded by two muscular waffles with knives for spears.
+
+[[File:S2e19 there she is.png|left|thumb|Dipper, Wendy, and Soos find Mabel.]]
+The group storms the tower, with Soos taking a bite out of one of the guards and Wendy defeating the other before breaking down the door. The group urges some partying animals to flee, then rush up the tower into a dark room. Mabel, lying asleep on a bed, is picked up by Soos, waking shortly after, while Wendy and Dipper barricade the doors, preventing more guards from entering. Mabel, unable to get the group's attention, uses her powers to suspend everything in the room, arranging them so that the group is seated and the guards peaceful.
+
+[[File:S2e19 full room.jpg|thumb|"This isn't a prison; I made this world."]]
+Mabel happily reveals that she awoke in this world, and is the ruler of it all as the mayor. Still harboring grief over being forced to grow up and leave Gravity Falls, possibly without her brother, she is overjoyed to remain in her world of fantasy, now complete with the group by her side; however, this is due to Bill having caused her worst emotions to cloud her mind. Dipper naturally highlights the irrationality of her actions, only to be introduced to [[Dippy Fresh]]: a replacement for Dipper in this world. Mabel is naturally more attracted to Dippy Fresh, due to his unwavering support for her, and Soos readily accepts Dippy's love of "punctuating every sentence with a high five." Mabel assures them that they will enjoy themselves there, with everything provided to them even when they don't know they want it, but Dipper tries to convince Mabel to leave. She restores the group and conjures a hamburger with pudding filling, one which Soos takes a bite out of and likes.
+
+[[File:S2e19 town knows what you want.jpg|thumb|left|Mabeland is starting to seem perfect.]]
+Wendy begins to side with Dipper, taking into mind the dire state of Gravity Falls, but is interrupted by her friends, who plan to ride a monster truck filled with explosives to a high school, destroy it, and stick a plunger on the principal's head, something that Wendy has always wanted to do, causing her to leave with her friends. Soos assures Dipper that he remains committed to the mission, but his resolve is broken when he is heartwarmingly reunited with [[Ernesto|his father]], conjured from his own imagination, as he is unable to remember how his father looked like. Dipper begs him not to give in, but fails. Dipper asks Mabel to stop them and return back to reality, asking her if fulfilling their desires is really such a great idea. However, she argues that this way everyone is happy, and urges Dipper to just embrace the pleasures of this new world, and is about to show him his desire when he rejects it and quickly leaves, to her disappointment.
+
+[[File:S2e19 its you ford.jpg|thumb|"Looks like someone needs to come out of retirement..."]]
+In the Fearamid, Bill is angered and unable to understand why they aren't able to extend their reach and leave Gravity Falls to dominate the world. He realizes that Ford is the only one able to understand the shield and contemplates his next move. He is interrupted by Keyhole, who informs him [[Gideon Gleeful|Gideon]] failed to stop Dipper, allowing him and his group to enter Mabel's bubble. Bill is not worried by this, calling Mabel's bubble one of his most diabolical traps yet, one that would require "a will of titanium" to resist its temptations and escape. He asks him to capture Gideon and tells Keyhole to "take the day off, as things got much more interesting."
+
+Now at Giggle Creek, Dipper is beginning to accept that Mabeland truly is perfect compared to the real world, one example being how his thrown stones skip perfectly in the creek. His thoughts are voiced aloud and thus heard by Wendy, who comments on his weird behavior. She voices out her growing dislike for Mabeland, and subsequently praises Dipper for being so smart, saying that if he was older, she would be his girlfriend. While Dipper is shocked by this, she realizes that they could ask Mabel to make Dipper older so they could become a couple and live together in Mabeland forever, and asks Dipper to agree and come with her by taking her hand and even winking. Dipper nearly accepts but realizes that Wendy would never say such things: she is only saying what he wants her to say. He is thus able to realize this Wendy is a temptation and only a fantasy and backs away from her.
+
+[[File:S2e19 gross.jpg|thumb|That's definitely not the real Wendy...]]
+"Wendy," having been rejected by Dipper, reveals to be nothing but insects, before breaking apart and with the cockroaches crawling away. The world suddenly darkens, and a "stuffed animal tree," now revealed to be corrupted with glowing eyes, chides Dipper on his decision, with the animals warning Dipper he was always being watched. Dipper is terrified by them, but is distracted by the boy band [[Sev'ral Timez]] on a bicycle. When he turns back to the tree, it has returned to its original adorable state. Realizing how horrifying this world truly is, he announces that he has to return to reality.
+
+This causes him to break Mabeland's one rule: to never mention reality. He is suppressed by some waffle guards, who prepare to exile him back to reality forever. Dipper begs to Mabel, who arrives at the scene, not to allow them to do so, and she commands them to stop. The guards decide that Dipper must plead his case of "Fantasy vs. Reality" in court.
+
+[[File:S2e19 Fantasy vs. Reality.jpg|left|thumb|Fantasy Vs. Reality. (Notice how reality is smaller than fantasy.)]]
+All of Mabeland's creatures, including the real Wendy and Soos, arrive to see the trial. The [[Judge Kitty Kitty Meow Meow Face-Shwartstein|judge]] is temporarily distracted by a piece of rope, but quickly starts the case by listing the conditions: If Dipper wins the trial, Mabel will come with him back to reality. However, if Mabel (represented by Xyler and Craz) wins, she will stay in Mabeland, and Dipper would be banished and replaced by Dippy Fresh, who has become a town favorite. The outcome of the trial would be decided by the jury, made entirely out of clones of Mabel, just in different sweaters, who are mesmerized by Xyler and Craz. They are to begin their opening statement, and their insults to reality cause Dipper to object, however, he is quickly overruled. They bring out Mabel's scrapbook, as evidence to how horrible reality can be, and begin showcasing Mabel's memories in virtual reality in the courtroom.
+
+The first memory: October 10th, the twins' second grade photo day. Mabel had done up a new hairstyle for Photo Day, and had intended for it to be the best photo day ever. However, the hairstyle was ruined when a girl stuck a piece of gum in her hair, making her distraught. Her brother, initially at a loss for words, was unable to help and this caused her to run away in tears. Xyler and Craz used this incident to justify how cruel reality was, and when Dipper argues it was just one bad day, they bring up another memory, targeted at him.
+
+This memory was of the twins in fourth grade, on Valentine's Day. Mabel had received lots of cards, while Dipper had none, causing his classmates to mock him and for him to leave in embarrassment. One classmate remarks to Mabel that he was surprised Dipper was actually Mabel's brother.
+
+[[File:S2e19 vs the future.jpg|thumb|Xyler and Craz use past memories to show that reality is harsh and unforgiving.]]
+Dipper argues that these all occurred in the past, but Xyler and Craz counter by arguing that Dipper had also been subject to harsh reality over the course of the summer by being rejected by Wendy, failing to stop Bill from entering into their real world and arguing with Mabel. They conclude that one should simply save themselves from that pain and instead stay here in Mabeland, where all their desires will be fulfilled, and create pug-shaped sundaes for the jury.
+
+Judge Kitty Kitty Meow Meow Face-Shwartstein is convinced by their argument, and is about to declare Mabel the winner when Dipper interjects, claiming he had not even had a chance to give his case. The judge is skeptical, but when Dipper calls Mabel, confident of winning, to the witness stand, he overrides Mabel's objections, as he was curious to see what Dipper had to say.
+
+[[File:S2e19 no pug sundaes.png|left|thumb|Dipper pleads for Mabel to reunite and defeat Bill together.]]
+Dipper begins by acknowledging he could never be as amazing as all the fantasies that Mabel had made for herself, but argues that even with all her desires fulfilled here in Mabeland, she still doesn't want to stay. Mabel attempts to deny it but Dipper presses further, claiming that it was the choice of growing up and having to face the horrors of high school, and life, without her brother and abandoning Gravity Falls, ultimately leaving her childhood behind, that made her choose to stay in her delusions. As a result, Mabel refuses to listen and tries to block him out, but Dipper reaches out to her, asking that instead of hiding from the bad events in life, she should go through them together with the people that care for her: her family and friends.
+
+[[File:S2e19 sincere sibling hug.png|thumb|Sincere sibling hug.]]
+He then uses the scrapbook to show how they had overcome both incidents together. For the Photo Day incident, Dipper had shaved the center of his head, and while this made him look ridiculous, it convinced Mabel to follow suit, causing them both to have a good laugh out of it and have their photos taken. For the Valentine's Day incident, Mabel had used all her cards to form a huge card for Dipper, cheering him up. Dipper tells Mabel that they have faced so much together like Summerween, that sock opera she put on, and how they took down Gideon. He admits it was foolish of him to betray Mabel to become Ford's apprentice and miss out on growing up with Mabel. He assures that while he's unaware of the future, Mabel shouldn't fear it because he'll be with her every step. He assures her that he would reject the apprenticeship so that he could stay with Mabel after the summer. He asks her to return with him, and Mabel, convinced by the sincerity of her brother, embraces him in an awkward sibling hug, now a sincere sibling hug, against the audience's warnings.
+
+This causes Mabel's reign and control over Mabeland to be undone, and all the creatures, except Xyler and Craz, to reveal their true corrupted selves. Mabel, having broken free of Bill's control, is terrified, and she together with Dipper, Wendy, and Soos, flee the courtroom as Mabeland falls apart. They mount a giant [[Waddles]] and raced away from the now nightmarish land. Grabbing a needle from a giant ball of yarn, Mabel rushes towards the edge of the prison bubble and destroys her world of illusions, popping the bubble, and releasing the group from her prison (as well as returning Waddles to his original size).
+
+Mabel tells Dipper that while she was touched by his argument, he didn't need to give up the apprenticeship for her, but Dipper is decided and keeps his word, promising to stay with Mabel after the end of summer. She is surprised that reality seemed just as horrible under Bill's reign as her nightmarish prison, but Dipper assures her that now that they were together, they would restore Gravity Falls and defeat Bill.
+
+[[File:S2e19 something I miss.jpg|left|thumb|Dipper, Mabel, Wendy, and Soos reunite with Stan and the resistance.]]
+They find the town of Gravity Falls deserted, and decide to take shelter in the [[Mystery Shack]]. Hearing noises inside, they arm up and break open the door screaming. What they find are refugees, including [[Stan Pines|Stan]] and other townsfolk and mysterious creatures of Gravity Falls, who scream back at them. Both groups are surprised to find each other alive. Just before the episode ends, [[Multi-Bear]] appears from the toilet, informing them they were out of toilet paper. Seeing both groups in shock, he asked if he had missed out on anything.
+
+In the credits, Xyler and Craz are revealed to be alive, and question reality and whether they truly exist, quoting Jean-Paul Sartre.
+
+==Credits==
+* '''Written by:'''
+**[[Jeff Rowe]]
+**[[Alex Hirsch]]
+
+* '''Directed by:'''
+**[[Matt Braly]]
+
+* '''Storyboarded by:'''
+**[[Emmy Cicierega]]
+**[[Sage Cotugno]]
+**[[Alonso Ramirez Ramos]]
+**[[Ben Holm]]
+**[[Vaughn Tada]] (uncredited)&lt;ref name="tweet1" /&gt;&lt;ref name="tweet2" /&gt;
+
+* '''With the Voice Talents of'''
+**[[Jason Ritter]] as [[Dipper Pines|Dipper]]
+**[[Kristen Schaal]] as [[Mabel Pines|Mabel]]
+**[[Alex Hirsch]] as [[Grunkle Stan]] and [[Soos Ramirez|Soos]]
+**[[Alfred Molina]] as the [[Multi-Bear]]
+**[[Jon Stewart]] as [[Judge Kitty Kitty Meow Meow Face-Shwartstein]]
+**[[Danielle Fishel]] as [[Pyronica]]
+**[[Eric Bauza]] as [[Ernesto]]
+**[[Linda Cardellini]] as [[Wendy Corduroy|Wendy]]
+**[[Gregory Michael Cipes]] as [[Craz]]
+**[[Jennifer Coolidge]] as [[Lazy Susan]]
+**[[Jessica DiCicco]] as [[Tambry]]
+**[[John Roberts]] as [[Xyler]]
+**[[Patrick McHale]] as [[Hectorgon]]
+**[[Matt Chapman]] as [[Keyhole]]
+
+*'''Additional Voices'''
+**[[Corey Burton]] as Announcer
+**Jessica DiCicco as Girl Bully
+**[[Matt Chapman]] as [[Paci-Fire]], [[Sev'ral Timez]], Waffle Guard #1
+**Alex Hirsch as [[Bill Cipher|Bill]], [[Sev'ral Timez]], [[Dippy Fresh]], Waffle Guard #2, [[Sprott]]
+**[[Kevin Michael Richardson]] as Stuffed Animal Tree
+
+* '''Casting by:'''
+** [[Sara Jane Sherman]]
+
+*'''Cameo/No Lines:'''
+**[[Ford Pines]]
+
+Note: Despite Ford appearing in the episode, his voice actor isn't credited.
+
+==Production notes==
+
+*
+{{production notes|2}}
+
+===Character revelation===
+
+*[[Wendy Corduroy|Wendy]] has always wanted to glue a plunger to the principal's head.
+*[[Dipper Pines|Dipper]] and [[Mabel Pines|Mabel]] attended [[Eggbert Elementary]].
+*[[Soos Ramirez|Soos]] doesn't remember what his father looks like.
+*[[Old Man McGucket]] is not in his survival bunker anymore.
+*[[Xyler and Craz]] manifested in accordance to a memory in [[Stan's mindscape|Stan's mind]], which later got materialized to reality in the apocalyptic period.
+
+===Series continuity===
+
+*This episode resumes at the 4th day during the events of the [[Weirdmageddon 1: Xpcveaoqfoxso|previous episode]], though Bill previously stated that "time is dead".
+* Sprott still acts insane due to being affected by a bubble of pure madness in the previous episode.
+*Residents and objects in Mabeland include:
+**Duck-tective from several different episodes.
+**The Sir Syrup bottle from "[[The Legend of the Gobblewonker]]."
+**Hoo-Ha the Owl from [[Hoo-Ha's Jamboree]], from "[[Soos and the Real Girl]]."
+**Mabel's stuffed tiger, first seen in "[[Tourist Trapped]]."
+**[[Aoshima]] and one of the [[Flavor Pups]] from "[[The Inconveniencing]]."
+**[[Shimmery Twinkleheart]] from "[[Little Gift Shop of Horrors]]."
+**[[Unnamed boy in green|The boy]] that Mabel attempted to ask out in "Tourist Trapped."
+**The cardboard cutout Zack and the purple rhino from "[[Mabel's Guide to Dating]]."
+**The Industrial Sprinkles barrel from "[[Mabel's Guide to Stickers]]."
+**Stickers from Mabel's sticktionary from "Mabel's Guide to Stickers."
+**The members of [[Sev'ral Timez]] from the episode "[[Boyz Crazy]]."
+**The puppy playing basketball which was on [[List of Mabel's sweaters|Mabel's sweater]] in the episode "[[Irrational Treasure]]."
+**Waffles with big arms that Mabel drew in "[[Headhunters]]" are the guards.
+**The Stan Bobble Head first seen in "Tourist Trapped."
+*Dipper's old hat from the [[Unaired pilot|pilot]] and "[[Tourist Trapped]]" appears in a flashback.
+*Flashbacks from "[[Into the Bunker]]," "[[Dipper and Mabel vs. the Future]]," and "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]" are seen when Xyler and Craz are showing what reality is like in Mabel's Scrapbook.
+*Flashbacks from "[[Gideon Rises]]," "[[Summerween]]," and "[[Sock Opera]]" are seen when Dipper pleads his case for reality.
+*Judge Kitty Kitty Meow Meow Face-Shwartstein is from the one of the sweaters Mabel wore in "Tourist Trapped."
+**The model of Judge Kitty Kitty Meow Meow Face-Shwartstein also resembles the 'kitten hands' Mabel uses in "[[Dreamscaperers]]" to defeat Bill in Stan's mindscape.
+*The juries wear Mabel's heart sweater from "The Legend of the Gobblewonker," the strawberry sweater from "Headhunters," the hamburger sweater from "[[Boss Mabel]]," and the rainbow sweater from "[[The Love God]]."
+*Dipper and Mabel do the "awkward sibling hug" seen in "Tourist Trapped."
+**However, Mabel answers with "sincere sibling hug" before she hugs Dipper.
+*[[Celestabellebethabelle]], the [[Multi-Bear]], [[Chutzpar]], the [[Gnomes]], the [[Woodpecker guy]] and his wife, [[Grenda Grendinator|Grenda]], [[Candy Chiu|Candy]], [[Pacifica Northwest|Pacifica]], [[Old Man McGucket]], [[Sheriff Blubs]], and [[Bats Biker]] are seen among the refugees at the Mystery Shack.
+*Soos' father, who was mentioned in "[[Blendin's Game]]," makes an appearance, though he is actually a facsimile from Soos' imagination due to Soos not knowing what his father actually looks like.
+*Dipper realizes that Wendy is not real after she winks at him. This also happened in "Into the Bunker," when Dipper needed to distinguish between Wendy and the [[Shapeshifter]].
+*The "pug sundaes" are a reference to what Mabel said in the episode "[[A Tale of Two Stans]]" where she said that Ford was going to get them puppies made out of ice-cream.
+*When Mabel tells Dipper "I won't get in your way," when talking to him about becoming Ford's apprentice, this is similar to Stan's statement from "[[Dungeons, Dungeons, and More Dungeons]]," when he approved of Dipper spending time with Ford.
+*The watermelon sweater and the star sweater from "[[Bottomless Pit!]]" and "[[Boyz Crazy]]" are seen perching on a wire.
+*The layout of the court in Mabeland strongly resembles the "rainbow court" that seven-year-old Mabel drew, which is seen in "[[Mabel's Guide to Art]]", though the seats are replaced by rainbows in the drawing.
+*At the first glance of Mabeland, there is a windmill that resembles the one of Dutch [[Lilliputtians]] reside in "[[The Golf War]]."
+*Mabel wears her shooting star sweater and purple skirt in Mabeland; after she pops the bubble, her clothing reverts to the one she wore in "[[Dipper and Mabel vs. the Future]]"; a birthday cake sweater and yellow skirt.
+*Bill mentions that he needs to ungolden Ford, that he did to him in "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]" to remove the weirdness shield.
+
+===Trivia===
+*This is the last episode that storyboard artist [[Emmy Cicierega]] worked on.&lt;ref&gt;{{cite web |url=https://twitter.com/EmmyCic/status/665070095870373888 |title=Tweet number 665070095870373888 |accessdate=November 13, 2015 |author=[[Emmy Cicierega|Cicierega, Emmy]] |date=November 13, 2015}}&lt;/ref&gt;&lt;ref&gt;{{cite web |url=https://twitter.com/EmmyCic/status/667863412467216384 |title=Tweet number 667863412467216384 |accessdate=November 20, 2015 |author=[[Emmy Cicierega|Cicierega, Emmy]] |date=November 20, 2015}}&lt;/ref&gt;
+*This episode uses a shortened version of the [[Gravity Falls Main Title Theme|Weirdmageddon theme song]].
+*When all the Weirdmageddon episodes were merged, the last part from Part 2 was cut and the beginning of Part 3 was used.
+*In the monster truck of Mabeland, [[Robbie Valentino|Robbie]], Wendy's ex-boyfriend, is not included in the gang, indicating she may not have fully forgiven him for his past actions.
+* Soos imagined his father to be Hispanic, even though his father is white while his mother is Hispanic.
+*This is the final episode to premiere in 2015.
+*This is the first episode to air after Alex Hirsch revealed that the series was ending.
+*When the theme song is played backwards, the whisper angrily says "I'm watching," instead of last episode's "I'm watching you nerds."
+**This may have been in relation to the attempt at shortening the (corrupted) theme song.
+* In Mabel's scrapbook, there was one flashback picture from "Weirdmageddon Part 1" in which Dipper was hurt by Bill, although Mabel was not present in that scene.
+* Dipper has had the same hat (before he got his Pine Tree hat in "[[Tourist Trapped]]") since at least the fourth grade.
+*The walls of the courtroom are live-action Yarn.
+*Alex described Mabel land during the storyboard viewing of the episode as an ''"incredible, amazing, wonderous, {{w|Lisa Frank}} meets Yellow Submarine, meets Mabel's chaotic imagination world, with crazy 80s music playing."''
+*The throne of human suffering was foreshadowed in an online AMA by Bill, wherein he encouraged his female fans to take something psychedelic and form themselves into a human throne in the Nevada desert.&lt;ref name="knowledge"&gt;{{Cite web |url=https://bc.reddit.com/r/gravityfalls/comments/315yoy/im_bill_cipher_i_know_lots_of_things_ask_me/cpynna5 |title=I'M BILL CIPHER! I know LOTS OF THINGS! ASK ME ANYTHING! |accessdate=November 28, 2015 |work=Reddit |date=April 1, 2015 |quote=I STRONGLY ENCOURAGE ALL MY OF "FAN GIRLS" TO TAKE SOMETHING PSYCHEDELIC, WALK INTO THE NEVADA DESERT, AND FORM THEMSELVES INTO A LARGE HUMAN THRONE TO AWAIT MY COMING!}}&lt;/ref&gt;
+*Soos references the song "{{w|A Whole New World}}" from Disney's ''{{w|Aladdin (1992 Disney film)|Aladdin}}'' when the gang enters Mabel Land and he says, "What is this new world? Shining, shimmering, splendid!"
+*The song that plays when Dipper, Soos and Wendy arrive in Mabeland is called "My Heart Is Made of Rainbows," by [[Robbie Wyckoff]]. The episode version is instrumental. The full lyrical version of it was released in the series' [[Gravity Falls Vinyl Soundtrack|vinyl set]] in 2023 and [[Gravity Falls (Original Soundtrack)|soundtrack release]] in 2024.&lt;ref&gt;https://youtu.be/nYoXrrB10CE&lt;/ref&gt;
+*Jeff Rowe revealed on Twitter that Dippy Fresh was originally supposed to be murdered by Dipper in a scene where he snaps his neck.&lt;ref&gt;https://twitter.com/Roweyourboatz/status/669329367718203392&lt;/ref&gt; This scene was deleted because it was too violent. Alex later uploaded a storyboard version of the scene. &lt;ref&gt;https://twitter.com/_AlexHirsch/status/870797783292194817&lt;/ref&gt;
+*In original plans for the flashback scenes from Mabel's scrapbook, there were going to be moments where we would see the twins fighting and then eventually teaming up with their younger selves to defeat the bubble.
+*In an early plan for the episode, it was decided that viewers would see what was behind Dipper's door. In it, Ford would appear and Dipper would have a chance to be his apprentice. Eventually Dipper would be faced with seeing an older Mabel who was in high school without him, and he would see the negative side of staying in Gravity Falls. &lt;ref&gt;https://youtu.be/-KqdO5fmwFE&lt;/ref&gt;
+*Alongside it being deemed too long, it was decided that the bubble couldn't show to Dipper the negative side of something he desired so instead the idea of Dipper getting Wendy was done with a different means by which he sees the bubble for what it really was.
+*The [[Gravity Falls: The Complete Series|Box Set]] revealed a series of deleted and cut scenes from this episode:
+**A longer scene showing Mabeland shows us a clock tower on which the time is always listed as being summer, balloons shaped like animals floating in the sky, odd creatures walking around like penguins and anthropomorphic hotdogs, a traffic signal that goes from Stop to Hug, [[Shimmery Twinkleheart]] working as a crossing guard, a {{w|Snarf (ThunderCats)|snarf like creature}} eying a fairy, [[Aoshima|Aoshima's]] flying in the sky, a giant Waddles giving animals a ride around the world and more.
+**During the tour, Dipper, Soos and Wendy get given sunglasses and are taken to the beach. Along the way they see things like a walking pair of scissors, a roller-skating cat, the cardboard cutout of Zac from [[Mabel's Guide to Dating]] serving as a DJ for dancing stickers, Ducktective, a nose with hairy legs that sneezes ice cream and much more.
+**A giant poster of Mabel is visible with the line '''"Don't BREAK the ONE RULE!"'''
+**A braid train is seen passing over a bridge.
+**Mabeland is broken into 5 fun zones:
+***The Glow Stick forest (a forest of pinetrees with glow stick trunks).
+***Hunk Mountain (a muscular mountain with a 6-pack and arms).
+***Sweater Town (a giant yarn ball).
+***Scrapbooktopia (a giant scrapbook).
+***Radicool Beach (where the sand castle Mabel lives in is located).
+** Wendy sees a group of shirtless dudes playing Volleyball which turns out is a rule of the beach.
+** The gang gets a new change of clothes too.
+** [[Paci-Fire]] (originally named Demonichus) is revealed to have gone to college from Bill, after explaining how the town is a weirdness magnet.
+** Bill vents out his frustration about not being able to escape on 8-Ball, by turning him into dust after he suggests they can solve the problem by partying harder.
+** An unnamed minion suggests making a giant trampoline, which further angers Bill, who punishes him by turning his bones into a coat he can wear, leaving him a blob on the ground. 
+** Bill owns a mug full of human tears.
+** Given the other frustrations and setbacks, Bill is literally flaming with anger when he learns Gideon let Dipper and Wendy escape.
+* This is the last episode of the series to have a closing credits scene.
+
+===Cryptograms ===
+[[File:S2e19 end credit cryptogram.png|thumb]]
+
+*Once again, during the opening theme, while the title is showing, a code flashes saying "'''JUDYLWB IDOOV'''" which decodes like the code in "Tourist Trapped" to "'''GRAVITY FALLS'''."
+**This can be seen on the water tower too.
+
+[[File:S2e19 fake Wendy falls apart.png|thumb|KEY: DIPPYFRESH]]
+
+* The code "'''FZPO YSU BQSHZ LTLY FR LV UCC IFJ CIYHO LTEYWKQWUW II P KFASJ JKQASPJE'W LLOMKXQNFR FLWEDGI'''."decodes with the Vigenere cipher using the keyword "'''DIPPYFRESH'''" to "'''CRAZ AND XYLER WENT ON TO RUN THE LEGAL DEPARTMENT AT A MAJOR CHILDREN'S TELEVISION NETWORK'''."
+**The keyword "'''DIPPYFRESH'''" can be found on the fence. Each letter can be found on the fence behind Fake Wendy.
+
+[[File:S2e19 end page.png|thumb|End page]]
+
+*In the end credits, '''1-16-19-10 9-10-19 17-19-4-5 4-6-23-8-8-19-20 15-10-5-15-20-19 4-16-19 8-23-5-4, 20-6-19-23-11-5 21-23-10 4-3-6-10 4-9 10-15-17-16-4-11-23-6-19-5 18-23-5-4.''' decodes to '''WHEN ONE GETS TRAPPED INSIDE THE PAST, DREAMS CAN TURN TO NIGHTMARES FAST.'''
+**All four are shown at the end of the merged version of Weirdmageddon.
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Episodes}}
+
+[[de:Seltsamageddon 2: Flucht vor der Realität]]
+[[ru:Странногеддон (часть 2): Побег из реальности]]
+[[es:Raromagedón 2: Escape de la Realidad]]
+[[fr:Il faut sauver Mabel]]
+[[it:Oscurmageddon 2: Fuga dalla Realta]]
+[[pt-br:Estranhagedon 2: Fuga da Realidade]]
+[[bg:Уидърджигедон част 2: Бягство от реалността]]
+[[Category:Episodes]]
+[[Category:Season 2 episodes]]
+[[Category:Specials]]
+[[Category:Weirdmageddon]]
+[[Category:Episodes animated by Yearim Productions]]</text>
+      <sha1>t5j24btupqjgxxke2yyalwoxt7bcl7z</sha1>
+    </revision>
+  </page>
+</mediawiki>

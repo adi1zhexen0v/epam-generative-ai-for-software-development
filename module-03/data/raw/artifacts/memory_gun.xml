@@ -1,0 +1,135 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Memory Gun</title>
+    <ns>0</ns>
+    <id>103095</id>
+    <revision>
+      <id>606890</id>
+      <parentid>606524</parentid>
+      <timestamp>2025-08-30T05:25:10Z</timestamp>
+      <contributor>
+        <username>Kunoichi101</username>
+        <id>1216896</id>
+      </contributor>
+      <comment>/* History */</comment>
+      <origin>606890</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5647" sha1="3cz8885h014q5joyq405upk0nq4svjt" xml:space="preserve">{{Object
+|image       = S2e20 Mabel holding memory gun.jpg
+|type        = Weapon
+|first       = [[Society of the Blind Eye]]
+|last        = [[Weirdmageddon 3: Take Back The Falls]]
+|times       = 4
+}}The '''Memory Gun'''&lt;ref name="GFJ"&gt;{{cite book|GFJ|Memory Gun}}&lt;/ref&gt; is a contraption used by the [[Blind Eye Society]] to make residents of [[Gravity Falls, Oregon]] forget their supernatural encounters.
+[[File:S2e7 Mabel setting dial.jpg|thumb|221x221px|Mabel setting the dial to erase memories of her failed romances.]]
+
+==History==
+The memory erasing gun was created by [[Fiddleford McGucket]], originally intended for the purpose of allowing him to forget certain memories, due to the guilt of helping [[Ford Pines]] build the [[Interdimensional Portal|Universe portal]]. He eventually began using it so frequently he lost much of his memory, and ultimately became senile. The members of the Blind Eye Society decided to use the device in order to help the citizens of Gravity Falls forget "all the things that go bump in the night."
+
+By the [[Timeline|summer of 2012]], the gun was still being used by the Blind Eye Society. In "[[Society of the Blind Eye]]," it is used on [[Lazy Susan]] so she would forget about seeing the [[gnomes]]. When [[Mabel Pines|Mabel]] got her hands on it, she wanted to use it to forget about her past relationships, but ultimately decided not to along with [[Wendy Corduroy|Wendy]], who was tempted to erase her memory of an annoying [[Straight Blanchin'|rap song]]. Later, the society members try to use it on [[Dipper Pines|Dipper]] and his friends when they were discovered, only to fail and get their own memories erased instead. After recovering McGucket's memory, Dipper takes the gun with him on their drive back to home.
+
+In "[[A Tale of Two Stans]]," after the government agents hear the Pines Family and Soos in the portal room downstairs, Dipper takes the gun out of his backpack and gives it to Ford so he can use it to erase the memories of the government agents so that they forget about [[Stan Pines|Stan]] and the twins before they could discover the universe portal, which he accomplishes by converting the beam into a sound frequency and broadcasting it around the [[Mystery Shack]]. When he sees the device, Ford says "I don't know how you got a hold of one of these," which seems to imply that there are more similar devices, and that he had encountered them before.
+[[File:S2e15 memory gun rest.png|thumb|220x220px|The memory gun resting in Ford's Private Study.]]In "[[The Last Mabelcorn]]," the gun is kept in Ford's hidden office. After Dipper discovered fragments of Ford's memories of [[Bill Cipher]], he attempted to use the gun in a frantic attempt to eliminate Bill from Ford's mind, but it is revealed that Ford is immune to the gun's effects due to a metal plate in his head, so the ray bounces off his forehead and destroys [[Project Mentem]].
+
+[[File:S2e20 memory erasing gun still on.png|thumb|220x220px|The Memory gun destroying Stan's mind.]]
+In "[[Weirdmageddon 3: Take Back The Falls]]," the gun was used by Ford to erase Bill when he was tricked into entering Stan's mind. Afterwards, it was stepped on and destroyed by Mabel during the twins' birthday party so that she would never forget about Gravity Falls and her friends.
+
+{{clear}}
+
+==Use==
+*According to [[Gravity Falls: Journal 3]], the memory gun blasts a wave of radiation strong enough to disassemble the neurological pathways containing memory.
+*Memories erased by the gun are stored in [[Headquarters of the Blind Eye Society#Hall of the Forgotten|The Hall of the Forgotten]], and the memories are stored in the form of videos.
+*Several members of the society use the gun on themselves, including [[Bud Gleeful]] and [[Blind Ivan]].&lt;ref&gt;{{Cite episode|207}}&lt;/ref&gt;
+*If it was used on Ford, the metal plate in his head would stop any effects of it.
+*As seen in "[[Society of the Blind Eye]]" and "[[Weirdmageddon 3: Take Back The Falls]]," it is possible to reverse the effects by presenting the forgotten memories, gradually allowing the person to retrieve the piece of memory that was erased.
+
+==Side effects==
+Repeated use of the device results in drastic side effects. The severity of the effects increases with the amount of use, ranging from minor brain damage to total memory loss and eventual insanity. The device's inventor, Fiddleford "Old Man" McGucket, used it on himself more than anyone else; he slowly went insane, lost all of his memory, and was changed into his current appearance before 1982 as a result. McGucket also became immune to any further memory wipes, as seen when [[Blind Ivan]] attempted to use it on McGucket. Since the gun is known for affecting people's minds when used very often, the fact that many society members use it on themselves may be the reason behind some of their eccentricities, like the [[Woodpecker guy|man who married a woodpecker]].
+
+==Known Users==
+*[[Fiddleford McGucket]]
+*[[Robbie Valentino]]
+*[[Lazy Susan]]
+*[[Preston Northwest]]
+*[[Pacifica Northwest]]
+*[[Bud Gleeful]]
+*[[Mrs. Gleeful]]
+*[[Ford Pines]]
+*[[Stan Pines]]
+*[[Dipper Pines]]
+*[[Blind Ivan]]
+*Jeffrey Cannuck
+*Government agents
+
+==Sightings==
+{{Appear|207|212|215|220}}
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Objects}}
+
+[[ru:Стиратель памяти]]
+[[es:Arma Borra-Memoria]]
+[[pt-br:Apagador de memórias]]
+[[it:Memory Gun]]
+[[nl:Memory Gun]]
+[[ro:Gunul de memorie]]
+[[bg:Паметта за памет]]
+[[Category:Season 2 objects]]
+[[Category:Recurring objects]]
+[[Category:Supernatural objects]]
+[[Category:Blind Eye Society]]
+[[Category:Technology]]
+[[Category:Weapons]]</text>
+      <sha1>3cz8885h014q5joyq405upk0nq4svjt</sha1>
+    </revision>
+  </page>
+</mediawiki>

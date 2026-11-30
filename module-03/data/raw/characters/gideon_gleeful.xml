@@ -1,0 +1,306 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Gideon Gleeful</title>
+    <ns>0</ns>
+    <id>2143</id>
+    <revision>
+      <id>614715</id>
+      <parentid>614713</parentid>
+      <timestamp>2026-10-19T02:21:27Z</timestamp>
+      <contributor>
+        <username>Septemberguyhi</username>
+        <id>58680823</id>
+      </contributor>
+      <origin>614715</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="34928" sha1="grdbt8ti71btpj74ihd1espeu9rr28t" xml:space="preserve">{{Character
+|name       = Gideon Gleeful
+|image      = S1e11 gideon is angry.png
+|featured   = yes
+|first      = [[Tourist Trapped]] (intro)&lt;br/&gt;[[The Hand That Rocks the Mabel]]
+|last       = [[Weirdmageddon 3: Take Back The Falls]]
+|voice      = [[Thurop Van Orman]]
+|inspiration = A child bible psychic named garry garrymore [[Alex Hirsch|Alex Hirsch's]] mother saw
+|fullname   = Gideon Charles Gleeful&lt;ref name="Ep104"&gt;{{Cite episode|104}}&lt;/ref&gt; 
+|alias      = Li'l Gideon&lt;br/&gt;The Programmer&lt;ref name="PinesQuest"&gt;{{Cite episode|PQ}}&lt;/ref&gt;&lt;br/&gt;1231 (Prison number)&lt;ref&gt;{{Cite episode|short14}}&lt;/ref&gt;&lt;br/&gt;Sheriff Gideon&lt;ref&gt;{{Cite episode|218}}&lt;/ref&gt;&lt;br&gt;Little Man&lt;br&gt;Widdle ol' me
+|birthday   = 10 (born July of 2002)&lt;ref name="Ep208"&gt;{{Cite episode|208}}&lt;/ref&gt;
+|occupation = Psychic (formerly, as a fraud)
+|alliance   = [[Tent of Telepathy]]
+|goal       = To defeat Bill Cipher (succeeded)&lt;br&gt;To be a regular kid (both succeeded)&lt;br/&gt;To rule Gravity Falls (formerly)&lt;br/&gt;To win Mabel's heart&lt;ref name="Ep104"/&gt;
+|home       = [[Gleeful residence]], [[Gravity Falls, Oregon]]
+|family     = [[Bud Gleeful]] (father)&lt;br/&gt;[[Mrs. Gleeful]] (mother)
+|pets       = [[Cheekums]] (hamster)&lt;ref name="Ep111"&gt;{{Cite episode|111}}&lt;/ref&gt;&lt;br&gt;[[Waddles]] (pig; briefly as Li'l Gideon Jr.)
+|friends    = [[Old Man McGucket]] (formerly)&lt;br&gt;[[Bill Cipher]] (formerly)&lt;br&gt;[[Ghost-Eyes]]&lt;br&gt;[[Dipper Pines]]&lt;br&gt;[[Mabel Pines]] ( former one-sided love interest)&lt;br&gt;[[Wendy Corduroy]]&lt;br&gt;[[Soos Ramirez]]
+|minions    = Ghost-Eyes&lt;br/&gt;Inmates
+|enemies    = [[Bill Cipher]]&lt;br&gt;[[Dipper Pines]] (formerly)&lt;br&gt;[[Stan Pines]] (formerly)&lt;br&gt;[[Wendy Corduroy]] (formerly)&lt;br&gt;[[Soos Ramirez]] (formerly)
+|likes      = {{Expand|Mabel Pines ( one-sided love interest)|Revenge (formerly)|Bossing people around (formerly)|Ice cream&lt;ref name="Ep111" /&gt;|His hair|Getting attention|Getting his way&lt;ref name="Ep111" /&gt;}}
+|dislikes   = {{Expand|People getting in his way|Being tickled&lt;ref name="Ep111" /&gt;|Nuts&lt;ref name="Ep111" /&gt;|"The broom"&lt;ref name="Ep119"&gt;{{Cite episode|119}}&lt;/ref&gt;|People bossing him around}}
+|powers     = Charisma&lt;br&gt;{{w|Psychokinesis|Telekinesis}} (via [[Mystic Amulet]]; formerly)&lt;ref name="Ep104" /&gt;&lt;br&gt;{{w|Levitation (paranormal|Levitation}} (via Mystic Amulet; formerly)&lt;ref name="Ep104" /&gt;&lt;br&gt;[[w:c:powerlisting:Size Manipulation|Size manipulation]] via [[Crystal Flashlight]] (formerly)
+|quote      = "The entire Pines family have invoked my fury! You will all pay recompense for your transgressions!"
+|fate       = Abandons his evil ways and decides to try to be a regular kid
+|signature  = [[File:GideonSignature.png|100px|center|link=]]}}
+{{Quote|I can buy and sell you, old man!|Gideon to Bud|The Hand That Rocks the Mabel}}
+'''"Lil'" Gideon Charles Gleeful''' (born early July 2002)&lt;ref name="Ep208" /&gt; is a former fraudulent child psychic, whose hunger for ultimate power motivates him to manipulate and intimidate others into giving him what he wants. A sworn enemy of the [[:Category:Pines family|Pines family]], he serves as the main antagonist in [[Season 1]], until his eventual defeat and [[Gravity Falls Maximum Security Prison|incarceration]]. He was largely absent from the first half of [[Season 2]] but returned during the final half of the season as the secondary antagonist, serving [[Bill Cipher]]. Despite being an antagonist throughout the majority of the show, he later sees the error of his ways during [[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon]] and tries to live his life as an ordinary citizen.
+
+Gideon represents the one-eyed pentagram associated with the [[The Bill Cipher Zodiac|Bill Cipher Zodiac]], due to his usage of it as the insignia of his former business, the [[Tent of Telepathy]].
+
+==History==
+===Past===
+Stan offhandedly mentions that Gideon and his family "rolled into town", heavily implying that he was born outside of [[Gravity Falls, Oregon|Gravity Falls]]. Based on his and his parents' southern drawls, it's likely he hails from the south.
+
+===[[Season 1]]===
+Gideon is first shown (as a cameo) in an advertisement on the back of an issue of "[[Wacky News]]" in the episode "[[The Legend of the Gobblewonker]]," with the words "Child psychic."
+
+After [[Soos Ramirez|Soos]] shows the twins Gideon's commercial in "[[The Hand That Rocks the Mabel]]," they decide to test him as a psychic. They go to one of Gideon's shows at the Tent of Telepathy, even though [[Stan Pines|Stan]] forbids them from doing so due to Gideon often causing him trouble.
+
+[[File:S1e4 mabel and gideons date.png|thumb|left|Gideon's date with Mabel Pines.]]
+At the show, Gideon meets [[Mabel Pines|Mabel]], and quickly develops a huge crush on her. He shows up at the [[Mystery Shack]] the next day, and asks her if she wants to go to his dressing room so they can perform makeovers on each other. Mabel accepts the offer. Gideon then reveals he wants to be more than friends with Mabel; however, she doesn't feel the same way. He manages to convince her to go on a date with him. At the date, he convinces her to go on yet another date with him, after announcing it to everyone at the [[Aquatic restaurant|restaurant]] they were dining at. Mabel really didn't want to, but many people in the restaurant expecting her to say "yes" put pressure on her, and she gives in to him.
+
+[[Dipper Pines|Dipper]] sees that Gideon has become a problem for Mabel and offers her the idea of him breaking up with Gideon instead of her, causing Gideon to believe that Dipper had come between them. Gideon gives [[Toby Determined|Toby]] [[Shandra Jimenez|Shandra's]] phone number. In exchange, Toby calls Dipper, telling him to go to Gideon's factory. Gideon confronts Dipper there and nearly kills him with his [[Mystic Amulet|amulet]] and lamb shears. However, Mabel shows up to tell Gideon that she just wants to be friends, and she sees Gideon trying to kill Dipper. Mabel then formally breaks up with Gideon and uses the amulet to defeat him, destroying it afterwards. Gideon is then seen backing up into the forest, saying "This isn't the last you'll see of widdle ol' me."
+
+[[File:S1e4 gideon makes doll.png|thumb|Gideon makes a play set of the Mystery Shack.]]
+Afterwards, he creates a little play set of the Mystery Shack (including crude wooden dolls of Dipper, Mabel, and Stan), and starts planning revenge. It is then shown that he owns ''[[Journal 2]]''.&lt;ref name="Ep104" /&gt;
+
+Gideon makes his next appearance in "[[Irrational Treasure]]." He dresses up as a tomato farmer on [[Pioneer Day]] and teases Stan by throwing tomatoes at his eyes after Stan insulted Gideon by saying he looks ''less'' girly than usual in his costume.
+
+[[File:S1e11 squash you.png|thumb|left|Gideon threatens to squash Dipper.]]
+In "[[Little Dipper]]," Gideon is playing with his Mystery Shack set, and decides that taking over the Shack would be the perfect way to get revenge. He first tries to get Stan to sign over the Mystery Shack, but Stan is not fooled. He tries to set [[Cursed Egyptian super termites|termites]] on the Shack, but Stan smashes the jar, and the termites go after Gideon's bat and his hair instead. After failing twice, Gideon discovers Dipper's [[Height-altering crystals|crystal flashlight]], which can grow and shrink things. He shrinks the twins and brings them back to his house. He calls Stan and tells him he has the twins in his possession, but Stan doesn't believe him. Deciding to use the flashlight to shrink Stan instead, Gideon heads over to the Shack while Dipper and Mabel escape. Gideon catches them again and shrinks Soos, believing he was Stan. He then finds and corners Stan in the Maze of Mirrors and prepares to shrink him. Dipper and Mabel tickle his armpit, immobilizing him and allowing the twins to take back the flashlight. Stan then teases and literally kicks Gideon out of the Shack.
+
+Soon after, he paces around his house. [[Bud Gleeful|His dad]] tells him he'll get his revenge one day, but Gideon angrily tells his dad that it's not just about revenge; he wants the Shack so he can find "something."
+
+[[File:S1e15 gideon in trouble.png|thumb|right|Stan fed up with Gideon's taunts.]]
+Gideon is mentioned in "[[Bottomless Pit!]]" when Mabel threw all of his love letters into the [[Bottomless pit (place)|Bottomless pit]]. He is even shown on a picture in the same scene in the same episode.
+
+In "[[The Deep End]]," he is seen at the local [[Gravity Falls Pool|pool]], taking the best spot right before Stan can get to it. Stan's efforts to get the spot back end in failure, even when he sneaks into the pool at night to sit on the deckchair until the pool opens; Gideon, having anticipated this tactic, reveals to Stan that he put glue on the chair.
+
+[[File:S1e19 The deal with Bill.png|thumb|left|Gideon makes a deal with Bill Cipher.]]
+In "[[Dreamscaperers]]," Gideon summons a mind demon by the name of [[Bill Cipher]] to enter [[Stan's mindscape|Stan's mind]] in order to retrieve the code to a safe holding the [[Mystery Shack deed|deed]] to Mystery Shack. His plan fails, so Gideon calls off Bill's deal and resorts to Plan B; dynamite. He blows up the safe, takes the deed and has his father use a wrecking ball to destroy the Mystery Shack's sign.
+
+Gideon plays a prominent role in the season finale, "[[Gideon Rises]]." He reveals the purpose of the journals, and tells his father (and the viewing audience) that he still requires the other one, ''[[Journal 1]]''. Upon stealing ''[[Journal 3]]'' from Dipper, however, he discovers that there are three journals and he pursues the Pines twins (who were forced to leave town around this time) in a [[Gideon-bot|giant robot]] under the assumption that Dipper kept the first one for himself. He catches them, but when Dipper denies having the journal, Gideon instead attempts to reclaim Mabel as his bride, and almost succeeds. He is stopped at the last moment by Dipper, however, and the robot crashes after a brief skirmish in the control center.
+
+[[File:S1e20 I WILL HAVE MY REVENGE STANFORD.png|thumb|right|Gideon swears vengeance as he is arrested.]]
+He attempts to have the Pines twins arrested, but Stan reveals the falsehood of Gideon's supposed powers: his special pins are hidden cameras. The scorned townsfolk turn on Gideon and placed him under arrest, but not before Stan takes back his deed, along with stealing Journal #2 from Gideon in order to finish creating [[Interdimensional Portal|the machine]] in his [[Underground laboratory|underground secret laboratory]].
+
+When taken to court, he planned to use his "cute" act, but unfortunately for him, [[Manly Dan]] is in the jury. [[Mayor Befufftlefumpter]] then personally arranges him to be sent to [[Gravity Falls Maximum Security Prison]]. Fortunately for him, the inmates at the Gravity Falls jail love his psychic act and have been looking for a new leader.&lt;ref name="prison Gideon"&gt;{{Cite web |url=http://www.reddit.com/r/gravityfalls/comments/1kgq85/i_am_alex_hirsch_creator_of_gravity_falls_ask_me/cbosqv9 |title=I am Alex Hirsch, creator of Gravity Falls. Ask me anything! |accessdate= |work=Reddit|date=August 16, 2013}}&lt;/ref&gt;
+
+===[[Season 2]]===
+He briefly appears in "[[Scary-oke]]," seeing the light from Stan's machine in his jail cell. At the grand re-opening of the Mystery Shack, visitors boo at a toy of Gideon. Stan encourages them to do it harder. However, Dipper wonders why Gideon wanted the journals so badly, as he almost destroyed the town to do it.
+
+In "[[Sock Opera]]," Gideon was mentioned by Dipper when he had a reencounter with Bill Cipher.
+
+Later in "[[Society of the Blind Eye]]," a picture of him is seen in Mabel's scrapbook.
+
+In "[[Blendin's Game]]," he is briefly seen as a baby on Bud Gleeful's advertisement poster and in a baby stroller as his parents take him down the street.
+
+[[File:S2e14 spell reading.jpg|thumb|left|Gideon possesses his father.]]
+In "[[The Stanchurian Candidate]]," after the death of Mayor Befufftlefumpter, he has Bud run for mayor, so he can pardon his son and get him out of prison. During the campaign, he communicates with his father from a screen in prison, saying he is not having a good day in prison. When Bud starts falling behind in the race, because of Stan, Gideon decides to take control of his body with a spell from a page from ''Journal 2 '' he kept in his hair. During the final debate, he reveals himself to Dipper and Mabel, and tries to blow them up with fireworks, but fails. His actions cause his father to lose the debate and the mayorship. Later, he makes friends with Ghost Eyes. Then he rips a poster off the wall of his cell and draws an eye on the [[Zodiac]], saying he's ready to make a deal with Bill.
+
+In "[[The Last Mabelcorn]]," Gideon is mentioned when Bill is explaining to Ford that he's been making deals and chatting with old friends for his eventual return.
+
+In "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]," Gideon and his fellow inmates break out of prison and are recruited by Bill to protect the cage of Mabel. However, Dipper manages to convince Gideon that Mabel would not love him should he not let the trio free her, and in the end, after being promised Dipper would tell Mabel what Gideon had done, he leads his inmates to fend off the oncoming minions of Bill Cipher.
+
+In "[[Weirdmageddon 2: Escape From Reality]]," Gideon is mentioned when [[Keyhole]] informs Bill that he allowed the Pines twins to escape and enter [[Prison Bubble|Mabel's bubble]]. Bill tells Keyhole to bring Gideon to him.
+
+[[File:S2e20 Gideon as a normal kid.png|thumb|Gideon's attempt at being a regular kid.]]
+In "[[Weirdmageddon 3: Take Back The Falls]]," Gideon is shown in a cage, and explains that Bill captured him and has been forcing him to do cute dances for all of eternity, traumatizing him to the point where he announces that he is "sick of being cute". He then tells Dipper how to undo the [[Bill's Throne|throne of human agony]], which results in one of the residents knocking his cage down, setting him free for good. When Ford draws the [[Zodiac]] on the floor, Gideon is instructed to stand on the Tent of Telepathy sign. However, due to Stan and Ford's bickering, Bill's wheel does not work, and Gideon along with every other non-Pines is turned into a tapestry. Fortunately, Stan manages to destroy Bill by tricking him into going into his mind, allowing Ford to erase Stan's memory in order to wipe Bill from existence, which finally turned Gideon and the others back to normal. After [[Weirdmageddon (event)|Weirdmageddon]] ended, Gideon and his family came to Dipper and Mabel's 13th birthday party, and he states that thanks to their heroic efforts, he will no longer do evil anymore and try to be little a regular kid from now on. However, it seems like he still maintains a mischievous streak since he had his prison friends beat up a kid that made fun of him.
+
+==Personality==
+[[File:S1e11 gideon holding dolls.png|thumb|left|Gideon enacting his plan to shrink the Pines family and take the Mystery Shack for himself.]]
+Li'l Gideon is a self-proclaimed television psychic whose real mission is to take down his competition, the Mystery Shack. He uses his "cuteness" as an advantage to get what he wants and admits that people have a hard time saying "no" to him because of it. It seems that he can be kind when he needs to be, as seen with most of his dates with [[Mabel Pines|Mabel]].
+
+He is manipulative, cunning, and sly, tricking [[Stan Pines|Stan]] in "[[The Deep End]]" into getting glued to the deckchair. He speaks with a [[Wikipedia:Southern American English|Southern American dialect]]. He is spoiled, ungrateful, bratty, selfish, and abusive towards his parents in ways such as throwing ice cream, yelling at them, making a fuss, and breaking lamps. [[Mrs. Gleeful|His mother]] appears to fear him. He's also very vengeful and jealous, even to the point of trying to murder [[Dipper Pines|Dipper]], and then Mabel in "[[The Stanchurian Candidate]]" after being rejected by Mabel once again and losing the debate to Stan.
+
+He can also be very rude, obnoxious, and argumentative; an example is shown in "[[Little Dipper|Little Dipper,]]" where people are buying cars from his dad and he calls them "Mouth-breathing fools" behind their backs.
+
+He is deeply arrogant, believing himself to be above everyone else in Gravity Falls, at one point claiming that they are "sheep" who need him.
+
+He is enemies with Dipper because he believed Dipper got in between Mabel and him during "[[The Hand That Rocks the Mabel]]." He is also enemies with Stan Pines, being a competitor towards the Mystery Shack.
+
+He also seems to be completely obsessed with obtaining the power that the journals would give him, going so far as to attempt to track down Dipper and Mabel when they were leaving Gravity Falls and ignoring their claims to not have the first journal.
+
+He is extremely manipulative, lying to the residents of Gravity Falls to get them to do what he wants, such as telling them Dipper and Mabel blew up his "statue" with dynamite to try to get them arrested.
+
+Due to getting almost everything he wants, Gideon can become severely unhinged when something is beyond his reach.
+
+He refuses to accept the fact that Mabel wants nothing to do with him, being in complete denial about him feelings; At one point, he claimed she loved him, but just didn't know it yet (which may have been incited by Bill telling him they were "destined" to be together).
+
+[[File:S2e18 let's do this.png|thumb|Gideon's change of heart as he joins with others in fighting against Bill.]]
+However, in "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]," after Dipper explains to him that he can't force Mabel to love him, he decides to be less selfish and is determined to prove himself as a "hero," later remembering that he's no one's servant. He acknowledges he's been wrong in the way he's treated Mabel and decides to fight Bill and his army, even if he won't survive.
+
+By the end of the show, Gideon vows that seeing the Pines twins' goodness has made him want to change, he says he will not do anymore "evil doings" and will try to be like a regular kid. However, he does still indulge in over the top vengeance, as shown when he had members of his prison gang beat up a [[Unnamed bully|kid]] who had insulted him.
+
+==Appearance==
+Li'l Gideon is a short, stout kid with a  pompadour hair bigger than his head. His hair is ice blond, although it was speculated that the color was the cause of the amulet. This is proven wrong in "Blendin's Game" where he appears as a baby with ice blond on a defaced poster. He has an upturned nose, blue eyes&lt;ref name="Alex Hirsch's Twitter"&gt;{{Cite web |url=https://twitter.com/_AlexHirsch/status/260514979969646592 |title= Tweet Number 260514979969646592 |accessdate= |author=[[Alex Hirsch|Hirsch, Alex]] |date=October 22, 2012}}&lt;/ref&gt; and three freckles on each of his cheeks. He wears a baby blue suit, a black shirt, and an American flag pin on the left side of his collar, with brown, polished shoes. He wore a [[Mystic Amulet|jade amulet]] on his tie until Mabel destroyed it in "[[The Hand That Rocks the Mabel]]." In "[[Irrational Treasure]]," it is replaced by a white tie. Also in "Irrational Treasure," he makes his hair curly to look like a "humble tomato farmer." In "[[The Deep End]]," Gideon goes to the pool and wears swimming trunks with the American flag on them, and swimming goggles that reflect sunlight. 
+
+In "Weirdmageddon Part 1," his outfit changes again, as Bill has made him "Sheriff" of Gravity Falls he is dressed in a blue suit, similar in color to his original, however with yellow fringes on the sleeves, pink buttons and a white outline around the collar of the blazer. Underneath he wears a white frilled shirt with a yellow bow tie, he has a brown belt with a bull on it and white fancy boots.
+
+In "Weirdmageddon 3: Take Back The Falls," he wore a dark blue tuxedo with a large purple bowtie with sparkles. Each ends of his hair are curled up. He wears a purple sailor hat with a yellow-orange stripe. He wore hot pink shoes that also have sparkles. Underneath his tux, he wore black pants. He had dark pink cheeks and black eyeshadow. Gideon soon tore up this outfit and returned to his normal clothes after being freed from his cage.
+
+{{Clear}}
+
+==Relationships==
+===[[Mabel Pines]]===
+[[File:S1e14 creepy love letters from Gideon.png|thumb|left|Mabel throws out love letters from Gideon.]]
+Shortly after his first encounter with Mabel, Gideon fell head over heels for her and continually attempts to get Mabel to return the feeling through various schemes, but to no avail. Despite his crush, Gideon seeks revenge on Mabel and her family (whom he views as the only thing standing between him and a successful relationship).&lt;ref name="Ep104" /&gt; Mabel, on the other hand, finds Gideon to be creepy and unattractive, totally evil, and despises him and every attempt he makes to enact his vengeance.&lt;ref name="Ep111" /&gt;
+
+{{Clear}}
+
+===[[Dipper Pines]]===
+[[File:S1e4 flying scissors.png|thumb|right|Gideon tries to maim Dipper with lamb shears.]]
+Gideon and Dipper are mortal enemies and are frequently in combat. Gideon sees Dipper and the rest of his family as a threat to be dealt with, so as to get revenge, win Mabel's love, and seize control of the Mystery Shack and its secrets. Thus, he spends his free time plotting and executing complex schemes, none of which succeed. At the same time, Dipper dislikes Gideon just as much and is the frequent victim and stopper of his young enemy's evil plans.&lt;ref name="Ep104" /&gt;&lt;ref name="Ep111" /&gt; Ultimately; however, Dipper was able to persuade Gideon to have a change of heart, resulting in him leading his men in a diversionary attack on Bill's eyeball bat minions, enabling Dipper, Soos, and Wendy to reach Mabel's bubble prison.
+
+{{Clear}}
+
+===[[Stan Pines]]===
+[[File:S1e15 gideon on chair.png|thumb|left|Gideon steals Stan's lawn chair to annoy him.]]
+For unknown reasons, a rivalry has existed between Stan and Gideon for years, ever since Gideon moved into the town.&lt;ref name="Ep111" /&gt; Business rivals to begin with, their rather competitive personalities fuel their feud further.&lt;ref name="Ep104" /&gt; Gideon wishes to eliminate Stan for numerous reasons, namely to take control of his business and a strange [[Universe portal|secret]] it possesses and to remove the "[[Dipper Pines|obstacle]]" to winning Mabel's affection, and he plots day and night to figure out a means of revenge,&lt;ref name="Ep111" /&gt; though he is sometimes satisfied with simply irritating Stan.&lt;ref&gt;{{Cite episode|115}}&lt;/ref&gt; Stan doubts Gideon's abilities and constantly teases him and calls him names.&lt;ref name="Ep111" /&gt;
+
+{{Clear}}
+
+===[[Bud Gleeful]]===
+[[File:S1e4 fair enough.png|thumb|right|Gideon yells at Bud.]]
+Though a father traditionally has authority over his son, Gideon's and Bud's situation seems to be the complete opposite: Gideon bosses Bud around and Bud submits without a second thought. While Gideon just utilizes his father as a tool to help him reach his goals, Bud nonetheless loves his son and is willing to do much for him, seeing the boy as "precious."&lt;ref name="Ep111" /&gt; However, he is quoted as saying that Gideon "could use a time out" in an article about Gideon's arrest.&lt;ref name="Ep120"&gt;{{Cite episode|120}}&lt;/ref&gt; However in "[[The Stanchurian Candidate]]," he didn't agree with Gideon using "spooky spells". Nevertheless, Bud remains loyal and loving to Gideon.
+
+{{Clear}}
+
+===[[Mrs. Gleeful]]===
+[[File:S1e11 gideon pacing.png|thumb|left|Mrs. Gleeful trembles as her angry son plots.]]
+Due to her son's sinister and intimidating nature, Mrs. Gleeful is submissive to Gideon and fears him, trembling at the mere sight of the young boy. Gideon lacks respect for her and treats her abusively.&lt;ref name="Ep111" /&gt; In "Weirdmageddon 3: Take Back The Falls" however, we see that things have changed, Gideon is with his mother and father and they all appear happy, a vast improvement from his mother's previous fear of him.
+
+{{Clear}}
+
+===[[Bill Cipher]]===
+[[File:S1e19 holy heck its bill.png|thumb|right|Gideon and Bill make a deal.]]
+Gideon has an uneasy relationship with Bill. He likes having the ear of someone so powerful, but he hates the idea of being second-fiddle to someone more powerful than him. After his big break from prison is prevented in "The Stanchurian Candidate," he decides to swallow his pride and summon him as a drastic measure,&lt;ref&gt;{{Cite web|url = https://ohmy.disney.com/insider/2015/08/25/exclusive-gravity-falls-creator-alex-hirsch-on-the-stanchurian-candidate/|title = EXCLUSIVE: GRAVITY FALLS CREATOR ALEX HIRSCH ON THE STANCHURIAN CANDIDATE|author = Drew Taylor|date = August, 2015|publisher = Oh my Disney|accessdate = Aug 18, 2016|quote = Gideon has an uneasy relationship with Bill. He likes having the ear of someone so powerful, but he hates the idea of being second-fiddle to someone more powerful than him. He's been biding his time in jail waiting for the chance for his big break, and now that it's been foiled he's finally decided to swallow his pride and take drastic measures.|archiveurl= https://web.archive.org/web/20201114175453/https://ohmy.disney.com/insider/2015/08/25/exclusive-gravity-falls-creator-alex-hirsch-on-the-stanchurian-candidate/|archivedate= 2020-11-14}}&lt;/ref&gt; but in "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]," he finally turns against Bill and challenges him.
+
+==Abilities==
+[[File:S1e4 love this scene.png|thumb|right|Gideon lifting various objects with his amulet.]]
+Gideon's greatest talents are charm, deceit, and scheming. In "The Hand That Rocks the Mabel," he attempts to maim Dipper Pines using lamb shears after he "turned Mabel against him." Later in "Little Dipper," he formulates many plans to exact vengeance on the Pines family, ultimately leading to shrinking the twins to take possession of the Mystery Shack. He also once possessed ''2'', a prequel to Dipper's ''3'' that appears to contain mainly alchemical secrets, and, therefore, knew of and had access to many supernatural items, such as a [[Mystic Amulet]] that gave him telekinesis – an ability to control objects with your mind (which was destroyed by Mabel), and [[cursed Egyptian super termites]]. He also has used several spells and incantations from ''2'' to further his ends, such as a ritual to summon [[Bill Cipher]] and a possession spell to temporarily inhabit the body of [[Bud Gleeful]]. He can make people love/like him very quickly and usually gets what he wants.
+
+{{Clear}}
+
+==Sightings==
+{{Appear|intro}}
+{{Appear|102p|104|108|111|114p|115|118p|119|120|short14|short15m|201nl|204m|207p|208nl|214|215m|218|219m|220}}
+{{Appear|PCp|MSA|PQ|LGSB|VU}}
+
+==Quotes==
+{{Quote|Dang it old man, now's not the time!|Gideon to Stan|Weirdmageddon 3: Take Back The Falls}}
+{{Quote|Dipper Pines, you don't know what you've done! You've just made the biggest mistake of your life!|Gideon Gleeful|The Hand That Rocks the Mabel}}
+{{Quote|I can buy and sell you, old man!|Gideon to Bud|The Hand That Rocks the Mabel}}
+{{Quote|This isn't over. This isn't the last you'll see of li'l.... ol'.... me....|Gideon Gleeful|The Hand That Rocks the Mabel}}
+{{Quote|Finally after all these years, after every humiliation! Your business, your family, everything will finally be mine! You have no one to protect you now!|Gideon to Stan|Little Dipper}}
+{{Quote|Face it, kid, you're nothing without that journal. No muscles. No brains. What are you gonna do kid, huh? What are you gonna do?|Gideon to Dipper|Gideon Rises}}
+{{Quote|The shack is hereby signed over to.. SUCK A LEMON LITTLE MAN?!|Gideon when he reads the contract Stan told him to|Little Dipper}}
+
+==Trivia==
+*The character was originally inspired by a photo of a child psychic [[Alex Hirsch|Alex Hirsch's]] mother sent to him.&lt;ref&gt;{{Cite web|url = https://youtu.be/Yd6F-LKDK_4?t=40m14s|title = Gravity Falls 2013 Comic Con Panel|work = YouTube|publisher = Squirrel On A Wire|date = July 22, 2013}}&lt;/ref&gt;
+*In the original pilot pitch bible for the series, Gideon has a few differences to his final series version...
+**He is known as "Lil Gideon Garrymore" instead of Lil Gideon Gleeful.
+**He is able to play the guitar.
+**Gideon is also a radio personality.
+**Alongside reading minds, Gideon claims to be able to talk to the dead.
+**Instead of wanting to destroy  the Mystery Shack to find Journal 1, he just wants to destroy it to eventually turn the whole town into a theme park known as Garrymore-Land.
+**He fights dirty, by doing things like putting sugar in Stan's gas tank, painting over his roads signs, and generally petitioning to have the Mystery Shack bulldozered and claiming to have been alerted to "sinister effects on the town."
+**Gideon and Dipper were to have a bitter rivalry, similar to what eventually became the rivalry between Mabel and Pacifica in the series.
+*Gideon goes to Gravity Falls Elementary School.&lt;ref name="Ep111" /&gt; [[Gravity Falls: Journal 3|''Gravity Falls: Journal 3'']] reveals that this is where he found ''Journal 2''.
+**Gideon's school ID number is [[618]], which is also the Mystery Shack's address and Alex Hirsch's birthday.&lt;ref name="Ep111" /&gt;
+*Alex Hirsch stated in the episode commentary for "[[Little Dipper]]" that he thought of Gideon as a child who grew up as an outcast, eventually finding Journal 2 and using its secrets to get back at those who wronged him. This would also have been spurred on by Ford encouraging the reader to use the amulet for that exact purpose.
+*In ''[[Rumble's Revenge]]'', a cryptogram references Gideon searching for an object of some sort, later revealed to be ''Journal 1''.
+*The reason why Gideon's skin is so soft is because he steals [[Wendy Corduroy|Wendy's]] moisturizer.&lt;ref&gt;{{Cite web |url=http://www.reddit.com/r/gravityfalls/comments/1kgq85/i_am_alex_hirsch_creator_of_gravity_falls_ask_me/cbotzzv |title=I am Alex Hirsch, creator of Gravity Falls. Ask me anything! |accessdate= |work=Reddit |date=August 16, 2013}}&lt;/ref&gt;&lt;ref name="Ep119" /&gt;
+*Gideon has been to summer programming classes.&lt;ref name="PinesQuest" /&gt;
+*Despite his age, Gideon was sent to an adult prison due to Gravity Falls' arcane [[Laws of Gravity Falls|charter laws]] drafted by its legally insane founder, [[Quentin Trembley]].&lt;ref name="prison Gideon" /&gt;
+*Gideon thought he'd be able to talk his way out of his sentence, but the jury included [[Manly Dan]].&lt;ref name="prison Gideon" /&gt;
+*He is apparently able to speak French.&lt;ref name="Ep104" /&gt;
+*Gideon's full name, "Gideon Gleeful," is a play on the phrase "Giddy 'n Gleeful."
+*Gideon's birthday can be presumed to be in July, as a poster for his father's business announcing his birth is seen in "[[Blendin's Game]]" on July 13, 2002, which would make Gideon 10 years old in Season 2.
+**Also this poster has been defaced, apparently by a young [[Robbie Valentino]], denouncing Gideon as a demon, hinting towards his future personality.
+*In ''Creepy Letters from Lil' Gideon'', Gideon explicitly states in a letter to the Pines family that he will be &lt;s&gt;breaking&lt;/s&gt; getting out of jail soon, foreshadowing the events of "Weirdmageddon Part 1."
+*[[Matt Braly]] said in an AMA on Reddit that there was originally going to be a scene with an innocent Gideon becoming corrupted by power when he finds the journal.&lt;ref&gt;{{Cite web|url = https://www.reddit.com/r/gravityfalls/comments/3aj99f/im_matt_braly_storyboard_artist_and_director_on/csd4hep|title = I'm Matt Braly, Storyboard Artist and Director on Gravity Falls. Ask me anything!|date = Jun 20, 2015|work = Reddit|accessdate = Aug 23, 2016|quote = In an old deleted scene he was just a kid who while playing in the woods by himself finds [Journal 1]. It's funny because it's pretty clear he was just a normal little boy before finding the book and becoming the monster he is today. Power corrupts I guess.}}&lt;/ref&gt;
+*At some point, Gideon was intended to become Mayor of Gravity Falls.&lt;ref&gt;{{Cite web|url = https://youtu.be/pxV8nvT5m60?t=25m12s|title = Gravity Falls Comic Con 2015|work = YouTube|publisher = Squirrel On A Wire|date = July 16, 2015}}&lt;/ref&gt;
+*The cryptogram in "[[The Stanchurian Candidate]]" was a reference to Gideon, saying "BE WARY OF WHOM YOU BELITTLE, BIG PROBLEMS CAN START OUT WIDDLE."
+*For some reason, Gideon makes a cameo in the manga-based ''Heart Captor Dokidoki Nekochan'' in "Comix Up" in ''[[Gravity Falls: Lost Legends]]''. He requests Mabel's help in finding the "Seven Crystal Sailor Angel Capture Cards" before they kiss, but she angrily refused, much to his dismay.
+*According to Alex Hirsch, Gideon serves as a dark reflection of Dipper; while Dipper utilized ''[[Journal 3]]'' for benevolence and to solve the mysteries of Gravity Falls, Gideon harnessed ''[[Journal 2]]'' to gain power for his own nefarious purposes.&lt;ref&gt;{{Cite web|url = https://youtu.be/JvYT4gQW2yw?t=16m21s|title = Gravity Falls - Alex Hirsch at Amazing Houston Comic Con|work = YouTube|publisher = The Mystery of Gravity Falls|date = September 6, 2015}}&lt;/ref&gt;
+*Alex Hirsch stated in the ''[[Between the Pines]]'' special that an original plan for Gideon was that he had a malformed twin hidden in his hair, this being the reason Gideon styled his hair so large. He later stated that he doesn't think Gideon has this anymore.
+*Gideon's original last name was intended to be Garrymore instead of Gleeful. It is currently unknown why it was changed.
+*Despite being a child, Gideon has five fingers, compared to most other child characters' four.
+*Gideon's hair is white because of the amulet he used in "The Hand that Rocks the Mabel" as revealed in Journal 3's special edition. When talking about Journal 2, [[Ford Pines|Ford]] mentions that the amulet "whitens your hair".
+**However, in the episode [[Blendin's Game]], we see a poster of baby Gideon already with white hair.
+*It is often theorized that Stan Pines was the only Gravity Falls citizen to doubt Gideon's psychic abilities because Gideon referred to him as "Stanford" which was later revealed to be a false name stolen from his brother. If Gideon truly was psychic, he would've seen through this and called him by his real name- Stanley.
+*In the original [[Unaired pilot|pilot]] and early test animation for the show, Gideon's hair was golden instead of white.
+*Dipper in "Journal 3" says Gideon smells "like a combination of baby powder, after-shave, and marshmallows."
+
+{{Gallery}}
+
+==References==
+{{Reflist|2}}
+{{Characters}}
+[[de:Gideon Gleeful]]
+[[ro:Gideon Bucurosul]]
+[[pt-br:Gideão Gleeful]]
+[[es:Gideon Alegría]]
+[[ru:Гидеон Глифул]]
+[[nl:Gideon Vrolijk]]
+[[bg:Гидеон]]
+[[pt:Gideon Gleeful]]
+[[Category:Season 1 characters]]
+[[Category:Shorts characters]]
+[[Category:Season 2 characters]]
+
+[[Category:Games characters]]
+[[Category:Males]]
+[[Category:Kids]]
+[[Category:Former antagonists]]
+[[Category:Gleeful family]]
+[[Category:Main characters]]</text>
+      <sha1>grdbt8ti71btpj74ihd1espeu9rr28t</sha1>
+    </revision>
+  </page>
+</mediawiki>

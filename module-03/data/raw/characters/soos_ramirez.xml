@@ -1,0 +1,369 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Soos Ramirez</title>
+    <ns>0</ns>
+    <id>18978</id>
+    <revision>
+      <id>614599</id>
+      <parentid>612531</parentid>
+      <timestamp>2026-10-12T13:49:08Z</timestamp>
+      <contributor>
+        <username>Maizeydog</username>
+        <id>57468732</id>
+      </contributor>
+      <origin>614599</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="54092" sha1="qki56j2yycsxtbgedq1d4klp2hps05v" xml:space="preserve">{{Character
+|name        = Soos Ramirez
+|featured    = yes
+|image       = S1e13 whole busload of em.png
+|first       = [[Tourist Trapped]]
+|last        = [[Weirdmageddon 3: Take Back The Falls]] (main series)&lt;br&gt;Sidekicks (''Broken Karaoke''; overall media) 
+|voice       = [[Alex Hirsch]]
+|inspiration = Jesus Chambrot&lt;ref name="Jesus Chambrot"&gt;{{cite web|url=http://geek-news.mtv.com/2012/06/15/alex-hirsch-disney-channel-gravity-falls-interview/|title=Interview: Alex Hirsch Returns To His Weird, Monster-Filled Childhood In Disney's 'Gravity Falls'|accessdate=|author=Zalben, Alex|date=June 15, 2012}}&lt;/ref&gt;&lt;ref&gt;{{cite web|url=https://twitter.com/_AlexHirsch/status/371810877617369089/|title=Tweet Number 371810877617369089|accessdate=|author=Hirsch, Alex|date=August 25, 2013|quote=The man. The legend. Jesus Chambrot: The REAL Soos|archiveurl=https://web.archive.org/web/20220617012403/https://twitter.com/_AlexHirsch/status/371810877617369089/|archivedate=2022-06-17}}&lt;/ref&gt;
+|fullname    = Jesús Alzamirano Ramirez&lt;ref name="Ep208"&gt;{{Cite episode|208}}&lt;/ref&gt;
+|alias       = Soos&lt;br&gt;Question Mark&lt;ref name="Ep119"&gt;{{Cite episode|119}}&lt;/ref&gt;&lt;br&gt;Mijo&lt;ref name="Ep205"&gt;{{cite episode|205}}&lt;/ref&gt;&lt;br&gt;Paladin Radmaster&lt;ref name="Ep213"&gt;{{cite episode|213}}&lt;/ref&gt;&lt;br&gt;Mr. Mystery&lt;ref name="Ep220"&gt;{{Cite episode|220}}&lt;/ref&gt;&lt;br&gt;Question Baby&lt;br&gt;Questiony The Question Mark&lt;br&gt;Jorge (by Pacifica)
+|birthday    = 21 ("[[Tourist Trapped]]" until "[[Society of the Blind Eye]]")&lt;br&gt;22 ("[[Blendin's Game]]" onwards, born July 13, 1990)&lt;ref name="Ep208"/&gt;&lt;ref name="GFGP"&gt;{{Cite web|url=http://gfgossiperpodcast.tumblr.com/post/28843074282/|title=Tumblr Post ID 28843074282|accessdate=|date=|format=MP3}}&lt;/ref&gt;
+|occupation  = {{expand|Employee at the Mystery Shack later [[Weirdmageddon 3: Take Back The Falls|owner]]&lt;ref name="Ep101"&gt;{{Cite episode|101}}&lt;/ref&gt;|Part-time grave digger (former)&lt;ref name="Ep120"&gt;{{Cite episode|120}}&lt;/ref&gt;|Part-time bus driver (former)|Part-time cook at [[Greasy's Diner]] (former)}}
+|alliance    = Mystery Shack
+|goal        = To be where the action is&lt;br&gt;To own the Mystery Shack one day (fulfilled)&lt;br&gt;To be the Mystery Shack mascot (former)&lt;br&gt;To be adopted by Stan and then change his name to Stan Junior&lt;ref name="Ep211"/&gt;
+|home        = [[Abuelita's house]], [[Gravity Falls, Oregon]]&lt;ref name="Ep208"/&gt;(former)&lt;br&gt;[[Mystery Shack|618 Gopher Road]], Gravity Falls, Oregon
+|family      = {{Expand|[[List of unseen characters#Soos' grandfather|Grandpa Ramirez]] (maternal grandfather)†&lt;ref name="Ep205"/&gt;|[[Abuelita]] (maternal grandmother)|[[List of unseen characters#Soos' father|Mr. Ramirez]] (father) &lt;ref name="Ep208"/&gt;|Mrs. Ramirez (mother)&lt;ref name="Comic Con"&gt;{{cite web|url=https://www.youtube.com/watch?v=zp3zUjQMaR8&amp;feature=youtu.be&amp;t=45m25s|Reggie's wife|title=GRAVITY FALLS 2014 Comic Con [Complete Version]|accessdate=|date=July 31, 2014|format=}}&lt;/ref&gt;|[[Reggie]] (maternal cousin)&lt;ref name="Ep110"&gt;{{Cite episode|110}}&lt;/ref&gt;|[[Soos' cousins|Unnamed maternal cousins]]&lt;ref name="Ep208"/&gt;|Unnamed maternal uncle and marital-aunt |Unnamed maternal aunt and marital-uncle}}
+|pets        =
+|friends     = {{Expand|[[Dipper Pines]]|[[Mabel Pines]]|[[Wendy Corduroy]]|[[Stan Pines]]|[[Gideon Gleeful]]|[[Old Man McGucket]]|[[Candy Chiu]]|[[Grenda Grendinator]]|[[Melody]] (girlfriend)|[[Sheriff Blubs]]|[[Deputy Durland]]|[[Toby Determined]]|[[.GIFfany]] (formerly)}}
+|minions     = 
+|enemies     = {{Expand|[[Unnamed mailman]]|[[Deuce]]|Gideon Gleeful (former)|[[Summerween Trickster]]|[[Bill Cipher]]|[[.GIFfany]] (former crush)}}
+|likes       = {{Expand|Hanging out with Dipper and Mabel|Being a DJ&lt;ref name="Ep107"&gt;{{Cite episode|107}}&lt;/ref&gt;|Video games|[[Cackling skulls]]&lt;ref name="Ep112"&gt;{{Cite episode|112}}&lt;/ref&gt;|Eating|Glowing dots&lt;ref name="Ep107"/&gt;|Taking pictures of beavers&lt;ref name="Ep102"&gt;{{Cite episode|102}}&lt;/ref&gt;|[[Melody]]|[[Straight Blanchin']]&lt;ref name="Ep207"&gt;{{Cite episode|207}}&lt;/ref&gt;|Dinosaur cookies|Anime&lt;ref name="Ep220"&gt;{{Cite episode|220}}&lt;/ref&gt;|Helping the Pines family}}
+|dislikes    = Fish food&lt;ref name="Ep102"/&gt;&lt;br&gt;His father&lt;br&gt;His birthday (formerly)&lt;br&gt;[[British dog man]]&lt;ref name="Ep119"&gt;{{Cite episode|119}}&lt;/ref&gt;&lt;br&gt;Bats&lt;ref name="Ep119"/&gt;
+|powers      = Working with tools&lt;ref name="Ep101"/&gt;&lt;br&gt;DJing&lt;ref name="Ep107"/&gt;&lt;br&gt;Driving
+|weapons     = 
+|quote       = "My wisdom is both a blessing and a curse."
+|signature   = [[File:SoosSignature.png|100px|center|link=]]
+|fate        = Receive [[Stan Pines|Stan]]'s position as the [[Mystery Shack]]'s owner.
+}}
+'''Jesús "Soos" Alzamirano Ramirez'''&lt;ref name="Ep208"/&gt; (born July 13, 1990&lt;ref name="Ep208"/&gt;&lt;ref name="GFGP"/&gt;) is an employee (later [[Weirdmageddon 3: Take Back The Falls|owner]]) of the [[Mystery Shack]]. He was born in [[Gravity Falls, Oregon]].&lt;ref name="Ep120"/&gt; The tritagonist of ''[[Gravity Falls (TV series)|Gravity Falls]]'', [[Dipper Pines|Dipper]] and [[Mabel Pines]] often include Soos in their adventures. Soos represents the question mark symbol associated with the [[The Bill Cipher Zodiac|Bill Cipher Zodiac]], as it is present on his T-shirt.
+
+==History==
+===Early life===
+Soos has worked at the Mystery Shack since he was twelve after Stan sacked [[Deputy Durland|Durland]]. After Dipper and Mabel leave a screwdriver from the Mystery Shack at his birthday party in "[[Blendin's Game]]", he goes to return it, where [[Stan Pines]] basically forces him into a job at the Shack. The Shack is very dear to him, and he never gets upset at Stan no matter what he does.&lt;ref name="GFGP"/&gt; Soos has a very deep connection to Stan, as he was a father figure to him when his own father was never there.
+
+It is stated he had a poor relationship with his father, seeing as how he would never visit Soos, even on his birthdays.&lt;ref name=ep208"&gt;{{Cite episode|208}}&lt;/ref&gt;
+
+===[[Season 1]]===
+[[File:S1e1 soos touching hat.png|thumb|left|"I am needed elsewhere."]]
+
+Soos is first seen in "[[Tourist Trapped]]", working in the Mystery Shack. When Dipper confides to Soos that he thinks [[Gnomes|Norman]] may be a [[The Undead|zombie]], Soos tells him that he believes him and that he's always noticing weird things in the town. He then shares with Dipper his belief that the [[Unnamed mailman|mailman]] is a werewolf because he is very hairy. Soos also tells Dipper that everyone will think Dipper is a "major league cuckoo clock" if he doesn't have evidence. When Dipper hops in the [[Mystery Cart]] to save Mabel from Norman, Soos gives him a shovel for the zombies and a baseball bat "In case he sees any piñatas," before Stan calls him.
+
+[[File:S1e2 mabel soos and dipper running.png|thumb|Soos, Dipper and Mabel running from the Gobblewonker robot.]]
+
+Soos' next appearance is in "[[The Legend of the Gobblewonker]]", at [[Lake Gravity Falls]], as Dipper and Mabel are deciding they want to look for the [[Gobblewonker]]. He pulls up with a boat that is better than Stan's [[Stanowar|boat]], the [[S.S. Cool Dude]], offering to help the kids look for the monster. They accept his offer, riding with him to [[Scuttlebutt Island]]. Along the way, Soos destroys several of the many cameras that Dipper brought. He even nominates himself to be Associate Co-Captain. When they arrive at the island, he goes with Dipper and Mabel to look for the beast, making jokes along the way. The group spots what appears to be the Gobblewonker; however, it is only a colony of beavers. Soos then takes pictures of the beavers, before the real Gobblewonker arrives. Soos, along with Dipper and Mabel, is chased by the creature, until they are able to trap it in a cave behind a waterfall. There, he loses his shirt and he and the kids discover that the Gobblewonker that was trapped was not a beast, but a machine created by [[Old Man McGucket]]. Soos then tells the kids that they were the real monsters, and they all go to Grunkle Stan's boat, where Stan and the kids spend an evening of fishing and taking pictures together.
+
+[[File:S1e4 alternate soos.png|thumb|left|Soos meets his Tent of Telepathy counterpart, [[Deuce]].]]
+
+Soos then appears in "[[Headhunters]]", showing Dipper and Mabel the Mystery Shack's old wax museum. He later directs the twins toward [[Manly Dan]].
+
+In "[[The Hand That Rocks the Mabel]]", Soos is seen watching [[Tiger Fist]] with Dipper and Mabel, and then [[Gideon Gleeful|Lil' Gideon]]'s commercial, later bringing the twins to the [[Tent of Telepathy]] with him. While there, he sees his counterpart, [[Deuce]], and glares at him. He is later seen commenting on Mabel and Gideon's relationship, and coming up with ridiculous portmanteau names for it. When Stan storms out to confront [[Bud Gleeful|Gideon's father]], Soos remarks how it would be funny if Stan had walked into a closet instead of out the real door, and opens it and says that it was the real door.
+
+In "[[The Inconveniencing]]", he works in the gift shop and advises [[Wendy Corduroy]] and the twins not to go up onto the roof.
+
+In "[[Dipper vs. Manliness]]", Soos helps Mabel help Stan get in shape by dressing up as [[Susan Wentworth|Lazy Susan]] for a practice run and by helping to judge Stan's appearance.
+
+[[File:S1e7 soos with crown contest start.png|thumb|DJ Soos announces the party crown contest.]]
+In "[[Double Dipper]]", Stan decides to set up a [[party at the Mystery Shack]], and he allows Soos to become DJ (only because he begged and the fact that he'll do it for free). Soos even got a [[How To DJ R-R-R-R-ight|book]] that taught him how to DJ and tells Stan that he won't regret his decision. Soos hosts the party crown dance competition, a contest where whoever dances best will get the party crown. The only competitors are Mabel and [[Pacifica Northwest]], although Pacifica manages to beat Mabel by bribing Old Man McGucket to applaud for her.&lt;ref name="Ep107"/&gt;
+
+In "[[Irrational Treasure]]", during [[Pioneer Day]], Soos apparently saw Grunkle Stan trapped in a wooden stock, and, according to Stan, talked to him for an hour, although Stan was most likely exaggerating.&lt;ref&gt;{{Cite episode|108}}&lt;/ref&gt;
+
+[[File:S1e9 soos and blendin.png|thumb|left|Soos and Blendin Blandin at the Mystery Fair.]]
+
+In "[[The Time Traveler's Pig]]", Stan makes Soos rig the Dunk Tank at the [[Mystery Fair]] by making the contraption stiff, making it impossible to make Stan fall into the water by hitting the target with balls. When Stan says nothing will knock him down, Soos suggests that maybe a "futuristic laser arm cannon" will &lt;sup&gt;(which actually happens later in the episode)&lt;/sup&gt;. When Stan asks where his red screwdriver went, Soos suggests that perhaps a "paranormal thingum" took it. Stan doesn't believe him, saying he must be spending too much time with Dipper and Mabel. However, Soos was right; Stan's screwdriver was stolen by a time traveler. Later, when [[Blendin Blandin]] rides one of the rides at the fair, Soos tells him he shouldn't ride with his belt holding his [[Tape measure time machine|time machine]], saying it might "fly off and accidentally fix something." Blendin tells Soos to watch over it, but Dipper and Mabel effortlessly steal the time machine from Soos, who wasn't even looking at the device.
+
+[[File:S1e10 poker game.png|thumb|right|Soos with the Pines at a poker game.]]
+
+In "[[Fight Fighters]]", he gives the Pines a tour of the [[Arcade]] and shows them some of the games he likes. He is later seen playing poker with [[Chipackerz]] instead of poker chips with the Pines at the Mystery Shack. When they hear Robbie playing his guitar, Soos thinks that he is picking up a radio station in his head, and Mabel suggests blinking to change the channel. When Dipper notices that it's [[Robbie Valentino|Robbie]], Soos puts in that Robbie called him "Big Dude" once. When Stan gives Dipper a choice about the fight with Robbie and Dipper chooses to be a wimp, Soos tells Dipper he should just forget about Robbie. Soon after, he is seen playing ''[[NORT]]'' and wonders what it's like to be stuck inside a video game. He soon unscrews part of the machine and goes in, and later scares someone at the arcade who was about to play the game. Later, he asks Dipper if he needs an "amiable sidekick with a pickup truck," and while Dipper and Rumble are fighting, he tries to diminish [[Rumble McSkirmish]]'s health by waving at the health bar. In the credits, he has a dream that everything is 8-bit and he is a Pac-Man-like head that eats Dipper, Mabel, Stan, and Wendy. When he wakes up he falls back asleep and has the same dream.
+
+[[File:S1e11 soos.png|thumb|left|180px|A shrunken Soos in the carpet.]]
+
+In "[[Little Dipper]]", after Dipper and Mabel are done with chess, Soos needs help with reaching a preserved brain, he asks Mabel to help him to get it, but Dipper says he can too. Soos then measures them both and Mabel turns out to be one millimetre taller than Dipper. When Mabel and Stan make fun of Dipper because of that millimetre, Soos says, "Dude, you should lay off a tiny bit." Stan takes it as if Soos was in on the joke. Later on, Soos is setting up the mirror maze that Stan is going to take credit for even though it was originally Soos' idea. When Stan looks at himself in the mirror he takes off his hat and leaves, Soos then picks up Stan's fez and tries it on in the mirror and says, "one day". Soos wants to be the owner of the Mystery Shack someday. Gideon comes in the Mystery Shack, he sees Stan's fez and thinks that it's Stan, but it's actually Soos, so Gideon accidentally shrinks Soos and puts him in a jar with Mabel and Dipper. When Gideon wants to know where Stan is Soos accidentally gives his location away. When Gideon is in the maze, Soos, Mabel, and Dipper get out of the jar and stand on Gideon's neck. When Soos make a "fat angel", Gideon thinks that Soos is a termite and knocks him off his shoulder, and Soos falls into a rug and finds his lost corn chip, and then eats it. After Mabel and Dipper turn back to normal size they destroy the crystal, not remembering that Soos is still shrunken until Soos calls to them for help.
+
+[[File:S1e12 Candy Haul.png|thumb|180px|Soos, Dipper, Mabel, Candy Chiu, and Grenda with a wheelbarrow full of candy.]]
+
+In "[[Summerween]]", Soos tells Mabel and Dipper the story of the [[Summerween Trickster]] before they go trick-or-treating as a warning, and he says the Trickster eats children alive if they lack the Summerween spirit. The twins don't worry about it because they have plenty of Summerween spirit for trick-or-treating. However, they both encounter the Summerween Trickster, who says if they give 500 pieces of candy to him before the last [[Jack-o'-melons|Jack-o'-melon]] goes out, he will spare their lives. Soos joins the twins, along with Mabel's friends, [[Candy Chiu]] and [[Grenda Grendinator|Grenda]], and the gang goes through town collecting candy. Soos left to get the car once they finally collected 499 pieces of candy, but Dipper accidentally spills most of the candy into a creek. The Summerween Trickster tries to eat the kids, but Soos comes with his car and unknowingly crashes through the Trickster, causing him to explode in a million pieces; but the Trickster soon reforms and starts chasing them. Soos drives the kids away from the Trickster, and he crashes into the [[Summerween Superstore]].
+
+[[File:S1e12 Soos in Gorilla suit.png|thumb|left|180px|Soos wants to play with the cackling skulls.]]
+
+The gang successfully hides from the monster, but Soos decides to press one of the [[Cackling skulls|talking novelty skeleton heads]] he found earlier in the episode. The twins try to tell Soos not to touch it, but Soos had found the talking skull entertaining, so he pressed it to enjoy himself. Fortunately, the toy was out of [[Bat-eries|batteries]], much to the twins' relief, until Soos grabs two new batteries and replaces the old ones, and the Trickster finds Soos because of the loud cackling of the skull. The Trickster eats Soos and was about to eat the kids when Soos comes out of the monster's stomach. They learn that the Trickster is made out of discarded candy no one eats, and he wanted revenge on whoever throws the candy away, something that Dipper had done earlier. The Trickster cries in joy after Soos says that he tastes good, which was all the monster wanted to hear. Soos and the kids leave the store and watch a horror movie inside the Mystery Shack with Stan and Wendy for the remainder of the night.
+
+[[File:s1e13 soos the question baby.png|thumb|Soos the Question Baby.]]
+
+In "[[Boss Mabel]]", when Soos enters Stan's office, he mistakes Mabel for Stan and asks Mabel where Stan is. Soos is shocked after Mabel says that Stan is no longer with them, and Soos starts crying, thinking that Stan is dead, which Mabel has to clarify. Mabel reveals that she and Stan have made a bet to see who can make more money within 72 hours. Later Mabel becomes too giving and sends Soos on a nature walk in a question mark costume, during which he is adopted into a wolf pack, and Wendy off with her friends for the rest of the day. They then come together to make enough money before Stan comes back.
+
+In "[[Bottomless Pit!]]", he, Stan, Mabel, and Dipper fall into a [[Bottomless pit (place)|bottomless pit]] and pass the time by telling stories about voices, pinball, football, and being honest. He makes fun of Dipper's voice in "Voice Over", and he even has a techno remix of it, until Dipper changes his voice, initially causing Soos to think that Dipper is a demon and ought to be killed with fire. When Dipper's voice switches back to normal, Soos reconciles with Dipper. Soos' story involves his attempts to beat the high score on Stan's creepy old pinball machine [[Tumbleweed Terror]] after four years of trying. At Dipper and Mabel's suggestion, he tilts the machine to win and gains the high score. Soos considers this the greatest moment of his life (completely beating his previous one, eating a piece of pizza that fell from the VCR). The pinball machine is not amused and traps them all inside of it, and begins trying to kill them all. Soos, though distracted by the gorgeous pinball wench and the prospect of losing his high score, turns off the pinball machine and saves them. He then states that he believes saving them all to be a new great life accomplishment.
+
+[[File:s1e15 soos freeing poolducks.png|thumb|left|Soos freeing the duck inner tubes.]]
+
+In "[[The Deep End]]", Soos joins the Pines family in their trip to the [[Gravity Falls Pool]]. While there, he is tricked by Dipper and Wendy into thinking that the inflatable pool ducks are alive and becomes determined to save them, even sneaking into the pool at night to rescue them.
+
+In "[[Carpet Diem]]", Soos finds the hidden room that the twins fight over though he tries to convince them that the attic is better. He later swaps bodies with [[Waddles]] due to the [[Electron Carpet|carpet]]'s magic static electricity. He enjoys being a pig initially but ends up running for his life when Old Man McGucket decides that he wants to turn him into bacon. Meanwhile, Waddles as Soos flails about in his new human body and unknowingly ends up giving Soos a raise and a [[Unnamed bandana lady|girlfriend]]. In the end, once everyone had changed back to normal, Dipper decides to give the secret room to Soos.
+
+In "[[Boyz Crazy]]", Soos encounters [[Ergman Bratsman]], who asks him if he had seen the boy band [[Sev'ral Timez]], anywhere. Ergman describes the members as "perfect boys" which leads to Soos joking "only when I look in the mirror!" and high-fiving himself. Soos then congratulates [[Gompers]] for eating Bratzman's car's license plate (which later causes Bratzman's arrest).
+
+In "[[Land Before Swine]]", Soos assists Dipper in trying to photograph a [[Pterodactyl|prehistoric beast]]. Unfortunately, he ruins the photo by exposing it to light prematurely when Dipper was trying to develop the film. After Waddles is captured by the pterodactyl, Dipper tells Mabel that he doesn't want Soos along, but he doesn't tell Soos after Soos unknowingly makes Dipper feel guilty. Soos frustrates Dipper again when he loses their trail and breaks their lantern. Eventually, Soos ends up saving them by having them walk in the baby pterodactyl's blind spot in its eye.
+
+In "[[Dreamscaperers]]", Soos follows Dipper and Mabel into Stan's mind in an attempt to stop [[Bill Cipher]] from getting the combination to the safe containing the deed to the Mystery Shack. While exploring Stan's mind, Dipper witnesses a memory of Stan discussing Dipper with Soos, Stan explaining to him that the reason he's so hard on Dipper is to toughen him up. At some point, while they are looking for the memory Bill was able to shape-shift as Soos and used him to steal the memory containing the safe code. They manage to ward off Cipher, but Gideon (who sent Cipher in the first place) uses dynamite to blow up the safe. With the [[Mystery Shack deed|deed]] in hand, he forces everyone out of the Mystery Shack and has his [[Bud Gleeful|dad]] destroy it with a wrecking ball.
+
+In "[[Gideon Rises]]", it is revealed that Soos has a [[Abuelita|grandmother]] who lives in Gravity Falls, and he and the Pines family stay with her for a short amount of time after Gideon took over the shack. In addition, because he lost his job at the shack, he takes on various jobs as a replacement for his position at the Mystery Shack. These include being a cook at [[Greasy's Diner]] and a temporary bus driver. He joins the Pines in their failed attempt to expose Gideon and is later seen helping to rebuild the recovered Mystery Shack.
+
+===[[Season 2]]===
+[[File:S2e1 zom soos.png|thumb|Soos turned into a zombie.]]
+
+In "[[Scary-oke]]", after the reconstruction of the Mystery Shack, a grand [[Mystery Shack is Back|re-opening party]] is held, and Soos takes part in it. Dipper accidentally raises the dead back to life where they crash the party. The citizens ran in terror and Soos gets bitten in the shoulder by a zombie. Soos joins his fellow zombies in chasing Dipper and Mabel until he gets distracted by something on TV. Dipper, Mabel, and Stan are able to destroy the zombies. Soos, while still a zombie, revealed he survived due to watching TV inside. Stan planned on attacking him until Dipper told him that there is a cure to turn Soos back to a human.
+
+In "[[Into the Bunker]]", Soos (back to normal) accompanied Dipper, Mabel, and Wendy to find and investigate the author's hidden [[bunker]] in the forest. After entering a secret passage under a tree, a trap that makes the room fold in on itself. They managed to unlock a secret door and escape into it, revealing a surveillance room. They eventually find out the [[Shape Shifter]] is inside the bunker, so they formulate a plan to stop the creature.
+
+In "[[The Golf War]]", he joined the Pines family to play [[Ye Royal Discount Putt Hutt|miniature golf]]. He cheers for Mabel as she shows her skill at the game. When Pacifica is challenged by Mabel at midnight, Soos stands guard while Mabel breaks in. Soos' weird shenanigans creep Stan out and later Soos sings a song while they bring Pacifica [[Northwest Manor|home]] as a nice gesture from Mabel.
+
+In "[[Sock Opera]]", he finished the repairs to the [[Laptop]] he uncovered in the bunker and gave it Dipper and Mabel. Soos also helps Mabel set up for her [[Glove Story: A Sock Opera|sock puppet show]]. Later, he watched the act in the crowd with Wendy, enjoying the act, but the show soon turned into a disaster.
+
+[[File:S2e5 ooh boy.png|thumb|left|.GIFfany getting upset and angry at Soos.]]
+
+In "[[Soos and the Real Girl]]", as a dear request from his grandmother, he tried to find a date to bring to his cousin [[Reggie|Reggie's]] engagement party. Dipper and Mabel decided to help, bringing him to [[Gravity Malls]]. Despite his efforts, he makes a fool of himself each time he tries to ask a girl out. After spotting his cousin at the mall, he runs in shame into a video game store where he finds a video game called ''[[Romance Academy 7]]'' that can help him with his dating predicament. He takes it home and immediately plays it and seemingly connects with the game's digital girl, [[.GIFfany]], as he played all night and day, missing work for the first time ever according to Stan. Dipper and Mabel go to his house and force him to leave the game and come outside. While at the mall again, he still lucks out with talking to girls and runs into .GIFfany who popped up on some screens. Though excited, he was confused about how that could be, to which she comments she's "special". Soos goes on a kid train with .GIFfany who is electronically there with him but because his coin time was up, she was turned off. He soon meets a girl named [[Melody]] and they immediately click. The two decide to go on a date at [[Hoo-Ha Owl's Pizzamatronic Jamboree]] that night. Mabel and Dipper congratulate him on getting a date, pointing out that he doesn't need that game anymore. Returning home, he talked to .GIFfany about getting a date, which infuriated her, so he "turned" her off. While on his date enjoying himself he sees .GIFfany appearing on the screens. An enraged .GIFfany ends up taking control of the electronics in the place. People run in terror but before he, Melody, Dipper, and Mabel could leave they are shut in. Soos decides to put an end to this and gained .GIFfany's attention on him only. He then burned her game disc, cutting off her connection and getting rid of her. He apologizes to Melody for the mess he got her into but she says this wasn't the worst date she ever had. Despite Melody moving away soon, she still said she'll be able to attend his cousin's engagement party with him and still be in a relationship with Soos, albeit long-distance.
+
+[[File:S2e7 poorly made figures.png|thumb|right|Soos, Dipper and Old Man McGucket pose as art figures.]]
+
+In "[[Society of the Blind Eye]]", Soos is first seen listening to a [[Straight Blanchin'|song]] while cleaning the Shack, which annoys Wendy. Later, he joins the twins and Wendy to confront Old Man McGucket who Dipper believes is the author. McGucket tells them that he doesn't recall anything about the book. However, seeing a strange symbol in it, McGucket gets surprised and expresses how the symbol belonged to a group who did something to his mind. McGucket goes with the gang to the [[Gravity Falls Museum of History]] after McGucket explains the latest thing he remembered involved it. After finding a secret passage leading to an underground floor, they watch as Lazy Susan's memory was erased by the [[Blind Eye Society]]. After the coast is clear, the boys look for answers, leaving the girls to keep lookout. After the boys disguise themselves as art figures to not get caught, they stumble across [[Headquarters of the Blind Eye Society#Hall of the Forgotten|The Hall of the Forgotten]], where memories of various townsfolk lied in [[Memory tube|tubes]]. He and Dipper are eventually captured along with the girls. As they were going to be wiped of their memories, McGucket frees them, and together they defeat the society members. After erasing the society members' memories, McGucket regains his owns, which reveals that, while not the Author, McGucket happened to be his assistant.
+
+[[File:S2e8 group hug.png|thumb|left|True family]]
+
+In "[[Blendin's Game]]", it's July 13th and Soos' birthday, but he utterly dislikes his birthday because his father failed to visit him after many promises. Unknown to Dipper and Mabel however, they throw him a surprise birthday party, much to his dismay. The twins and the gang try to get his mind off his birthday and just have fun, bringing him to his favorite place, [[Big Gunz Laser Tag]]. While at first enjoying himself, he notices Dipper and Mabel nowhere around and gets sad again. Unknown to him, they went back in time where they met 12-year-old him, 10 years back. Suddenly, the twins return, teleporting to him, explaining where they were, as well as telling him that they won the [[time wish]] for him so he can wish for his father to be here. But instead, he uses the wish to clean up the twins and for an infinite slice of pizza. He explains that if his father truly cared about him he would be here, and hugs Dipper and Mabel, saying they are true family members.
+
+In "[[The Love God]]", Soos convinces Stan that there is a potential profit in themed balloons, and together, they make a Mystery Shack themed [[Stan balloon|balloon]] for the [[Woodstick]] festival. When they set off the balloon, it frightens the children there, and ultimately crashes into the [[Love God]].
+
+Stan entrusts Soos to guard the [[vending machine]] in "[[Not What He Seems]]". Soos does what he is told and expresses the desire to be adopted by Stan and rename himself "Stan Junior". He arrives after the agents have abandoned the Mystery Shack and try to stop Mabel and Dipper from using the machine. This causes an interesting contradiction between Soos and the kids. When the twins overpower him, he is amazed at what lies beyond in the [[Underground laboratory|hidden room]] and says it's like a video game. Upon learning that the [[Universe portal|portal]] has a potential to destroy the world, he helps Dipper and Mabel to stop it despite Stan's wishes. Later, when the portal opens and Stan's twin brother is revealed to be the [[Ford Pines|author]], Soos volunteers to be the one who'll faint, and he does.
+
+In "[[A Tale of Two Stans]]", he hears Stan and Ford's backstory, and witnesses Ford deal with the government agents. Once the crisis is over, he calls Wendy, intending to fill her on events. Unfortunately, this takes upwards of six hours (to Wendy's annoyance).
+
+In "[[Dungeons, Dungeons, and More Dungeons]]", Soos reveals that he is a part of "FCLORP", which stands for Foam &amp; Cardboard Legitimate Outdoor Role Play, and he goes off to his Abuelita's backyard to do so. [[Toby Determined]], [[Sheriff Blubs]], and [[Deputy Durland]] are also a part of FCLORP.
+
+In "[[The Stanchurian Candidate]]", Dipper leaves Stan a note saying that he used all the light bulbs to make a planetarium suit for Soos. Later after Stan refuses to wear the [[Mind control ties|mind control tie]], Dipper and Mabel use the tie on Soos to try and win the mayoral election against Bud Gleeful.
+
+[[File:S2e16 soos trapped.png|thumb|left|Soos stranded in the corn maze]]
+
+In "[[Roadside Attraction]]", Soos comes with the Pines family, Grenda, and Candy to prank the other tourist traps. Unfortunately for Soos, he gets stuck in a corn maze, in which he remains for the rest of the episode. He later found his way home, as stated in a cryptogram.
+
+In "[[Dipper and Mabel vs. the Future]]", when Dipper, Stan, and Mabel are discussing the future, he mentions that in a week his grandmother will let him eat crackers on his bed.
+
+In "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]", Soos vows to become a hero and protect his friends after he witnesses the effects of [[Weirdmageddon (event)|Weirdmageddon]] turn his grandmother into a reclining chair. Later on, he meets up with Dipper and Wendy, who are on a quest to save Mabel. According to himself, he had been helping people in need for days since the start of Weirdmageddon, and apparently the people he's helped have written folk songs about him. When he, Wendy, and Dipper meet Gideon and his henchmen, they become allies and work together to defeat Bill Cipher and rescue Mabel from the [[Prison Bubble]].
+
+In "[[Weirdmageddon 2: Escape From Reality]]", he, Dipper, and Wendy find themselves falling inside Mabel's bubble. When they reach the ground, [[Xyler and Craz]] meet them and take them to Mabel's tower. The group raids the tower to save Mabel but when Mabel wakes up, she reveals that she created the place called Mabeland. Soos then gets distracted so he can play catch with an imaginary version of his dad. After the trial of Fantasy vs. Reality, he, the twins, and Wendy escape from the bubble. The group returns to the Mystery Shack after seeing the town deserted. The group proceeds to raid the shack after hearing noises only to be met by Stan and his resistance group who are taking refuge inside the Mystery Shack.
+
+In "[[Weirdmageddon 3: Take Back The Falls]]", he, Dipper, Mabel and Wendy barge into the Mystery Shack to find Stan and the surviving townsfolk and creatures having formed a rebellion. He goes in and hugs Stan after Dipper and Mabel do. Old Man McGucket comes up with a plan to defeat Bill Cipher and get back Gravity Falls, which Soos listens to and says, "We're coming for you, Ford!" All the refugees band together to realize McGucket's plan: the Shack-tron (a robotic upgrade of the Shack). The refugees sit outside around a bonfire and after Dipper laments that the only birthday present he wants is to actually live to see it happen, Soos assures him that if they live the whole town will throw the twins a party.
+
+The gang is now ready to fight, and Soos stands in front of the Shack part of the robot and threatens to fight if Ford isn't freed and given back. After winning the short battle between them and Bill, they go into the [[Fearamid]] via parachutes and free everyone in the throne, including Ford. Ford mentions he found ten symbols in a cave many years ago which could create a force powerful enough to defeat Bill. He draws the Zodiac on the ground and, after telling Dipper and Mabel to stand on the pine tree and shooting star respectively, he asks Soos to stand on the question mark. However, the link between the characters are broken and Bill captivates all the non-Pines, including Soos, and turns them into posters. Dipper and Mabel defeat Bill and everyone is freed but Stan now has amnesia and Soos is heartbroken.
+
+Later, Soos is happy due to Stan regaining consciousness and remembering everyone. Since Stan and Ford want to go on an adventure to the Arctic Ocean, Stan decides to shut down the Shack for good. However, Soos protests and claims that if this happens, his dreams will also be shut down. Stan then realizes Soos would be a perfect replacement for Stan, and promotes him as the new owner of the Mystery Shack. He is then shown waving goodbye to the twins as they go back home, and in a montage of everyone's activities, he is shown in Stan's costume with [[Melody]] as his assistant, having made a statue made in Stan's honour.
+
+==Personality==
+[[File:S1e12 soos and skulls.png|thumb|180px|Soos plays with the cackling skulls.]]
+
+Soos is a friendly employee whose desire to be where the action is makes him an excellent resource for the twins when they need a ride around town. Aside from the twins, he is one of the only people around who sees and believes all the strange things happening in Gravity Falls, as seen in "Tourist Trapped", when he says he is always noticing weird stuff in Gravity Falls, an assertion he makes in other episodes.
+
+While he frequently shows an eager, inquisitive, and childish nature, Soos knows when to draw the line and be an adult, such as when he, Mabel, and Dipper encountered the Gobblewonker, where he carried both of them and outran it. He has good relationships with Dipper and Mabel, though Dipper becomes irritated with him at times, such as in "Land Before Swine", when he is clumsy and he does not see the problem. He is also very humorous. He is addicted to pressing the cackling skulls at the Summerween Superstore and believes that the inflatable ducks from the pool can talk. This gives proof of his childish and naïve nature.
+
+==Appearance==
+[[File:S1e11 Soos Without Cap.png|thumb|Soos without his hat.]]
+
+Soos wears a light brown cap, has light peach fair skin, and buck teeth, similar to those of a beaver. He wears dark brown shoes, beige shorts and a jade green-ish gray shirt with a big dark green poorly painted question mark on the front and the word "Staff" on the back, which is from the Mystery Shack. He also owns one other shirt that looks just like his trademark shirt, only without the word "staff" or a question mark. He also has a double chin and has a few hairs on his face that he glues on himself. He has short light brown hair that is styled similar to Dipper's, which is shown in "Little Dipper". His neck is wider than his head, or so it appears. It seems to be obscured by his double chin. In Journal 3, Ford describes Soos as looking like a creature from a dimension he once visited called "Rodentus 7", which was inhabited by rodent-like creatures. According to Dipper, Soos has a gentle blush on his cheeks; "''Like a angel embarrassed by humanity''"&lt;ref&gt;''[[Don't Color This Book! It's Cursed!]]''&lt;/ref&gt;
+
+For nightwear, he only sleeps in his underwear as revealed in the episode "[[Gideon Rises]]".
+
+At the end of "[[Weirdmageddon 3: Take Back The Falls]]", after becoming the new owner of the [[Mystery Shack]], he wears the same outfit just like Stan Pines.
+
+==Relationships==
+===[[Mabel Pines]]===
+[[File:S1e14 Spin the Pig.png|thumb|left|Mabel, Soos, and Wendy playing a round of spin the pig.]]
+
+Soos and Mabel are good friends, brought together largely by their mutual love of humor and having fun. They like to goof around together, and they even have their own secret handshake.&lt;ref name="Ep102"/&gt; Soos accompanies Mabel and Dipper on many of their adventures in Gravity Falls—more so than any other individual. During the events of "Not What He Seems", Soos refuses to cause any form of harm or violence towards Mabel and Dipper when Stan asked him to protect the vending machine, then later proclaimed to Stan that his new mission is to protect Mabel and Dipper.
+
+===[[Dipper Pines]]===
+[[File:S1e10 dipper confesses.png|thumb|Dipper explains his predicament to Soos.]]
+
+Although Soos' childish antics get on Dipper's nerves from time to time, they have a close friendship. Soos sometimes acts as a role model for Dipper, offering the boy advice&lt;ref name="Ep101"/&gt; and doing "childish" activities with him, like blowing up hot dogs one by one in the microwave.&lt;ref name="Ep104"&gt;{{Cite episode|104}}&lt;/ref&gt; Soos serves as a sidekick to Dipper and his sister on many occasions, being one of the few people in the town to notice Gravity Falls' strange side.&lt;ref name="Ep102"/&gt; He loves tagging along for adventures. During the events of "Not What He Seems", Soos refuses to cause any form of harm or violence towards Mabel and Dipper when Stan asked him to protect the vending machine then later proclaimed to Stan that his new mission is to protect Mabel and Dipper.
+
+===[[Stan Pines]]===
+[[File:S1e9 stan and soos.png|thumb|left|Stan commends Soos for his handiwork.]]
+
+As Stan's employee, Soos respects his boss and complies to his every request.&lt;ref name="Ep101"/&gt; With this submission and Soos' overall clueless nature, Stan tends to take advantage of Soos.&lt;ref name="Ep113"&gt;{{Cite episode|113}}&lt;/ref&gt; Soos' respect for Stan is further explained in "Blendin's Game", when it's shown that Soos sees Stan as a father-figure due to Soos' father never having been around for him. Outside of work, they partake in various everyday activities together as friends.&lt;ref name="Ep115"&gt;{{Cite episode|115}}&lt;/ref&gt; Soos has stated he wishes Stan would adopt him, and he would then change his name to Stan Junior.&lt;ref name="Ep211"&gt;{{Cite episode|211}}&lt;/ref&gt; However, during the events of "Not What He Seems", Soos betrays Stan out of distrust and fear for Dipper and Mabel's safety, leaving their friendship damaged. Stan has regained some trust from Soos when Stan's true motives of rescuing his twin brother Stanford were revealed. When everyone was restoring Stan's memory, Soos wanted him to remember their boss-employee relationship, which Stan offensively took as Soos wanting a raise (which may or may not have been the case). When Stan announced his intention of joining his twin brother Ford on a journey and shutting down the Mystery Shack, Soos was upset by this decision and spoke highly of how the business affected things in a positive way. This was enough for Stan to let Soos take over the Mystery Shack. 
+
+===[[Wendy Corduroy]]===
+[[File:S1e7 wendy silly stringing soos.png|thumb|Wendy, Soos, and Mabel playing around.]]
+
+As co-workers, Soos and Wendy spend enough time together to be on friendly terms.&lt;ref name="Ep104"/&gt; Despite Wendy getting Soos nervous because she isn't following the rules, they sometimes are seen hanging out with one another and messing around.&lt;ref name="Ep107"/&gt; It is shown, however, in "Society of the Blind Eye", that Wendy has some disdain for Soos' [[Straight Blanchin'|taste in music]]. Wendy likes to play pranks on Soos.&lt;ref name="Ep115"/&gt; Since Wendy wasn't present when everyone met Ford, Soos took it upon himself to tell her everything about him.
+
+===[[Melody]]===
+[[File:S2e5 compatible.png|thumb|left|Soos and Melody are surprised at their similar tastes.]]
+
+Melody and Soos first met at Gravity Malls in "Soos and the Real Girl" and later that same night go out on a date. They get along remarkably well and are very compatible. Melody thinks it's admirable that Soos can do seemingly embarrassing and childish things without worrying about what other people think, and Soos is comforted by her warm and kind nature. They share a similar sense of humor, and while Melody had to go back to her home in Portland, they agree to try at a long-distance relationship. He is later seen talking to her online where Soos tries to impress her by faking walking down the stairs. During Dipper's monologue at the end of "[[Weirdmageddon 3: Take Back The Falls]]", Melody is shown working at the Mystery Shack after Soos becomes the new manager.
+
+==Sightings==
+{{Appear|intro}}
+{{Appear|101|102|103|104|105|106|107|108m|109|110|111|112|113|114|115|116|117|118|119|120|short01|short02|short03|short06nl|short07|short08|short09|short10|short11m|short12|short13|short14|short16|short17|201|202|203|204|205|206|207|208|209|211|212|213|214|215p|216|217|218|219|220}}
+{{Appear|OC|PC|RR|PQ|SCA|GFLOTGG|WFF|PN|TBTF}}
+
+==Quotes==
+{{Quote|My wisdom is both a blessing and a curse.|Soos Ramirez|Tourist Trapped}}
+{{Quote|I ate a man alive tonight.|Soos Ramirez|Summerween}}
+{{Quote|Waddles, you got it good, bro. You got no worries. I mean, nobody thinks it's cute when I lie naked on the living room floor.|Soos Ramirez|Carpet Diem}}
+{{Quote|Like the infinite horizon, it eludes my grasp.|Soos after attempting to lick his elbow|Dreamscaperers}}
+{{Quote|Give it up, dudes! Your fighting only makes us look more rad!|Soos as a [[The Undead|zombie]]|Scary-oke}}
+{{Quote|Hey, dudes! By the way, I taught the zombies how to get into the fusebox! Among these dudes, I'm, like, a genius, ha ha! Get those brains, dawg!|Soos as zombie|Scary-oke}}
+{{Quote|Alright, Soos, you can do this. Just use your mouth to say words that make romance happen. Your face is good! I'm a Soos!|Soos talking to a girl|Soos and the Real Girl}}
+{{Quote|Mabel, for half the summer, I thought your name was Maple, like the syrup. No one corrected me!|Soos Ramirez|Society of the Blind Eye}}
+{{Quote|I have a new mission now. Protecting these kids!|Soos Ramirez|Not What He Seems}}
+{{Quote|"If pants could wear pants, what kind of pants would pants wear? I think about this stuff, dude."|[[Gravity Falls: Legend of the Gnome Gemulets]]}}
+{{Quote|I've been wandering the plains like a desperado, helping strangers. I guess there's some folk songs about me now?|Soos Ramirez|Weirdmageddon Part 1}}
+
+==Trivia==
+*The second syllable emphasis in the Spanish pronounciation of ''Jesus'' results in "Hay-Soos", which is where his nickname comes from. The more common nickname among Spanish speakers is usually ''Chuy''.
+*This was used in [[Mabel's Guide to Dating]], when he said he was the "world's most perfect man", and when he helped random strangers during [[Weirdmageddon (event)|Weirdmageddon]]. 
+*Mabel refers to Soos as a "King On Earth" on his birthday, a poetic epithet commonly referencing the birth of Jesus.
+*In the original pilot pitch bible for the series, Soos has some minor differences to his final series version...
+**He works on the gift shop cash register as opposed to Wendy in the show.
+**Soos is a gossip-obsessed blabbermouth with a weak moustache and love of Spanish soap operas that he watches at work when Stan isn't looking.
+**He is unable to keep a secret.
+**Soos is more of a right-hand-man to Stan's money making schemes.
+**Dipper and Mabel use Soos to help them out in their adventures, as being an adult, he can drive them around in his pick-up-truck and aside from them, is the only other one who sees the paranormal weirdness of the town.
+**Mabel sees him as a genius.
+*Soos originally was going to be named ''Jesús'', but Disney forced the crew to change it. ''Sus'' and ''Sues'' were also considered, the later rejected due to potential legal issues with ''Dr. Suess''.
+**This name was finally reused by the same studio in ''Zootopia 2''.
+*Some fans have compared him to {{w|Patrick Star}} from ''{{w|SpongeBob SquarePants}}'', due to both being portrayed as a somewhat dimwitted but well-meaning friend, and the fact that they have similar personalities. Additionally, both of their heads are "bottle" shaped.
+*TV captions often misspell his name as "Zeus".
+**In the official ''[[Gravity Falls: Journal 3]]'' book, Dipper and [[Ford Pines|Ford]] also misspelled his name as "Zeus", but Ford crossed it out as an error.
+*He is ''Employee of the Month'' at the Mystery Shack.&lt;ref name="Ep107" /&gt;
+*He was turned into 2 things, more than any other main character.
+**He was turned into a zombie in "Scary-oke".&lt;ref name="Ep201"&gt;{{Cite episode|201}}&lt;/ref&gt;
+**He was also turned into a banner by Bill in "Weirdmageddon 3: Take Back The Falls", along with several other characters.&lt;ref name="Ep220" /&gt;
+*He claims to have learned everything from video games.&lt;ref name="Ep110" /&gt;
+*Both Soos and Ford think the mailman is a werewolf,&lt;ref name="Ep101" /&gt; and Ford has evidence to it.
+*Soos works for free, as revealed in "Double Dipper".
+**Despite this, in "Carpet Diem", Stan mentions that he does pay Soos and gives him a raise.
+
+[[File:The real Soos - Jesus Chambrot.png|thumb|150px|Jesus Chambrot]]
+*Soos is based on Jesús Chambrot, a friend of [[Alex Hirsch]] while a student at Cal Arts University.&lt;ref name="Jesus Chambrot"/&gt;
+*A YouTube channel called frufrufrufee uploaded two videos of Jesús Chambrot on May 10, 2011 (over a year before the show began), one of which has him saying supposedly lines for Soos. It is possible therefore Jesús was at one point auditioned for the role.&lt;ref&gt;https://www.youtube.com/watch?v=N14rVys4SLo&amp;ab_channel=frufrufrufee&lt;/ref&gt;&lt;ref&gt;https://www.youtube.com/watch?v=AKpKmi2q99g&amp;ab_channel=frufrufrufee&lt;/ref&gt;
+*Soos' middle and last names are a reference to storyboard artist [[Alonso Ramirez Ramos]].
+*There is a cryptogram in [[Rumble's Revenge]] that appears to refer to him, implying he knows more than he's letting on which was also implied by Bill in "Dreamscaperers".
+*In an interview with the "[http://gfgossiperpodcast.tumblr.com/ Gravity Falls Gossiper]" podcast, during which Alex Hirsch voiced Stan, he mentioned that when Soos has a blanket over his head, he falls asleep, like a canary.&lt;ref name="GFGP"/&gt; This was referenced in the real life Journal 3.
+*Soos has nightmares about a [[British dog man]].&lt;ref name="Ep119"/&gt;
+*Soos practiced martial arts (apparently Karate) when he was younger, as seen in a picture at Abuelita's home.&lt;ref name="Ep220"/&gt;
+*Soos' other role model besides Stan and his Abuelita is professional wrestler Terry America, who played the character Eddie Chicago in the movie ''KICKBOSS''.&lt;ref&gt;{{Cite web|url=http://www.reddit.com/r/gravityfalls/comments/1kgq85/i_am_alex_hirsch_creator_of_gravity_falls_ask_me/cbotn79|title=I am Alex Hirsch, creator of Gravity Falls. Ask me anything!|work=Reddit|date=August 16, 2013|quote=Soos's other role model besides Stan and his abuelita is professional wrestler Terry America, who played the character Eddie Chicago in the movie "KICKBOSS"}}&lt;/ref&gt;
+*Soos hides his stash of "Cute Janitor Girls!" magazine in the Mystery Shack gift shop.&lt;ref&gt;In [[Mystery Shack Mystery]], hover your mouse in the area between the vending machine and short shelf.&lt;/ref&gt;
+*He keeps a picture of Stan on his break room door.&lt;ref&gt;{{Cite episode|short13}}&lt;/ref&gt;
+*Soos' computer password&lt;ref name="Ep205"/&gt; and [[Soos' pick-up truck|pick-up truck]]'s license plate&lt;ref name="Ep207"/&gt; is "FIXINIT1", which is based off of his self-made series of shorts, ''[[Shorts#Fixin' It with Soos|Fixin' It with Soos]]''.
+**Soos' license plate, like Stan's, has 8 characters, even though in Oregon, the maximum legal limit is 6 characters.
+*Soos stores candy inside his belly button.&lt;ref name="book"&gt;{{cite episode|DAMGTMANF}}&lt;/ref&gt;
+*He writes {{w|fan fiction}} about Stan.&lt;ref name="book"/&gt;
+*Soos has not seen his dad since he was four.&lt;ref name="Ep208"/&gt;
+*He is an organ donor.&lt;ref name="Ep208"/&gt;
+*He, Stan, Dipper, Mabel, and [[Agent Powers]] are the only characters to directly kill a creature, while other creatures were incapacitated or ran away.
+*He is the only main character without a criminal record (Dipper and Mabel were sent to jail for counterfeiting. Stan has had countless encounters with the police and is an international criminal, Ford is a wanted fugitive across several universes, Gideon is a fraud and he used hidden video cameras inside the pins he gave out to spy on the local citizens, and Wendy and her friends once stole a police car).
+*His father is Caucasian and his mother is Hispanic.&lt;ref name="Comic Con"/&gt;
+**His Hispanic surname suggests he took his mother's last name.
+*Despite being viewed as a man-child by Stan and Ford, Soos has developed into a secondary guardian of the twins, even protecting them from harm, such as the Gobblewonker and Stan in "[[Not What He Seems]]".
+*Soos is Alex Hirsch's favorite voice to record.&lt;ref&gt;{{cite web|url=https://twitter.com/_AlexHirsch/status/605250466063130626|title=Tweet Number 605250466063130626|accessdate=|author=[[Alex Hirsch|Hirsch, Alex]]|date=May 31, 2015}}&lt;/ref&gt;
+*Soos was born on Friday 13th.&lt;ref name="Ep208"/&gt;
+*Hirsch has suggested that while Soos may be aware of secrets surrounding the Mystery Shack and Gravity Falls, he is likely not even conscious he possesses this knowledge.&lt;ref&gt;{{cite web|url= https://youtu.be/JvYT4gQW2yw|title= Gravity Falls - Alex Hirsch at Amazing Houston Comic Con|work= YouTube|publisher= TheMysteryofGF|date= September 6, 2015}}&lt;/ref&gt;
+*He has been called a "large hairless gopher" by Ford and possible others, saying "he gets that a lot".
+*In ''[[Gravity Falls: Legend of the Gnome Gemulets]]'', it is revealed that his favorite RPG is ''SwordBirth: Age of Swords: Rise of the Swordians''.
+[[File:S2e19 soos fake dad 2.jpg|thumb|169x169px|Soos's Fantasy dad]]
+*Soos doesn't remember what his father looks like, so he imagines him with the body of a pro wrestler and a face that he once saw on a hot sauce bottle.&lt;ref name="Ep219"&gt;{{Cite episode|219}}&lt;/ref&gt; He also imagines him as Latino on his mother's side, likely being racially {{w|mestizo}}, however his father is a white non-latino.
+*In the Canadian French dub of ''Gravity Falls'', Soos' name is changed to "Mousse".
+*When in Stan's mindscape, one of the memories that Dipper saw was Stan teaching a young Soos how to box.&lt;ref&gt;{{Cite book|GFJ|Grunkle Stan's Mind!}}&lt;/ref&gt;
+*His favorite anime is ''Neon Crisis Revelations Angry Cute Girl: Annihilation''.&lt;ref&gt;{{Cite book|GFJ|The Shacktron!}}&lt;/ref&gt;
+*In the official ''Gravity Falls: Journal 3'' book, Soos was under quarantine by Ford due to his exposure to portal radiation. During his initial quarantine, he noticed some unique characteristics and finally wrote its entry on the journal. Here are some of his findings:
+**Hair Growth appears in strange, awkward patches. Is he a man? Is he a Baby?
+**Evidence of autolysis suggests that he has survived a zombie bite. When I brought this up, he laughed and said, "That was one crazy party, dude."
+**Giggles when prodded.
+**Seems to have consumed a nearly INFINITE amount of pizza.
+*After reading the back of a japanese video game, it's suggested that he can read kanji.
+*Soos' favorite song is [[Straight Blanchin']] by Li'l Big Dawg.
+[[File:Amphibia's Frog Soos.png|150px|thumb|Frog Soos, a homage to Soos.]]
+*Storyboard artist [[Matt Braly|Matt Braly's]] Disney Channel show ''[[w:c:amphibia:Amphibia (series)|Amphibia]]'' has a confirmed alternative version of Soos living in the titular world simply called [[w:c:amphibia:Frog Soos|Frog Soos]], also voiced by Alex Hirsch. Like Soos, he works in an alternate-universe counterpart of the Mystery Shack called the Curiosity Hut. A cryptogram in the episode states that there is a Soos in every dimension. Braly had also stated that Frog Soos took over the Curiosity Hut just like what happened with Soos and the Mystery Shack.&lt;ref&gt;{{Cite web|url=https://www.reddit.com/r/amphibia/comments/ieoe6m/im_matt_braly_creator_and_executive_producer_of/g2i96q1/|title=I'm Matt Braly, creator and executive producer of Amphibia - Ask me anything!!!|author=Braly, Matt|date=August 22, 2020|website=Reddit|quote=Will we see more of Frog Soos? '''Matt''': you mean the new owner of the Curiosity Hut?}}&lt;/ref&gt;
+*When Soos says "''Man, I tried to look at that Bill Book and it was just a bunch of static and the words "HE'S UNCORRUPTABLE." What's that mean? Beats me, dawg!"'' in the [[This Is Not A Website Dot Com|thisisnotawebsitedotcom]] website, it implies that Soos cannot be corrupted by Bill.
+*Soos' stomach sounds like whale sounds.
+
+{{Gallery}}
+
+==References==
+{{Reflist|2}}
+{{Characters}}
+[[de:Soos Ramirez]]
+[[es:Soos Ramírez]]
+[[fr:Mousse Ramirez]]
+[[pl:Soos]]
+[[pt-br:Soos Ramirez]]
+[[ro:Soos Ramirez]]
+[[ru:Сус Рамирез]]
+[[nl:Soes]]
+[[bg:Суз]]
+[[pt:Soos Ramirez]]
+[[it:Soos]]
+[[id:Soos Ramirez]]
+[[Category:Season 1 characters]]
+[[Category:Shorts characters]]
+[[Category:Season 2 characters]]
+[[Category:Games characters]]
+[[Category:Main characters]]
+[[Category:Males]]
+[[Category:Adults]]
+[[Category:Ramirez family]]</text>
+      <sha1>qki56j2yycsxtbgedq1d4klp2hps05v</sha1>
+    </revision>
+  </page>
+</mediawiki>

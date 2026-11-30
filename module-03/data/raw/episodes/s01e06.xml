@@ -1,0 +1,186 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Dipper vs. Manliness</title>
+    <ns>0</ns>
+    <id>2897</id>
+    <revision>
+      <id>614719</id>
+      <parentid>610967</parentid>
+      <timestamp>2026-10-19T13:09:59Z</timestamp>
+      <contributor>
+        <username>Kaban ivan</username>
+        <id>46641634</id>
+      </contributor>
+      <comment>Common improvements.</comment>
+      <origin>614719</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="12135" sha1="eb54ajf0elybx1bgv7sajkma8voqdvv" xml:space="preserve">{{Episode
+|season=1
+|number=6
+|image=S1e6 dipper spear.png
+|code=618G-106&lt;ref&gt;[[:File:S1e6 forest inked.jpg|S1e6 Production artwork]]&lt;/ref&gt;
+|written=[[Tim McKeon]]
+|storyboards=
+*[[Tyler Chen]]
+*[[Erik Fountain]]
+*[[Mark Garcia]]
+*[[Niki Yang]]
+|directed=
+*[[Aaron Springer]]
+*[[Joe Pitt]]
+|aired=July 20, 2012
+|ratings=3.1&lt;ref name=ratings&gt;{{Cite web|url=http://tvbythenumbers.zap2it.com/2012/07/23/friday-cable-ratingswwe-smackdown-wins-night-for-better-or-worse-house-of-payne-gravity-falls-say-yes-to-the-dress-hardcore-history-more/142282/|title=Friday Cable Ratings: 'WWE Smackdown' Wins Night, 'For Better or Worse', 'House of Payne', 'Gravity Falls', 'Say Yes to the Dress', 'Hardcore History' &amp; More|work=TV by the Numbers|accessdate=November 14, 2020|last=Bibel|first=Sara|date=July 23, 2012|archiveurl=https://web.archive.org/web/20120725220759/http://tvbythenumbers.zap2it.com/2012/07/23/friday-cable-ratingswwe-smackdown-wins-night-for-better-or-worse-house-of-payne-gravity-falls-say-yes-to-the-dress-hardcore-history-more/142282/|archivedate=July 25, 2012}}&lt;/ref&gt;
+|international ={{expand|August 3, 2012 (Canada)|October 11, 2012 (UK)|October 21, 2012 (Latin America)|October 10, 2012 (France)|November 23, 2012 (Japan)|December 8, 2012 (CEE)|December 12, 2012 (Poland)|January 14, 2013 (Germany)|July 26, 2013 (Spain and Portugal)|September 19, 2013 (Russia)|December 1, 2013 (Turkey)|January 20, 2014 (Italy)|March 1, 2014 (Schleswig-Holstein and Mecklenburg-Vorpommern)}}
+|previous=[[The Inconveniencing]]
+|next=[[Double Dipper]]
+}}
+{{Transcript}}
+"'''{{PAGENAME}}'''" is the sixth episode of the [[Season 1|first season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]''. It premiered on July 20, 2012 on Disney Channel.
+
+==Official overview==
+&lt;!--- PLEASE READ: Overviews are taken verbatim from Disney Channel press releases. Please do not edit this. ---&gt;
+When [[Dipper Pines|Dipper]] decides he needs to learn to "be a man," he wanders into the [[Gravity Falls Forest|forest]] on a quest to attain manliness...and encounters danger, tests of bravery and a [[Multi-Bear|giant talking bear]]. Meanwhile, [[Mabel Pines|Mabel]] tries to teach [[Stan Pines|Stan]] how to be attractive to women.&lt;ref name="press"&gt;{{cite web |url= http://www.disneychannelmedianet.com/assets/pr%5Chtml/pr48944.html|title= Disney Channel Media Net|accessdate= November 13, 2020|format=broken link}}&lt;/ref&gt;
+&lt;!--- Please do not edit this. ---&gt;
+
+==Synopsis==
+[[File:S1e6 dipper mabel hungry.png|thumb|left|Dipper and Mabel showing Stan that they are hungry.]]
+The episode starts at the [[Mystery Shack]]. [[Tyler Cutebiker|Tyler]] wants to get his Christmas shopping done early this year, and is searching for something that represents the holiday. Dipper and Mabel are hungry and they ask Grunkle Stan to take them to [[Greasy's Diner]]. They end up locking Tyler in the store because they don't want to wait for him to make up his mind. At the diner, Grunkle Stan orders a split plate, with a plate of ketchup for Dipper and a cup of salad dressing for Mabel since he wants to save money. Mabel wants pancakes, but Grunkle Stan doesn't want to splurge. Dipper declares that he is going to win everybody free pancakes by beating the manliness tester, but Mabel and Grunkle Stan just laugh at him. Grunkle Stan makes fun of Dipper, citing an incident where he found Dipper in the bathroom singing "[[Disco Girl]]" into a comb. Dipper then attempts to win the free pancakes but fails. A card comes out that says, "You are a cutie patootie!" to the sound of a baby laughing and nursery music playing in the background. [[Manly Dan]] is able to effortlessly beat the machine with just his pinky pushing the manhandle, and wins free pancakes for everyone in the diner.
+
+[[File:S1e6 manotaurs.png|thumb|Dipper meets the [[Manotaurs]].]]
+Dipper then leaves the diner in order to prove [[Mabel Pines|Mabel]] and [[Stan Pines|Grunkle Stan]] wrong, but he is greeted by a busted fire hydrant that [[Sheriff Blubs]] and [[Deputy Durland]] run around in circles in, which drenches him. He then backs up into a [[Unnamed scout lady|woman]] who was looking for a mailman, which Dipper interprets as "male man", causing him to run off into the forest crying with embarrassment. He is then seen eating [[Real Man Jerky]] and doing bench presses with a small twig, when all of a sudden the ground beneath him begins to shake. A herd of forest animals run past Dipper followed by [[Manly Dan]], who tells Dipper to run for his life. Dipper hides behind a log where a huge [[Manotaurs|Manotaur]] named [[Chutzpar]], "summoned" by the smell of Dipper's beef jerky, arrives. Chutzpar then roars, grabs a nearby deer to use as a backscratcher, throws it, and then finds Dipper, asking him if he was "gonna finish" his jerky. Chutzpar can smell that Dipper has emotional issues and Dipper tells the Manotaur that he has man-related problems. Dipper sees how manly the Manotaur is and asks for some pointers. Chutzpar agrees and tells Dipper to climb on his back hair. He then takes Dipper to the [[Man Cave]], where there is an entire group of Manotaurs doing various manly things. Dipper introduces himself as Dipper the Destructor. The group initially rejects Dipper, but decide to train him after he uses reverse psychology.
+
+Meanwhile, Mabel is trying to help Stan to get [[Lazy Susan]] to like him, with the help of [[Wendy Corduroy|Wendy]] and [[Soos Ramirez|Soos]]. Then Dipper is given the task to bring back the [[Multi-Bear|Multi-Bear's]] head to the [[Leaderaur|leader of the Manotaurs]]. Once done he will be a man. Dipper goes to do his task and meanwhile, Mabel takes Stan to Lazy Susan at Greasy's to admit his imperfections, then Lazy Susan goes away to get her phone number for Stan.
+
+[[File:S1e6 dipper vs multibear.png|thumb|left|Dipper facing the [[Multi-Bear]].]]
+Soon, Dipper finds the Multi-Bear and defeats him. However, the bear asks Dipper if he could grant his last wish before he dies. Dipper agrees and the Multi-Bear points to a tiny radio in the corner of its cave, asking Dipper to play the tape already in it. Dipper turns it on and the Multi-Bear reveals that his favorite song is Disco Girl. Realizing that the Manotaurs bullied the Multi-Bear because he likes this song (which is a sign of girliness), Dipper decides just to let the Multi-Bear live. He tells the Manotaurs that it's horrifying to kill the Multi-Bear because he's a really nice guy and that they're a bunch of jerks if they want him to do it. The Manotaurs leave him saying that Dipper will never become a man, and he goes back to Greasy's Diner to tell Grunkle Stan and Mabel what had happened.
+
+[[File:S1e6 mabel glass.png|thumb|Dipper goes back to the [[Greasy's Diner|diner]] with [[Mabel Pines|Mabel]] knocking on the glass.]]
+Due to being his own man and standing up for what was right, Grunkle Stan tells Dipper that what he did "sounds pretty manly" to him, enlightening Dipper. To prove his point, Mabel leans over the table and discovers that Dipper has a chest hair. After Dipper congratulates himself, Mabel takes tweezers and plucks the hair out, claiming it was a "scrapbookertunity." Grunkle Stan tells Dipper that if he's anything like him, he'll grow a lot more hair when he gets older and then rips off his shirt, revealing large amounts of chest hair. The three laugh until Dipper tells him it truly is disgusting. During the credits, Grunkle Stan is sitting in his chair when the phone rings. He stops the TV and looks horrified. The phone goes to voicemail and says this is message thirty-six. It starts and Lazy Susan begins talking. She says she was just calling to say hi, and her [[Donald, Sandy, and Mr. Cat Face|cats]] also want to say hi. Donald and Sandy give dull meows, but Mr. Cat Face hisses. Lazy Susan scolds Mr. Cat Face and tells Stan to call her back. Stan claws at his head and asks himself how can he get out of this relationship.
+
+==Credits==
+*'''Written by:'''
+**[[Tim McKeon]]
+*'''Directed by:'''
+**[[Aaron Springer]]
+**[[Joe Pitt]]
+*'''Storyboards by:'''
+**[[Tyler Chen]]
+**[[Erik Fountain]]
+**[[Mark Garcia]]
+**[[Niki Yang]]
+*'''Starring:'''
+**[[Kristen Schaal]] as [[Mabel Pines]]
+**[[Jason Ritter]] as [[Dipper Pines]]
+**[[Alex Hirsch]] as [[Stan Pines]] and [[Soos Ramirez]]
+**[[Linda Cardellini]] as [[Wendy Corduroy]]
+**[[Jennifer Coolidge]] as [[Lazy Susan]]
+**[[John DiMaggio]] as [[Manly Dan]]
+**[[Keith Ferguson]] as [[Deputy Durland]], [[Manotaurs#Known Manotaurs|Testosteraur]] and [[Manotaurs#Known Manotaurs|Clark]]
+**[[Will Forte]] as [[Tyler Cutebiker]]
+**[[Alfred Molina]] as [[Multi-Bear]]
+**[[Kevin Michael Richardson]] as [[Sheriff Blubs]], [[Leaderaur]] and [[Chutzpar]]
+**[[Fred Tatasciore]] as [[Manotaurs#Known Manotaurs|Pituitaur]]
+*'''Additional Voices:'''
+**[[Grey DeLisle]] as [[Greasy's Diner shopkeeper]], [[Unnamed scout lady]] and Answering Machine 
+**[[John DiMaggio]] as Manotaur #1
+**[[Alex Hirsch]] as [[Old Man McGucket]] and [[Beardy]]
+**{{w|Andrew Pifko}} as Old Manotaur 
+**[[Fred Tatasciore]] as Manotaur #2
+**{{w|Chris Wylde}} as Manotaur #4
+*'''Casting by:'''
+**[[Sara Jane Sherman|Sara Goldberg]]
+
+==Production notes==
+{{production notes}}
+
+===Character revelations===
+*[[Stan Pines|Stan]] has a crush on [[Lazy Susan]], but regrets it soon.
+
+===Series continuity===
+[[File:S1e6 Gobblewonker and Headhunters reference.png|thumb|Wax Stan and a fish.]]
+*[[Chutzpar]] mentions the [[merpeople]], [[Mermando|one]] of whom appears in "[[The Deep End]]."
+*The [[gnomes]] from "[[Tourist Trapped]]" are mentioned again.
+*[[Mabel Pines|Mabel]] has a picture of [[Dipper Pines|Dipper]] with [[Wax Stan|Wax Stan's]] body in her scrapbook from "[[Headhunters]]," as well as a picture of her and a fish (possibly from "[[The Legend of the Gobblewonker]]").
+
+===Songs featured===
+*[[Disco Girl]] by [[BABBA]]
+*[[Training Montage]]
+
+===Trivia===
+*'''Viewership:''' This episode was watched by 3.144 million viewers on its premiere night.&lt;ref name="ratings" /&gt;
+*'''Moral:''' No need to change yourself just be you.
+*This is one of only two ''Gravity Falls'' episode to not have [[Alex Hirsch]] in a writing credit. The other being "[[The Deep End]]."
+*In the scene where Mabel and Grunkle Stan stare at Dipper after he announces that he will beat the manliness tester, the word "manliness" in the back is accidentally misspelled as "manliess".
+*The scene where [[Leaderaur]] eats the "sacrifice" is cut in some releases due to stricter censorship policies in other international franchises of Disney.
+*One of the manly minotaurs brags about possessing three Y chromosomes. In reality, this trait has been found to cause impotence and low testosterone, among similar conditions.&lt;ref&gt;{{cite web |url= https://www.ncbi.nlm.nih.gov/m/pubmed/3361645/|title= A male subject with 3 Y chromosomes (48, XYYY): a case report|work= |author= Hori, N., Kato, T., Sugimura, Y., Tajima, K., Tochigi, H., &amp; Kawamura, J.|publisher=The Journal of urology|year= 1988}}&lt;/ref&gt;
+*"[[Disco Girl]]" went on to become a fan favorite song. In 2021, as part of the promotional material for the ''Gravity Falls'' [[Gravity Falls Vinyl Soundtrack|Vinyl soundtrack]], iam8bit released the full version of Disco Girl on a website called [https://dipperssecretshame.iam8bit.com/ dipperssecretshame] (Password: MasonPines).&lt;ref&gt;https://dipperssecretshame.iam8bit.com/&lt;/ref&gt;
+
+===Cryptogram===
+[[File:S1e6 end credits cryptogram.png|thumb]]
+*During the end credits of this episode, there is a [[List of cryptograms|cryptogram]] that reads '''"PU. FDHVDULDQ ZLOO EH RXW QHAW ZHHN. PU. DWEDVK ZLOO VXEVWLWXWH."''' Once decoded, it reads '''"MR. CAESARIAN WILL BE OUT NEXT WEEK. MR. ATBASH WILL SUBSTITUTE."''' This indicated that a new cipher (Atbash) was going to be used in subsequent episodes.
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+
+{{Episodes}}
+
+[[de:Ein ganzer Mann]]
+[[es:Dipper vs. Hombría]]
+[[nl:Dipper, de Machoman]]
+[[ru:Диппер против мужественности]]
+[[bg:Дипър срещу мания]]
+[[Category:Season 1 episodes]]
+[[Category:Episodes animated by Digital Emation]]</text>
+      <sha1>eb54ajf0elybx1bgv7sajkma8voqdvv</sha1>
+    </revision>
+  </page>
+</mediawiki>

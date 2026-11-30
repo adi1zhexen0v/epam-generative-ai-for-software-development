@@ -1,0 +1,214 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Sheriff Blubs</title>
+    <ns>0</ns>
+    <id>2146</id>
+    <revision>
+      <id>613995</id>
+      <parentid>611745</parentid>
+      <timestamp>2026-09-27T22:52:53Z</timestamp>
+      <contributor>
+        <username>EithanEady</username>
+        <id>59736024</id>
+      </contributor>
+      <origin>613995</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="16044" sha1="3dtj9kc4k8bdq0qwk81wocae9xodkvc" xml:space="preserve">{{Character
+|name        = Sheriff Blubs
+|image       = S1e3 Sheriff Blubs First Appearance.png
+|first       = [[The Legend of the Gobblewonker]]
+|last        = [[Weirdmageddon 3: Take Back The Falls]]
+|voice       = [[Kevin Michael Richardson]]
+|inspiration =
+|fullname    = Daryl Blubs&lt;ref name="Ep212"&gt;{{Cite episode|212}}&lt;/ref&gt;
+|alias       =
+|personality =
+|birthday    = Mid 50s-late 60s &lt;ref name="Ep212" /&gt;
+|occupation  = Sheriff of Roadkill County&lt;br&gt;[[Dusk 2 Dawn]] worker (formerly)
+|alliance    = [[Gravity Falls Police Department]]
+|goal        =
+|home        = [[Gravity Falls, Oregon]]
+|family      = 
+|pets        =
+|friends     = [[Deputy Durland]] (best friend and partner)&lt;br/&gt;[[Toby Determined]]&lt;br/&gt;[[List of unseen characters#Steve|Steve]]&lt;br/&gt;[[Soos Ramirez]]&lt;br/&gt;[[Dipper Pines]]&lt;br/&gt;[[Mabel Pines]]
+|minions     =
+|enemies     = {{Expand|[[Dipper Pines]] (rarely)|[[Mabel Pines]] (rarely)|[[Stan Pines]]|[[Ergman Bratsman]]||[[Quentin Trembley]] (formerly)|[[Gideon Gleeful]]|[[Wendy Corduroy]]|[[Lee]]|[[Nate]]|[[Bill Cipher]]}}
+|likes       = [[Deputy Durland]]&lt;br&gt; Lunch breaks&lt;ref name=Ep106&gt;&lt;/ref&gt;&lt;br&gt; [[Gideon Gleeful]] (formerly) &lt;ref name=Ep104&gt;{{Cite episode|104}}&lt;/ref&gt;&lt;br&gt; Goofing off&lt;ref name=Ep106&gt;{{Cite episode|106}}&lt;/ref&gt;&lt;br&gt; Coffee&lt;ref name=Ep103&gt;{{Cite episode|103}}&lt;/ref&gt;
+|dislikes    = Working
+|weapons     = Baton
+Taser
+|quote       = "I'm so confident you're gonna say no, that I'm gonna take a long slow sip from my cup of coffee."
+}}
+'''Daryl Blubs'''&lt;ref name="Ep212" /&gt; (born mid-1950s to early-1960s) is the lazy, bumbling head of the [[Gravity Falls Police Department]], and [[Deputy Durland|Deputy Durland's]] best friend and partner.
+
+==History==
+===Early life===
+In the early 1980s, Blubs was working at the [[Dusk 2 Dawn]].
+
+In 2002, Blubs was the county Sheriff and had a large afro.&lt;ref&gt;{{Cite episode|208}}&lt;/ref&gt; At some point, he learned about the [[Northwest Cover-up]] and was trained to protect the conspiracy from prying eyes.&lt;ref name=":0"&gt;{{Cite episode|108}}&lt;/ref&gt;
+
+===Season 1===
+[[File:S1e2 police in boat.png|thumb|left|Sheriff Blubs and Deputy Durland on the opening day of fishing season.]]
+He is first seen in "[[The Legend of the Gobblewonker]]," alongside Deputy Durland at the [[Lake Gravity Falls]]. They, alongside a crowd of people, laugh at [[Old Man McGucket|Old Man McGucket's]] story about the mysterious [[Gobblewonker]] destroying his boat. It is later shown that he and the Deputy had arrested [[Stan Pines|Stan]] and gave him a tracking device that he must wear around his ankle.
+
+He is next seen in "[[Headhunters]]," when he and Durland are called to the crime scene when [[Wax Stan]] is murdered, and declares the case is unsolvable. When [[Dipper Pines|Dipper]] volunteered to help solve the case, Blubs and Durland believe an adorable "city boy" like Dipper couldn't possibly solve the crime. Blubs tells him he should leave the investigating to the grownups, then leaves with Durland to see a "23-16" (watch someone fit an entire cantaloupe in their mouth). Later, Blubs and Durland raid [[Toby Determined|Toby Determined's]] [[Gravity Falls Gossiper]] when Dipper accuses him of being the murderer; however, he is proven innocent by security footage.
+[[File:S1e3 sheriff blubs and deputy durland.png|thumb|Blubs and Durland drive by and tease Dipper.]]
+Later, after Dipper successfully defeats the [[Wax figures|wax men]], Blubs and Durland drive up to the [[Mystery Shack]], and Blubs tells Dipper he's confident he couldn't solve the case, then takes a long sip of his coffee. When Dipper informs him that he had solved the case, the sheriff is shocked and spews his drink into Durland's face, causing them both to drive away and crash.
+
+Blubs is a huge fan of [[Gideon Gleeful]].&lt;ref name="Ep104" /&gt; He went to the [[Tent of Telepathy]] on the same night as [[Mabel Pines|Mabel]], Dipper, and [[Soos Ramirez|Soos]] to watch his show. During the music number, Gideon "sensed" that he had been there before, given by the huge amount of merchandise the sheriff had bought.
+
+[[File:S1e6 blubs durland.png|thumb|left|Blubs eating pancakes.]]
+He appears in "[[Dipper vs. Manliness]]" at the [[Greasy's Diner]]. Using a radar gun, Durland records how fast Blubs can eat an entire stack of pancakes. He is later seen in downtown when one of the fire hydrants is destroyed. Blubs and Durland decide to take off their uniforms and run around the fire hydrant in circles many times, rather than solving the mystery.
+
+In the episode "[[Irrational Treasure]]," Blubs and Durland are the announcers of the ceremony at [[Pioneer Day]]. When an [[Unnamed old woman in purple|elderly lady]] in the crowd's purse is stolen, the sheriff pays more attention to Deputy Durland ringing his bell. Later on in the episode, a dispatcher gives the sheriff and his Deputy orders to apprehend Dipper and Mabel before they can discover Gravity Falls' secret that it was founded by the embarrassing 8½ President of the United States, [[Quentin Trembley]].
+[[File:S1e8 blubs radio.png|thumb|Blubs radios the dispatcher]]
+Later, Blubs and Durland successfully catch Dipper and Mabel by following a trail of candy wrappers Mabel accidentally leaves behind. The sheriff tells them that finding Trembley's body is his and Durland's special mission, and now that they found it, they can't let Dipper and Mabel talk about it. They decide to escort Dipper and Mabel to Washington, D.C., along with the rest of the evidence of Trembley's existence. They then attempt to halt Trembley, Mabel, and Dipper's escape. They corner the trio on top of the train. However, Trembley, realizing that he is technically president, orders the sheriff and Deputy to cease chasing them and take a vacation, an order which they readily follow because they both wanted a vacation.            
+[[File:S1e8 blubs and durland silence mabel dipper.png|thumb|left|Blubs and Durland find the twins in the secret chamber.]]
+
+Blubs appears in "[[The Time Traveler's Pig]]," riding the ferris wheel with Deputy Durland at the [[Mystery Fair]].
+
+He reappears in "[[Summerween]]," dressed up as Deputy Durland while trick-or-treating. Deputy Durland is dressed up as Blubs.
+
+In "[[Bottomless Pit!]]," Blubs, along with Deputy Durland stop Grunkle Stan after seeing a bear drive [[Stanmobile|his car]]. Stan lies to the officers by claiming that a doctor has assigned him a seeing-eye bear. He then gives Sheriff Blubs a fake doctor's note signed by "Dr. Medicine," which both the officers believed. Later, Blubs and Durland shows up at Stan's house after discovering that there is no Dr. Medicine in Gravity Falls. Stan, who had a pair of [[Truth Telling Teeth]], admits that he lied to them, as well as admitting some of his previous crimes. Before Blubs could arrest Stan, Mabel reluctantly lies to cover for her uncle, saying that he is secretly a crime fiction author, and he was telling them about a character in his upcoming book, which they again believed.
+
+In "[[The Deep End]]," Sheriff Blubs and Deputy Durland appear at the [[Gravity Falls Pool]]. When Durland puts sunscreen on Blubs' back, [[Wendy Corduroy|Wendy]] tosses a rescue buoy at the two cops, which scares them and prevents them from moving. They are later seen sleeping inside their police car at night. When Dipper is chasing Mabel through the town in a golf cart, Blubs and Durland are awakened by the noise the vehicles made. They are oblivious to the fact that the twins are speeding, as Durland comments that the sound was probably from their dream.
+
+In "[[Carpet Diem]]," Sheriff Blubs and Deputy Durland watch from their squad car as Old Man McGucket chases Soos (who was trapped in [[Waddles|Waddles']] body at the time). Blubs remarks that his horoscope came true, then he and Durland start talking about their star signs. They later go to the Mystery Shack to investigate a report of "excessive giggling," and briefly switch bodies with [[Candy Chiu|Candy]], Dipper, and [[Grenda]], thanks to the [[Electron Carpet]].
+
+In "[[Boyz Crazy]]," Blubs and Durland arrest [[Ergman Bratsman]] for not having a rear license plate on his car.
+
+[[File:S1e18 Claws.png|thumb|right|A pterodactyl rips the roof of the car.]] In "[[Land Before Swine]]," Blubs and Durland are sitting in their police car while Blubs helps Durland try to finish a [[Cap'n Brain-Teasers' Fun Maze|maze puzzle]]. Suddenly, a [[pterodactyl]] rips the roof off of the car, and, instead of reporting the incident, they decide to take a drive in their makeshift convertible.
+
+In "[[Gideon Rises]]," he and Durland are told by an irate Gideon to arrest Dipper and Mabel. When Stan arrives and reveals that Gideon has been spying on the whole town, Blubs tearfully arrests Gideon instead.
+
+===Shorts===
+In the animated short "[[TV Shorts 2]]," Blubs is shown to have a TV show called ''[[Teenz Talk]]'' with Deputy Durland.
+
+===Season 2===
+In "[[Scary-oke]]," he and Durland show up at the "[[Mystery Shack is Back]]" party, announcing that they had been getting complaints about the noise. They then say that they "want in." They are later seen rapping together.
+
+In "[[Blendin's Game]]," a younger Blubs is briefly seen when Dipper and Mabel travel ten years into the past.
+
+In "[[Northwest Mansion Mystery]]," he is among the townsfolk who are camped outside [[Northwest Manor]]. When [[Pacifica Northwest|Pacifica]] lets everyone in, he runs to one of the food tables and starts eating cookies.
+
+In "[[Not What He Seems]]," he asks the Pines family if they have a permit for the fireworks they are firing, but leaves them alone after Stan asks him if he and Deputy Durland "have a permit for being totally lame," to which he says, "I can't argue with that." Later on, he is seen trying to smash a piñata during Stan's escape from the police department.
+
+In "[[A Tale of Two Stans]]," his younger self is seen in the [[Dusk 2 Dawn]] along with other residents of Gravity Falls, talking about the [[Mystery Shack|mysterious shack]] in the woods that does spooky science experiments.
+
+In "[[Dungeons, Dungeons, and More Dungeons]]," he is seen "FCLORPing" with [[Soos Ramirez|Soos]], [[Deputy Durland]] and [[Toby Determined]].
+[[File:S2e14 Blubs says hello.jpg|thumb|174x174px|Sheriff Blubs leads the town meeting.]]
+In "[[The Stanchurian Candidate]]," he leads the town meeting to discuss the new mayor. He is seen in the police car with Deputy Durland listening to Stan's radio interview, as well as on [[Main Street]] as Stan walks by, and is among the voters throwing bird seed during the Friday debate.
+
+In "[[Weirdmageddon 1: Xpcveaoqfoxso|Weirdmageddon Part 1]]," he mourns the fact that his Deputy Durland is turned to stone and taken by an [[Eye-Bats|Eye-Bat]].
+
+In "[[Weirdmageddon 2: Escape From Reality]]," he is revealed to have avoided capture or madness and has joined Stan's group of survivors, who reside in the Mystery Shack.
+
+In "[[Weirdmageddon 3: Take Back The Falls]]," he is teamed together with the rest of the resistance and combines his efforts with theirs to help save Durland, and the world. He is eventually reunited with Durland after the [[Bill's Throne|human throne]] was disassembled, and is later seen enforcing the "Never Mind All That" act with him after the events of [[Weirdmageddon (event)|Weirdmageddon]].
+
+==Personality==
+[[File:S1e6 blubbs and durland.png|thumb|left|Blubs and Durland running around in a circle.]]
+Sheriff Blubs works with his partner/boyfriend&lt;ref name="drawathon" /&gt;, [[Deputy Durland]]. They are known as the lazy and sarcastic local law enforcement team who deem every case unsolvable so that they can go to lunch instead. He is seen as somewhat of an incompetent policeman throughout the series. Despite his ineptitude, he looks down on others, such as Dipper, for attempting their own detective work. On the other hand, he is generally good-natured, often letting the Pines off such as in "Scary-oke," when he and Blubs wanted to join the party instead of addressing noise complaints, and in "Not What He Seems," when confronting the Pines for illegal fireworks. 
+
+He and Deputy Durland seem to like to do pointless activities instead of really working, for example, running around a broken fire hydrant shirtless, using a radar speed gun to see how fast they can eat pancakes,&lt;ref name="Ep106" /&gt; and watching "Steve" fit an entire cantaloupe in his mouth.&lt;ref name="Ep103" /&gt; His favorite place to go for a vacation is a water park in Great Lake, Michigan.
+
+==Relationships==
+===[[Deputy Durland]]===
+Durland and Blubs have a very close relationship. It is known that they have sleepovers and have gone on vacation together.&lt;ref name=":0" /&gt; Blubs frequently compliments Durland and talks about how much he enjoys Durland's company. They demonstrate a shared liking towards simple and childish interests. Whenever Durland is in trouble, Blubs becomes overwhelmed with concern. They are not adverse to hugging or putting their arms around each other, and they exchange friendship bracelets. Occasionally, the show hints that their relationship is romantic. This has been confirmed outside of the series when [[Alex Hirsch]] and [[Dana Terrace]] hosted their first charity livestream.&lt;ref name="drawathon"&gt;{{cite web |url= https://youtu.be/T9lY_rVWg_s?t=7480|title= Alex &amp; Dana Charity Draw-A-Thon|work= YouTube|publisher= TheMysteryofGF |date= November 10, 2016}}&lt;/ref&gt;
+
+==Appearance==
+[[File:Sheriff Blubbs appearance.png|right|100px]]
+Sheriff Blubs is a Black older man with gray hair and a gray mustache. He's a bit on the short side and heavyset. On duty, he wears a standard police uniform, consisting of a light green shirt, a gold five-point star sheriff's badge, dark green pants, black boots, yellow and dark green shoulder patches, a black belt with a gold belt buckle that is engraved with the letter "B," a night stick, a white undershirt, black sunglasses, and a khaki-colored ranger hat with a gold shield symbol on it. 
+
+{{Clear}}
+
+==Sightings==
+{{Appear|intro}}
+{{Appear|102|103|104|106|108|109nl|112|114|115|116|117|118|120|short15|201|208nl|210nl|211|212f|213|214|215p|217nl|218|219nl|220}}
+{{Appear|RR|GFLOTGG}}
+
+==Quotes==
+{{Quote|Attention all units, we got ourselves a crazy old man.|Sheriff Blubs|The Legend of the Gobblewonker}}
+{{Quote|Smooth move, Mr. President!|Sheriff Blubs talking to Quentin Trembley|Irrational Treasure}}
+{{Quote|Good thing I brought my book of spooky ghost stories!|Sheriff Blubs to Deputy Durland|Irrational Treasure}}
+{{Quote|If being delightful was a crime, you'd be breaking the law!|Sheriff Blubs to Deputy Durland|Irrational Treasure}}
+{{Quote|With you, every day is a dream.|Sheriff Blubs to Deputy Durland|The Deep End}}
+
+==Trivia==
+*In Alex Hirsch's and Dana Terrace's first Charity Draw-A-Thon, Alex confirmed fans' inquiries that Sheriff Blubs and Deputy Durland are in fact a couple.&lt;ref name="drawathon" /&gt;
+**This makes them one of the first same-sex couples in ''Gravity Falls''.
+*Blubs is seen without his glasses only three times, in "[[Summerween]]," "[[Gideon Rises]]," and "[[Weirdmageddon 3: Take Back The Falls]]."
+*From the GF pitch bible for [[Unaired pilot|the pilot]], Blubs and Durland were intended to be antagonists of the show, often appearing to mock Dipper for his insistence that he can figure out the mystery. While this antagonism is shown in their appearance in "[[Headhunters]]," the two never became regular antagonists and were reduced to being side characters in the show.
+*Blubs only dreams about Durland, according to Bill.
+
+{{Gallery}}
+==References==
+{{Reflist}}
+{{Characters}}
+
+[[es:Comisario Blubs]]
+[[ru:Шериф Блабс]]
+[[pl:Szeryf Blubs]]
+[[nl:Sheriff Blubs]]
+[[pt:Sheriff Blubs]]
+[[bg:Шериф Лубс]]
+[[Category:Season 1 characters]]
+[[Category:Shorts characters]]
+[[Category:Season 2 characters]]
+[[Category:Recurring characters]]
+[[Category:Games characters]]
+[[Category:Supporting characters]]
+[[Category:Males]]
+[[Category:Adults]]
+[[Category:Antagonists]]
+[[Category:LGBTQ+ Characters]]</text>
+      <sha1>3dtj9kc4k8bdq0qwk81wocae9xodkvc</sha1>
+    </revision>
+  </page>
+</mediawiki>

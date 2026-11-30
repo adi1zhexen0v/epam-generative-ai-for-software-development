@@ -1,0 +1,240 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Gideon Rises</title>
+    <ns>0</ns>
+    <id>56680</id>
+    <revision>
+      <id>614969</id>
+      <parentid>614968</parentid>
+      <timestamp>2026-11-29T20:51:34Z</timestamp>
+      <contributor>
+        <username>Septemberguyhi</username>
+        <id>58680823</id>
+      </contributor>
+      <origin>614969</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="23920" sha1="5hr7t959iuqvu6bm1lttl2p2k3vq5pi" xml:space="preserve">{{Episode
+|season        = 1
+|number        = 20
+|image         = S1e20 Ultimate Gideon.png
+|code          = 618G-121&lt;ref&gt;[[:File:S1e20 production code.jpg|S1e20's production code]]&lt;/ref&gt;
+|written       = [[Matt Chapman]]&lt;br/&gt;[[Alex Hirsch]]&lt;br/&gt;[[Michael Rianda]]
+|storyboards   = [[Josue Cervantes]]&lt;br/&gt;[[Erik Fountain]]&lt;br/&gt;[[Alonso Ramirez Ramos]]
+|directed      = [[John Aoshima]]&lt;br/&gt;[[Joe Pitt]]
+|aired         = August 2, 2013&lt;ref name="DisneyAug2013"&gt;{{cite web |url=http://www.disneychannelmedianet.com/DNR/2013/Disney_Channel_August_Programming_Highlights.pdf |title=August Programming Highlights|format=broken link}}&lt;/ref&gt;
+|ratings       = 3.2&lt;ref name="ratings"&gt;{{cite web|url=https://tvbythenumbers.zap2it.com/2013/08/05/friday-cable-ratings-gold-rush-south-america-wins-night-wwe-smackdowngravity-falls-american-pickers-more/|title=Friday Cable Ratings|work=TV by the Numbers|first=Sara|last=Bibel|date=August 5, 2013|accessdate=November 14, 2020|archiveurl=https://web.archive.org/web/20130809134720/http://tvbythenumbers.zap2it.com/2013/08/05/friday-cable-ratings-gold-rush-south-america-wins-night-wwe-smackdowngravity-falls-american-pickers-more/195500/|archivedate=August 9, 2013}}&lt;/ref&gt;
+|international = {{Expand|August 23, 2013 (Canada)|September 3, 2013 (Brazil)&lt;ref&gt;{{cite web |url= http://www.gravityfallsbrasil.blogspot.com.br/2013/08/confira-data-dos-episodios-de-fim-de.html|title= Gravity Falls Brasil Blogspot|work= |author= |accessdate= November 14, 2020|format=broken link}}&lt;/ref&gt;|September 8, 2013 (Latin America)|October 9, 2013 (France)|November 13, 2013 (Russia)|November 23, 2013 (Europe)|November 26, 2013 (Germany)|November 28, 2013 (Poland)|February 7, 2014 (Italy)|February 28, 2014 (Spain)|March 14, 2014 (Israel)|August 16, 2014 (Japan)|October 10, 2014 (Malaysia)|March 14, 2014 (Schleswig-Holstein and Mecklenburg-Vorpommern)}}
+|previous      = [[Dreamscaperers]]
+|next          = [[Scary-oke]]&lt;br&gt;&lt;small&gt;([[Season 2]])&lt;/small&gt;
+}}{{Transcript}}
+"'''Gideon Rises'''"&lt;ref name="DisneyAug2013" /&gt; is the 20th episode of the [[Season 1|first season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]'' and the second part of the two-part season one finale.&lt;ref&gt;{{cite web |url=https://twitter.com/_AlexHirsch/status/354082639902277632 |title= Tweet number 354082639902277632 |author=[[Alex Hirsch|Hirsch, Alex]] |date=July 7, 2013 |quote=To clarify! 'Dreamscaperers' (airs Fri) is P1 of a 2-part SEASON FINALE. Hold on to your Dipper hats kids cuz these final 2 are bonkers!|archiveurl=https://web.archive.org/web/20150726094712/https://twitter.com/_AlexHirsch/status/354082639902277632|archivedate=July 26, 2015}}&lt;/ref&gt; It premiered on August 2nd, 2013 on Disney Channel.&lt;ref name="DisneyAug2013" /&gt;
+
+==Official overview==
+&lt;!--- PLEASE READ: Overviews are taken verbatim from Disney Channel press releases. Please do not edit this. ---&gt;
+After [[Gideon Gleeful]] swindles the [[Mystery Shack]] away from [[Stan Pines|Stan]], everything in [[Gravity Falls, Oregon|Gravity Falls]] appears to be even more west of weird- [[Dipper Pines|Dipper]], [[Mabel Pines|Mabel]] and Grunkle Stan are forced to move in with [[Soos Ramirez|Soos]] and [[Abuelita|his grandmother]], while the town remains enamored with Gideon's charm. Meanwhile, Grunkle Stan isn't certain he can take care of the twins and is considering sending them back home. With their summer in Gravity Falls threatening to come to an end, Mabel and Dipper decide to take on Gideon and win back their home.&lt;ref name="DisneyAug2013" /&gt;
+&lt;!--- Please do not edit this. ---&gt;
+
+==Synopsis==
+[[File:S1e20 the broken shack.png|thumb|Gideon destroys the sign.]]
+The episode starts off with a bird's eye view of Gravity Falls as the town is engulfed in a mysterious shadow. The scene then shows the Mystery Shack being covered by this mysterious shadow, followed with a wrecking ball hitting the top and breaking off part of the sign, recreating the ending of the [[Dreamscaperers|previous episode]]. Dipper wakes up screaming and announces that he had a horrible dream, that Gideon had stolen the deed to the Mystery Shack, and he and his family had to move in with Soos and his grandmother. Soos then appears by Dipper, correcting him in that it was ''not'' a dream.
+
+[[File:S1e20 Not a dream.png|thumb|left|Dipper, Mabel, and Stan living at Soos's house.]]
+Mabel then remarks on how Soos' grandma is "old lady soft," and she starts rubbing her cheeks while squealing happily. Stan tells Mabel to stop "being creepy," because the news is finally on. [[Shandra Jimenez]] is seen on the TV talking about how Gideon had surprisingly taken over the Mystery Shack. She asks Gideon what he plans to do with the building. Gideon responds that he wants everyone in Gravity Falls to visit the grand closing of the Shack so he can show everybody his plan for something special. Gideon also offers free admission to anyone wearing a pin with his face on it. (Overhead, [[Old Man McGucket]] is busy working on the [[Gideon-bot]]).
+
+Dipper, discouraged by losing to Gideon, mentions that he usually fixes everything before it goes wrong, and it's his fault that Gideon now owns the shack. Mabel tells him to cheer up and says that she'll have to be the hero of the family now, while pulling out her [[Mabel's grappling hook|grappling hook]]. Dipper disagrees, arguing that the grappling hook has never helped them the whole time they've spent in Gravity Falls. Mabel disagrees and tries to grab a jar of jelly with it, but this just causes the jar to break and leaves a huge mess. Annoyed and depressed by their situation, Stan states that they need to get the shack back.
+
+[[File:S1e20 Disguised.png|thumb|right|Soos, Mabel, Dipper, and Stan in disguise at the Grand Closing.]]
+The next day, all the residents of Gravity Falls are waiting outside of the Mystery Shack, excited for what Gideon has in store for them and the shack. In the background, the camera zooms in on Mabel, Dipper, Soos, and Grunkle Stan in disguise, thinking of a way to get the [[Mystery Shack deed|deed]] back.
+
+Gideon comes out of the shack, greeting the huge crowd in front of him. After a short speech, he reveals his plans to build a brand new Gideon-themed amusement park, dubbed "Gideonland." The Pines family and Soos gasp upon hearing the announcement. Gideon then shows [[Waddles]] dressed up as Gideon, making Waddles a new attraction and "Gideonland's" mascot. Mabel then screams and calls Gideon a monster.
+
+The group then charges onto the stage, trying to convince everyone that Gideon is a fraud and that he stole the deed to the shack and should be arrested. Gideon walks up to them and tells everyone that he has proof that Stan gave him the deed, and pulls it out of his suit. [[Sheriff Blubs]] believes Gideon.
+
+[[File:S1e20 Goodbye.png|thumb|left|The Pines family escorted off the property.]]
+Dipper, Mabel, and Stan are kicked off the stage and the property of the shack by two guards, much to Gideon's delight.
+
+After getting kicked out, Soos and the Pines family are stranded outside of the fence, glumly watching as Gideon speaks more about his plot for "Gideonland." [[Wendy Corduroy|Wendy]] walks up to them, surprising Dipper. Depressed, Wendy states that now since she now has no job, she has to leave town and work at her cousins' lumbermill. Dipper freaks out and says that she can't leave and that they need her. Soos then almost reveals Dipper's huge crush on her by stating: "Dipper has a huge crush on...you... -calyptus trees!" She soon leaves when [[Robbie Valentino|Robbie]] arrives with his boom box and pleads for her to take him back.
+
+[[File:S1e20 What to do....png|thumb|Stan concerned with the state of things.]]
+Back at Soos' house, Mabel is worried on where they would stay, with Soos reminding her that Stan always has something figured out. Stan calls Dipper and Mabel's [[Dipper and Mabel's parents|parents]], saying where there are, lying by saying that they are in a "four-star hotel," and, “have plenty to eat,” despite the ruined state the house is in. Mabel asks Stan if they can order pizza, Stan checks his pocket and nothing but lint comes out.
+
+Meanwhile at the Mystery Shack, Gideon is seen looking through the contents of ''[[Journal 2]]''. Waddles tries to escape through the window, but cowers in a corner due to Gideon's pig whistle and looks on, trembling in fear. Gideon's [[Bud Gleeful|father]] arrives and tells him that he should be celebrating Gideonland instead on looking at the book. Gideon then tells his father the true nature of this book, saying it was written many years ago by a brilliant unknown [[Ford Pines|author]] who learned secrets too powerful for one man, and hid the journals where no one could find them, because he knew that when the journals are brought together, it would lead to a gateway of "unimaginable power." Gideon says that codes and maps from the journal have led him to believe that the other book is hidden somewhere on the Shack's property and is determined to find it.
+
+[[File:S1e20 Let's do it!.png|thumb|left|The twins decide to use the journal to defeat Gideon.]]
+While Dipper, Mabel, and Soos are playing with toy cars, [[Stan Pines|Stan]] arrives and tells the kids that he can't take care of them anymore and that they'll be going back home, handing them their bus tickets. Dipper pleads to Stan that he can't give up, but Stan says that they've lost and heads out the door with Soos soon following him, telling him to reconsider. Dipper soon has had enough and tells Mabel that if Stan won't get the shack back from Gideon then they will have to do it themselves. Mabel also reminds Dipper that while Gideon may have the upper hand, they have one thing he doesn't have; Journal ''[[Journal 3|3]] ''(though Mabel first states that her grappling hook is their advantage).
+
+Dipper and Mabel then attempt to break into the Shack with the help of the [[gnomes]], but Gideon turns the gnomes against them with his pig whistle. As the gnomes grab a hold of both Dipper and Mabel, Dipper drops the third journal, causing Gideon to steal the journal from him. Dipper tells Gideon to give the book back, but Gideon instantly mocks him telling him has no muscle, no brain, and is nothing without his book. He then waves them good-bye as the gnomes carry the twins away. After being dropped off in the forest Dipper realizes that it's over. A shocked Mabel tells him that he can't give up, as he always has a plan. Dipper dismisses it; the journal has the plan, and that the only courageous and cool thing he had ever done was because of the journal, without it he can't help anyone. With no option left, Dipper and Mabel head to the bus station and head out of town.
+
+[[File:S1e20 gideon robot.png|thumb|The Gideon-bot running after the [[Speedy Beaver]] bus.]]
+Back at the Mystery Shack, Gideon is overjoyed to have Dipper's journal and runs inside with it, but is stunned to find that it's Journal #3, and only needs journal #1, as he thought there were only two journals. Thinking that Dipper dropped the third one to leave Gravity Falls with the first, he will not leave him go away from Gravity Falls, he runs out the shack and asks Old Man McGucket if the giant statue he has finished building is ready, to which he suggests that Gideon might as well test it. Gideon gets into the statue, which is revealed to actually be a robot and sets off to get to Mabel and Dipper. Meanwhile, at Soos' house, Stan has hit "rock bottom," having no friends, family, and being stuck on [[Owl Trowel|infomercials]]. He then looks at the Gideon pin, wondering how he was always one step ahead, eventually, his hearing aid acts up and wonders what's causing it to happen. Stan soon realizes Gideon's weakness and leaves the house (stopping to kiss Soos' grandmother).
+
+As the bus continues its drive, Dipper sees the Gideon-bot and tells Mabel, and they run to the bus driver, soon realizing that Soos is the driver. Gideon chases them, and Soos, Dipper, and Mabel get cornered at the edge of a cliff. Mabel and Dipper escape and Gideon tells them he wants [[Journal 1]]. After Dipper tells him that ''3'' was the only journal that Gideon stole, Gideon grabs Mabel and throws Dipper aside, claiming that he will rule Gravity Falls with Mabel as his queen. As Dipper steps back and remembers Gideon insulting him he sadly walks away, only to turn back, and he jumps off the cliff into the Gideon-bot. He and Gideon start to fight. An enraged Dipper eventually catches a punch, then starts to punch Gideon with his own fist, and with one last hit, makes the Gideon-bot's head turn around.
+
+[[File:S1e20 Fist catch.png|thumb|left|Dipper fighting Gideon.]]
+The bot loses the control which makes it fall off the bridge and Mabel and Dipper are saved by Mabel's grappling hook. Gideon then lies to the crowd drawn to the sound of the crashing robot, saying that Mabel and Dipper tried to kill him by blowing up his bot using dynamite, and orders the cops to arrest them despite Dipper's protests. As the cops get ready to arrest the twins, Stan shows up, revealing that the Gideon pins given to everyone at the Grand Closing were actually hidden video cameras, which Stan had deduced by realizing that his hearing aid had been picking up the feedback. The crowd, shocked by this, turn against Gideon and he is arrested for "conspiracy, fraud, and breaking [their] hearts". As the police take Gideon away, Stan reclaims the deed while secretly taking Journal ''2'', and he and the others return to the Mystery Shack. When they settle their things back in their room, Stan checks on the kids. Dipper and Mabel tell Stan that they were talking, and they wanted to show Stan journal ''3'', exclaiming that they finally trust him.
+
+[[File:S1e20 Stans secret laboratory.png|thumb|The machine activating.]]
+Stan laughs, crediting everything the twins told him to be a result of reading the book, and borrows it. Dipper starts to run after Stan to get the journal back, but Mabel stops him. Dipper and Mabel then agree to each other that Dipper does not need the book because he had defeated a giant robot with his bare hands. Afterwards, they go hang out with Soos.
+
+Later that night, Stan takes the book and later opens the door behind the [[vending machine]]. He walks into a [[Underground laboratory|hidden laboratory]] and goes down an elevator to level 3. Revealing that ''he'' has Journal 1, he places the three books together with each opened at a specific page revealing blueprints for [[Interdimensional Portal|a mysterious machine]]. He uses instructions from the pages to activate the machine and pulls the lever to turn it on. The episode ends with Stan saying "Here we go" before the screen cuts out, leaving the viewers to wonder if Stan is a good guy or if he is more of a threat than Dipper and Mabel have or ever will face.
+
+==Credits==
+* '''Written by:'''
+** [[Matt Chapman]]
+** [[Alex Hirsch]]
+** [[Michael Rianda]]
+* '''Directed by:'''
+** [[John Aoshima]]
+** [[Joe Pitt]]
+* '''Storyboards by:'''
+** [[Josue Cervantes]]
+** [[Erik Fountain]]
+** [[Alonso Ramirez Ramos]]
+* '''With the Voice Talents of:'''
+** [[Kristen Schaal]] as [[Mabel Pines]]
+** [[Jason Ritter]] as [[Dipper Pines]]
+** [[Alex Hirsch]] as [[Stan Pines]] and [[Soos Ramirez]]
+** [[Thurop Van Orman]] as [[Gideon Gleeful]]
+** [[T.J. Miller]] as [[Robbie Valentino]]
+** [[Jennifer Coolidge]] as [[Lazy Susan]]
+** [[Kevin Michael Richardson]] as [[Sheriff Blubs]]
+** [[Linda Cardellini]] as [[Wendy Corduroy]]
+** [[Keith Ferguson]] as [[Deputy Durland]]
+** [[Stephen Root]] as [[Bud Gleeful]]
+** [[Justin Roiland]] as [[Bobby Renzobbi]]
+** [[Will Forte]] as [[Tyler Cutebiker]]
+** Alex Hirsch as [[Old Man McGucket]] and [[Gnomes|Jeff the Gnome]]
+** [[Kari Wahlgren]] as [[Shandra Jimenez]]
+** [[Gregg Turkington]] as [[Toby Determined]]
+* '''Additional Voices:'''
+** [[Dee Bradley Baker]] as [[Waddles]]
+** [[Matt Chapman]]
+** [[Grey DeLisle-Griffin]]
+** [[John DiMaggio]] as [[Manly Dan]]
+** Alex Hirsch as other Gnomes
+** [[Kevin Michael Richardson]]
+* '''Casting by:'''
+** [[Sara Jane Sherman|Sara Goldberg]]
+
+==Production notes==
+{{production notes}}
+
+===Character revelations===
+*[[Soos Ramirez|Soos]] lives with his grandmother.
+*Soos does not wear pajamas of any kind to bed but only sleeps in his underwear.
+*Since Soos' grandmother is called Abuelita and because she said "Por Favor," it means that Soos is Hispanic.
+*Soos took karate as a child.
+*The Cute Biker's name is [[Tyler Cutebiker|Tyler]].
+*Stan wears a hearing aid.
+*Wendy has a cousin upstate who owns a logging camp.
+*Stan is in possession of Journal 1 and has been searching for ''2'' and ''3'' for many years.
+*Soos knows about Dipper's crush on Wendy, as evidenced by his attempt to hide it when Wendy is present.
+*[[Mabel Pines|Mabel]] has a favorite moldy spot in her room which she has nicknamed "Darrell."
+*[[Pacifica Northwest|Pacifica]] has a dartboard with a picture of Mabel posted on it.
+
+===Series continuity===
+*[[Dipper]], Mabel and Stan are living in Soos' house due to [[Gideon]] having taken the [[Mystery Shack]] at the end of "[[Dreamscaperers]]."
+*Dipper has a nightmare about the previous events of "Dreamscaperers."
+*Mabel's grappling hook from "[[Tourist Trapped]]" makes a reappearance, and becomes a key element to the plot.
+*Robbie is seen trying to get Wendy to take him back after their break up in "[[Boyz Crazy]]."
+*Gideon throws a picture taken at the [[Lake Gravity Falls|lake]] with Stan, Mabel, and Dipper in "[[The Legend of the Gobblewonker]]" into a fire.
+*The clown painting that Stan stole from Bud Gleeful in "[[The Hand That Rocks the Mabel]]" makes an appearance, as Bud finds it in the shack.
+*A drawing of the tree from "Tourist Trapped" where Dipper found the device that revealed ''3'' is shown on a page from ''[[Journal 2]]'' titled "Possible Hiding Places."
+*Pages showing the [[Gremloblin]] from "[[Boss Mabel]]" and the [[height-altering crystals]] from "[[Little Dipper]]" appear in journal ''3.''
+*[[Gnomes#Known Gnomes|Jeff]] and the gnomes from "Tourist Trapped" make a reappearance, as well as implying Jeff's possible interest in Mabel still lingering from that episode.
+*[[Tats]] makes a brief appearance as Gideon's personal body guard.
+*The [[Explosion muffin]] Robbie spray-painted on the [[Gravity Falls water tower|water tower]] makes another appearance.
+*[[Blendin Blandin]] from "[[The Time Traveler's Pig]]" can be seen right before Stan comes out from his car to prove to the townsfolk that Gideon is a fraud.
+*At the end of the episode, Dipper, Mabel, Wendy, and Soos are rebuilding the top of the Mystery Shack from its damage in "Dreamscaperers."
+*When the gang finishes rebuilding the top of the shack, the ''S'' in "Shack" falls down like it does in "[[Headhunters]]."
+*Stan's [[Universe portal|secret]] behind the vending machine is finally unveiled since its appearance in "Tourist Trapped."
+*The passcode to enter Stan's lab is the same as the symbols on the first page of book ''3,'' first shown in "Tourist Trapped."
+
+===Trivia===
+*'''Viewership:''' This episode was watched by 3.2 million viewers on its premiere night.&lt;ref name="ratings" /&gt;
+*This episode reveals new [[List of cryptograms|cryptograms]], one that is all the previous ones combined and a symbol substitution cipher, which is found in ''Journal 3&lt;nowiki&gt;'&lt;/nowiki&gt;''s maze page.
+*When the credits roll in the initial airing, Stan voices over "Gravity Falls will return." In subsequent airings, the line is removed.&lt;ref&gt;{{cite web |url= https://youtu.be/4ojAIWsGluU|title= Gravity Falls - Gideon Rises - Special TV Voice-over|work= YouTube|publisher= TheMysteryofGF |date= August 3, 2013 }}&lt;/ref&gt;
+*On one of Gideon's surveillance monitors, Pacifica Northwest is seen throwing darts at a picture of Mabel.
+*This is the first episode to actually show real blood (in this case Dipper's nosebleed). Fake or suspected blood has previously been shown twice: first on "Norman" in "Tourist Trapped" (though it is actually jam) and several times in "Summerween."
+*When Stan goes to the diner, he asks for "the most expired apple cider [they]'ve got." As apple juice expires, its alcohol level rises, so Stan is implying that he wants a glass of alcohol.
+*This is the third episode to end in a cliffhanger after "[[The Hand That Rocks the Mabel]]" and the [[Dreamscaperers|previous episode]].
+** This is also the first and only season to end in a cliffhanger.
+*This episode is the first appearance of Soos' grandmother, [[Abuelita]].
+[[File:Other Leaked Image Alex Made.jpg|thumb|Image of leaked screenshot from Gideon Rises that was leaked with the McGucket Hoax image.]]
+*As part of the [[The McGucket Hoax|McGucket Hoax]], Alex leaked an image of Gideon from the episode alongside the infamous fake image of McGucket writing the journals on to 4Chan, as a means to make the leak more legitimate. The idea was that if fans realized that the image of Gideon was real, than the McGucket image had to be too. Of course Alex would eventually go on to reveal the whole ploy and that the McGucket image was indeed fake. 
+*This was the last episode to use the 2011-2015 Disney Television Animation Logo variant in the credits, the series would use the 2014 logo variant as of "[[Scary-oke]]" in the credits for the remainder of the series.
+
+===Cryptograms===
+*The page for the [[:File:S1e20 Squash with a Human Face and Emotions.png|Squash with a Human Face and Emotions]] in ''Journal 3'' contains a cryptogram that reads, "{{ASC|D|O|N}}'''&lt;nowiki&gt;'&lt;/nowiki&gt;'''{{ASC|T|Space|E|A|T|Space|H|I|M}}{{BSC|T}}" Once decoded, it reads, "'''DON'T EAT HIM'''!"
+*Right after Dipper, Mabel, and Soos run out of the room, "'''ELOO LV ZDWFKLQJ'''" is seen [[:File:S1e20 pipe cryptogram.png|carved into a pipe]] under the floorboards, once decoded it says, "'''BILL IS WATCHING'''."
+[[File:S1e20 3 Maze Page.png|thumb]]
+*The left hand corner of ''Journal 3''&lt;nowiki&gt;'s&lt;/nowiki&gt; page says "'''{{ASC|T|H|E|Space|P|O|R|T|A|L|Space|W|H|E|N|Space|C|O|M|P|L|E|T|E|D|Space|W|I|L|L}}{{ASC|Space|O|P|E|N|Space|A|Space|G|A|T|E|W|A|Y|Space|T|O|Space|I|N|F|I|N|I|T|E|Space|N|E}}{{ASC|W|Space|W|O|R|L|D|S|Space|A|N|D|Space|H|E|R|A|L|D|Space|A|Space|N|E|W|Space|E|R|A|Space}}{{ASC|I|N|Space|M|A|N|K|I|N|D|S|Space|U|N|D|E|R|S|T|A|N|D|I|N|G|Space|O|F|Space|T}}{{ASC|H|E|Space|U|N|I|V|E|R|S|E}}.{{ASC|Space|P|L|U|S|Space|I|T|Space|W|I|L|L|Space|P|R|O|B|A|B|L|Y|Space|G}}{{ASC|E|T|Space|G|I|R|L|S|Space|T|O|Space|S|T|A|R|T|Space|T|A|L|K|I|N|G|Space|T|O|Space|M}}{{ASC|E|Space|F|I|N|A|L|L|Y}}.'''" Once decoded it says, "'''THE PORTAL WHEN COMPLETED WILL OPEN A GATEWAY TO INFINITE NEW WORLDS AND HERALD A NEW ERA IN MANKIND’S UNDERSTANDING OF THE UNIVERSE. PLUS, IT WILL PROBABLY GET GIRLS TO START TALKING TO ME FINALLY'''." The same text can be found in [[Gravity Falls: Journal 3|the physical release of Journal 3]], but it uses [[List of cryptograms/Books|the combined symbol substitution cipher]] instead of the author's symbol substitution cipher.
+[[File:S1e20 the last cryptogram of season 1.png|thumb]]
+*Also, during the end credits of the pages, the [[:File:S1e20 Reverse the cipher.png|"Possible Hiding Places"]] page reads "'''18-5-22-5-18-19 20-8-5 3-9-16-8-5-18-19.'''" Once decoded it reads "'''REVERSE THE CIPHERS'''." 
+*During the end credits of this episode, there is a cryptogram that reads "'''5-19-23-6-21-16 18-9-6 4-16-19 22-12-15-10-20-19-25-19'''." Once decoded, it reads, "'''SEARCH FOR THE [[Blind Eye Society|BLINDEYE]]'''."
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Episodes}}
+[[de:Gideon-Land (Teil 2)]]
+[[es:El Gigantesco Gideon]]
+[[ru:Гидеон восстаёт]]
+[[nl:De opkomst van Gideon]]
+[[pt-br:Gideão Assume (Parte 2)]]
+[[bg:Гигантският Гидеон]]
+[[Category:Episodes]]
+[[Category:Season 1 episodes]]
+[[Category:Episodes animated by Rough Draft Korea]]</text>
+      <sha1>5hr7t959iuqvu6bm1lttl2p2k3vq5pi</sha1>
+    </revision>
+  </page>
+</mediawiki>

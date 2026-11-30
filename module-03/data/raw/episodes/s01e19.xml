@@ -1,0 +1,255 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Dreamscaperers</title>
+    <ns>0</ns>
+    <id>52341</id>
+    <revision>
+      <id>611893</id>
+      <parentid>609009</parentid>
+      <timestamp>2026-07-25T18:06:32Z</timestamp>
+      <contributor>
+        <username>JaxonMango99</username>
+        <id>52772037</id>
+      </contributor>
+      <origin>611893</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="23230" sha1="db92j5vvabe3hc42wfzy233fcquc1xx" xml:space="preserve">{{Episode
+|season        = 1
+|number        = 19
+|image         = S1e19 Giant bill fury.png
+|code          = 618G-120&lt;ref&gt;{{Cite web|url = https://soundcloud.com/bradbreeck/gf-e120-bill-is-not-really?in=bradbreeck/sets/gravity-falls-season-1-soundtrack-excerpts-vol3|title = GF E120 Bill Is Not Really Soos|author = [[Brad Breeck]]|date = March 29, 2015|format = audio file|publisher = SoundCloud|accessdate = April 5, 2015}}&lt;/ref&gt;
+|written       = [[Tim McKeon]]&lt;br/&gt;[[Matt Chapman]]&lt;br/&gt;[[Alex Hirsch]]
+|storyboards   = [[Matt Braly]]&lt;br/&gt;[[David Gemmill]]
+|directed      = [[Joe Pitt]]&lt;br/&gt;[[John Aoshima]]
+|aired         = July 12, 2013&lt;ref name="highlights"&gt;{{cite web |url=http://www.disneychannelmedianet.com/DNR/2013/DC_July_Programming_Highlights.pdf |title=July Programming Highlights |format=broken link}}&lt;/ref&gt;
+|ratings       = 2.7&lt;ref name="ratings"&gt;{{cite web |url= http://thefutoncritic.com/ratings/2013/07/15/fridays-cable-ratings-wwe-smackdown-treehouse-masters-lead-demo-race-188313/cable_20130712/|title= Friday's Cable Ratings|work= The Fulton Critic|date= July 15, 2013}}&lt;/ref&gt;
+|international = {{Expand|July 26, 2013 (Canada)|September 7, 2013 (Latin America)|October 2, 2013 (France)|November 12, 2013 (Russia)|November 16, 2013 (Europe)|November 21, 2013 (Poland)|November 25, 2013 (Germany)|February 6, 2014 (Italy)|August 16, 2014 (Japan)|March 14, 2014 (Schleswig-Holstein and Mecklenburg-Vorpommern)}}
+|previous      = [[Land Before Swine]]
+|next          = [[Gideon Rises]]
+}}
+{{Transcript}}
+"'''Dreamscaperers'''"&lt;ref name="highlights" /&gt; is the 19th episode of the [[Season 1|first season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]''. It is the first part of a two-part season finale.&lt;ref&gt;{{cite web|url=https://twitter.com/_AlexHirsch/status/354082639902277632|title=Tweet number 354082639902277632|author=[[Alex Hirsch|Hirsch, Alex]]|date=July 7, 2013|quote=To clarify! 'Dreamscaperers' (airs Fri) is P1 of a 2-part SEASON FINALE.|archiveurl=https://web.archive.org/web/20150726094712/https://twitter.com/_AlexHirsch/status/354082639902277632|archivedate=July 26, 2015}}&lt;/ref&gt; It premiered on July 12, 2013 on Disney Channel.&lt;ref name="highlights" /&gt; 
+
+==Official overview==
+&lt;!--- PLEASE READ: Overviews are taken verbatim from Disney Channel press releases.  Please do not edit this. ---&gt;
+[[Dipper Pines|Dipper]], [[Mabel Pines|Mabel]] and [[Soos Ramirez|Soos]] must travel through [[Stan Pines|Grunkle Stan's]] mind to defeat a tricky dream demon called [[Bill Cipher]], summoned by [[Gideon Gleeful|Li'l Gideon]].&lt;ref name="highlights" /&gt;
+&lt;!---Please do not edit this. ---&gt;
+
+==Synopsis==
+[[File:S1e19 Stan yells at Gideon.png|thumb|left|Stan catches Gideon trying to break into his safe.]]
+As it rains, Dipper and Mabel play a [[Conflict Boat|game]] in the attic to pass the time. Then, Stan calls them downstairs to make fun of Gideon's latest commercial. The gang proceed to recall their past experiences and their mutual dislike of him, and soon after they learn from the commercial that Gideon plans to destroy the [[Mystery Shack]] and replace it with the [[Tent of Telepathy]]. Stan assures them that Gideon will only take over if he breaks in and attempts to unlock his safe, and at that moment they hear him do just that. They confront Gideon, who initially does not take Stan seriously, but ultimately flees when Stan hits him with a broom and chases him out with it. Stan, as he locks his precious [[Mystery Shack deed|deed]] in the safe, defiantly says that "the combo to the safe is in the one place Gideon can't get to," which is his mind. We then see Gideon outside the shack at the window, staring in with hatred and seething rage. He turns and pulls out [[Journal 2]]. He then mutters to himself that his "mind isn't as safe as you might think, Stanford." Then, he says it's time to unleash the journal's greatest weapon: the dream demon that is Bill Cipher.
+
+[[File:S1e19 A wounded Dipper.png|thumb|Dipper after confronting the bat.]]
+Later, as [[Wendy Corduroy|Wendy]] and the Pines are watching a [[Grandpa the Kid|western movie]], Mabel suggests they switch the movie to ''[[Dream Boy High]]'', which the others refuse to watch. Terrified by a bat in the kitchen, Soos rushes into the living room, and Stan sends a reluctant Dipper to take care of the problem; Dipper ends up injured after the encounter. Afterwards, Mabel and Soos tend to his injuries while Dipper complains about always having to do the hardest chores. Soos replies that Stan's personality is one of "life's great mysteries," and Soos decides to investigate another such mystery: whether or not it is possible to lick one's own elbow. Stan shortly after calls Dipper to fix the clogged sink, which angers his nephew even more.
+
+[[File:S1e19 Holy looking Bill.png|thumb|left|Bill before entering Stan's mind.]]
+Meanwhile, Gideon performs a ritual to summon the dream demon, [[Bill Cipher]], who engages in various antics before making a deal with Gideon: he will invade Stan's mind, and Gideon is to help Bill with an unknown favor later on. Mabel and Soos, who witnessed the entire occurrence while hiding behind a bush, rush back to the [[Mystery Shack|Shack]] to warn  Dipper, who was in the process of sweeping while his uncle slept, what they saw. Dipper consults ''[[Journal 3]]'' and reads of the dangers of Bill, he is a very powerful and dangerous creature with two warning messages: Do not summon all costs, Never let him get in your mind. For their shock, they watch the demon descend upon Stan's mind. After learning that they can prevent Bill's chaos by traveling into Stan's head themselves, they prepare and recite the necessary incantation.
+
+[[File:S1e19 Running in a weird hallway.png|thumb|Dipper, Mabel, Soos, [[Xyler and Craz|Xyler, and Craz]] set out to find the right memory.]]
+Inside [[Stan's mindscape]], the gang explore a bit and meet Bill, who is expecting them. Mabel tries to tackle him but instead goes into and right back out of the mysterious creature. Dipper is shot with a laser by Bill; however, it doesn't actually kill him, and instead only creates a gaping hole in his stomach. Bill expresses his deal with Gideon and his power over the mind. Mabel remained skeptical, saying that he couldn't figure out what she is thinking, but is overjoyed when he brings her [[Xyler and Craz|boy fantasy]] to life. After warning them, he enters the Shack in Stan's head in search of his sought out memory. After a bit of goofing around, the gang ventures into the psychological Shack to search through Stan's memories, which include: his time in Colombian jail, being a door-to-door vacuum salesman, his disastrous date with [[Lazy Susan]], and more. While Dipper sneaks a peek at Stan's memories of him to find Stan's apparently disappointing, true feelings about him, the others—including Bill disguised as Soos—look for and find the proper door.
+
+[[File:S1e19 In disguise.png|thumb|left|Stan remembers his father.]]
+Bill reveals his true form, teases Mabel and Soos, and runs off with the memory, and when Dipper arrives shortly after, he expresses rage about Stan hating him. Dipper then refuses to offer further help, and the others go to confront Bill without him. As Bill is about to give Gideon the code, Mabel shoots the memory of the code out of Bill's hand and into the [[Bottomless pit (place)|bottomless pit]]. Gideon calls off the deal, which sends Bill into a fit of extreme anger, in which he establishes an arena to face Mabel, Soos, and Mabel's dream boys with his weapon of choice: nightmares. Meanwhile, as Dipper searches for an exit, he comes across the memory of Stan expressing his actual feelings toward Dipper, and after watching the rest of the memory, learns that Stan is only hard on him to prepare him to face the world like his [[Filbrick Pines|father]] did to him. Dipper is touched, but he is sucked into the memory, and the Stan within the recollection informs him of the ability to do whatever he wants within the mind.
+
+[[File:S1e19 Cat fists.png|thumb|Mabel demonstrates the power of Imagination.]]
+Dipper then realizes that he must stop Bill and rushes off. As the demon is torturing Mabel and Soos with their nightmares (a [[British dog man]] for Soos, and making Mabel ugly) and prepares to finish them off once and for all, Dipper arrives with the news of being able to make dreams reality and demonstrates the ability to his comrades via laser vision. Mabel decides to give herself the ability to shoot kitten heads from her arms, Soos utilizes a question mark beam from his stomach, and so forth. Just as Soos, the twins, and Mabel's dream boys are about to send Bill out of Stan's head, he stops them. He tells them they are clever and decides to let them live, thinking they will come in handy later. He then warns them of an [[Weirdmageddon (event)|approaching evil]], and that one day everything they care about will change, but until then he'll be watching them very closely for the time being and leaves. Stan wakes up and thereby forces Soos and the twins out of his head. They are relieved to have gotten rid of Bill. Unfortunely, their relief is cut short as Gideon reveals after Bill failed his mission he used dynamite to obtain the deed to the Shack, which gives him ownership according to [[Gravity Falls, Oregon|Gravity Falls']] odd laws,&lt;ref&gt;{{cite web |url= http://www.reddit.com/r/gravityfalls/comments/1kgq85/i_am_alex_hirsch_creator_of_gravity_falls_ask_me/cbosqv9|title=I am Alex Hirsch, creator of Gravity Falls. Ask me anything! |work=Reddit |date=August 16, 2013}}&lt;/ref&gt; and forces the "trespassers" out as he has [[Bud Gleeful|Bud]] destroy the building. The credits convey the message of "to be continued", in A1Z26.
+
+==Credits==
+* '''Written by:'''
+** [[Tim McKeon]]
+** [[Matt Chapman]]
+** [[Alex Hirsch]]
+* '''Directed by:'''
+** [[Joe Pitt]]
+** [[John Aoshima]]
+* '''Storyboards by:'''
+** [[Matt Braly]]
+** [[David Gemmill]]
+* '''With the Voice Talents of:'''
+** [[Kristen Schaal]] as [[Mabel Pines]]
+** [[Jason Ritter]] as [[Dipper Pines]]
+** [[Alex Hirsch]] as [[Stan Pines|Stan Pines]], [[Soos Ramirez]] and [[Bill Cipher]]
+** [[Linda Cardellini]] as [[Wendy Corduroy]]
+** [[Gregory Michael Cipes]] as [[Xyler and Craz|Craz]]
+** [[John Roberts]] as [[Xyler and Craz|Xyler]]
+** [[Jennifer Coolidge]] as [[Lazy Susan]]
+** [[Thurop Van Orman]] as [[Gideon Gleeful]]
+* '''Additional Voices:'''
+** [[Stuart Allan|Stuart Allen]] as Young Stan
+** [[Grey DeLisle]] as [[Carla McCorkle]]
+** [[Alex Hirsch]]
+** [[Kevin Michael Richardson]] as [[British dog man]]&lt;ref&gt;https://www.behindthevoiceactors.com/tv-shows/Gravity-Falls/British-Bulldog/&lt;/ref&gt;
+** [[Stephen Root]] as [[Bud Gleeful]]
+** Clancy Brown
+
+* '''Casting by:'''
+** [[Sara Jane Sherman|Sara Goldberg]]
+
+==Production notes==
+{{production notes}}
+
+===Character revelations===
+*More things about [[Stan Pines]] is revealed: 
+** He was into boxing as a child and youth.
+** He hides his arrest warrants under the carpet in the Mystery Shack gift shop.
+** He was "the biggest wimp" on his school playground when he was younger.
+** He had freckles and braces as a child.
+*One of Mabel's worst nightmares is losing her cuteness.
+*[[Soos Ramirez|Soos]] has nightmares of a [[British dog man]].
+
+===Series continuity===
+*The [[Explosion muffin|explosion muffin]] that [[Robbie Valentino|Robbie]] spray painted on the water tower appears again.
+*[[Mabel]] mentions her date with [[Gideon]] in "[[The Hand That Rocks the Mabel]]."
+*The [[cloning copy machine]] from "[[Double Dipper]]" appears in Stan's office.
+*When Gideon goes to the page for summoning [[Bill Cipher]], the [[Negative Twelve Dollar Bill]] reappears again after being first shown in "[[Irrational Treasure]]."
+*Among the images that flash on Bill's body after he says that he knows "lots of things" are [[Nathaniel Northwest|Nathaniel Northwest's]] statue and [[Trembley's Cove]] from "Irrational Treasure," Stan entering the room behind the vending machine as seen in "[[Tourist Trapped]]," the broken arm of the [[Gideon-bot]] from "[[Gideon Rises]]," and the [[Gravity Falls Maximum Security Prison]], seen in "[[TV Shorts 1]]" and several episodes in Season 2.
+**Also shown is a closeup of the stamp from the [[Gravity Falls Main Title Theme|opening sequence's]] title card.
+*[[Xyler and Craz]] from Mabel's fantasy in "[[The Legend of the Gobblewonker]]" appear in this episode.
+*Memories of Stan include clips from "The Legend of the Gobblewonker," "[[The Inconveniencing]]," "Double Dipper," "Irrational Treasure," "[[The Time Traveler's Pig]]," "[[Boss Mabel]]," and "[[Land Before Swine]]."
+*Stan's time in a Colombian prison, as mentioned in "The Hand That Rocks the Mabel," is seen in his memories.
+*Stan's date with [[Lazy Susan]], an outcome of the events of "[[Dipper vs. Manliness]]," is shown.
+*Stan's [[Universe portal|secret]] behind the vending machine is addressed for the first time since "Tourist Trapped."
+*Mabel shoots the memory of Stan's safe combo into a memory from "[[Bottomless Pit!]]."
+*The beginning of Stan's relationship with [[Carla McCorkle]], previously mentioned in "[[Boyz Crazy]]," is shown.
+*Mabel's dream of having a human sized hamster ball from "The Legend of the Gobblewonker" is revisited.
+*[[Ford Pines]] is seen sitting in the stands during Stan's memory of his boxing lesson, his face hidden behind a book.
+*The swing set in front of the Mystery Shack in [[Stan Pines|Stan's]] mind later appears again in the ending credits of "[[Not What He Seems]]", and is shown to have been frequented by the Pines brothers in "[[A Tale of Two Stans]]".
+*Since Wendy is here, she must have forgiven Dipper for the events of "[[Boyz Crazy]]."
+
+===Songs featured​===
+*[[Li'l Gideon Jingle]]
+
+===Trivia===
+*'''Viewership:''' This episode was watched by 2.7 million viewers on its premiere night.&lt;ref name="ratings" /&gt;
+*This is the first 2-part episode (and the only one in Season 1).
+*This is the first Gravity Falls episode rendered in 1080p instead of 720p.
+[[File:S1e19 bill in dip dream.jpg|thumb|Bill in Dipper's dream.]]
+*In an earlier version, Bill made his appearance to Dipper in a dream.&lt;ref&gt;{{cite web |url= https://twitter.com/JurassicPitt/status/355900792370237440|title=Tweet number 355900792370237440 |author= |work=Twitter |accessdate=November 13, 2020|format=broken link}}&lt;/ref&gt;
+*In Gideon's commercial, the "Lil' Gideon Jingle," after the words Lil' Gideon's Tent o' Telepathy, MT is written instead of TM, the symbol for "trademark."
+*Before going into the kitchen to fight the bat, Dipper picks up a ''saucepan'' and a ''spoon,'' both of which are nicknames of the constellation ''the {{w|Big Dipper}}''.
+*The spell Gideon uses to summon Bill is "Triangulum, entangulum. Veneforis dominus ventium. Veneforis venetisarium." Roughly translated from Latin, it means "Triangle — I invoke you. I come to the defensive barrier of the mind. I will see the barrier destroyed."
+*Dipper chants the following to allow them to enter Stan's mind: ''{{H:title|Confidence of all|Videntus omnium}}. {{H:title|Master of minds|Magister mentium}}. {{H:title|Magnesium to man. Note, 'ad hominem' is a type of logical fallacy characterized by a personal attack during a debate|Magnesium ad hominem}}. {{H:title|Great work (of art, music, etc.)|Magnum opus}}. {{H:title|Literally: May you have the body. Legal term that refers to the requirement that a person under arrest to be brought before a judge or into court so that the evidence against them can be weighed.|Habeas corpus}}. {{H:title|A Psudo-Latinification of 'Inception [by] Nolan [is] overrated'|Inceptus Nolanus overratus}}. {{H:title|Master of minds|Magister mentium}}. {{H:title|Master of minds|Magister mentium}}. {{H:title|Master of minds|Magister mentium}}.'' Taken together, the incantation is nonsensical. See individual sentence translation by hovering your mouse over the phrase.
+*This is the second episode to end in a cliffhanger after "[[The Hand That Rocks the Mabel]]".
+*When Gideon falls to his knees and his eyes glow blue he shouts something unintelligible. When played backwards he is saying, "Backwards message! Backwards message! Backwards message! Backwards message! Backwards message!"&lt;ref&gt;{{cite web |url= http://www.youtube.com/watch?v=eMy2r81gMXU |title= Gravity falls - What Gideon says backwards in "Dreamscaperers" |accessdate=2013-07-20 |date=July 15, 2013 |work=YouTube }}&lt;/ref&gt;
+[[File:S1e19 Stan's full tattoo.png|thumb|Stan's tattoo revealed.]]
+*While remembering Stan, Bill flashes an image that matches Stan's tattoo.
+* On Bill's page in ''[[Journal 3]]'' the words "ATBASH," "CAESAR," and "A1Z26" are crossed off. These are the names of the [[List of cryptograms|ciphers]] used throughout the show.
+*Bill refers to Dipper, Mabel, and Soos as "Pine Tree," "Shooting Star," and "Question mark," which are symbols surrounding his image on his page in ''[[Journal 2]]''.
+*In Stan's mindscape, the moon looks like his magic 8-ball cane.
+*The code that Stan inputs on the vending machine in one of his memories, is different from the code seen in "Tourist Trapped" and other episodes later in the series. It consists of only four buttons in a triangle shape, while the 'real' code consists of five buttons in a bucket-like shape.
+[[file:s1e19 Jersey vultures.png|thumb|Jersey Vultures logo behind Stan.]]
+*In the memory of Stan as a child and getting bullied in the playground, just before he is hit in the face with a soccer ball, a sports team named "Jersey Vultures" is seen behind him.
+*In the memory of Stan at the movie theater, the theater is called Bijou, a reference to the Bijou film theater at The California Institute of the Arts.
+*The first view of Stan's memories where it shows many memories at an angle, the scenes show his fez without the yellow symbol.
+*Before airing on Disney Channel, the episode was leaked on July 6th, 2013.{{Citation needed}}
+*In Stan's memory of him boxing as a child, a boy is seen sitting in the bleachers reading a book. This is quite possibly [[Ford Pines]], as he is similar in appearance to his child self seen in "[[A Tale of Two Stans]]," and his face and hands are covered.
+*This is the first appearance of Stan's father, [[Filbrick Pines]].
+*When the six-fingered hand symbol appears above Bill as he gives his message before exiting Stan's mind, the symbol is a mirrored version of that which appears on the Journals' covers.
+*When Gideon summons Bill, the trees in the background look like they have eyes.
+* Originally, the plot was that Bill would enter all the characters' minds, but it was cut short to only include Stan's. Ideas that were planned for Mabel were later used for [[Mabeland]].{{Citation needed}}
+* Mabel's sweater, a sunset, is meant to represent the series' turn from a lighter series to a darker series.&lt;ref&gt;{{Cite episode|BTP}}&lt;/ref&gt;
+* The images Bill flashes in his body when he says that he knows lots of things are, in order:[[File:S1e19 bill knows lots of things.gif|thumb|"Oh, I know lots of things."]]
+** A cartoon of {{w|John F. Kennedy}}.
+** A photo of three UFOs flying.
+** A zoomed-in image of the {{w|Aztec calendar}}.
+** An image of [[Journal 3]].
+** A NASA lunar lander on the moon next to the American flag.
+** A zoomed in image of one of the universal portal pages of the journals.
+** A close up of a skull next to a lit candle.
+** {{w|Stonehenge}}.
+** The {{w|Pyramids of Giza}}.
+** Stan entering the secret code in the [[vending machine]].
+** The bigfoot-like creature from the [[Gravity Falls Main Title Theme|main title theme]].
+** Part of the [[Zodiac]].
+** An enlarged image of a crop circle.
+** [[Trembley's Cove]] from "[[Irrational Treasure]]."
+** [[Nathaniel Northwest|Nathaniel Northwest's]] statue.
+** A zoomed in image of the stamp from the main title.
+** Three gauges from the [[underground laboratory]].
+** The broken arm of [[Gideon-bot]] from "[[Gideon Rises]]."
+** The [[Gravity Falls Maximum Security Prison]].
+** Then it repeats the UFOs and the Aztec calendar.
+
+* We do not hear the last two numbers to the code of Stan's safe. The first time is when Soos closed the door of the memory with Stan inputting the code to the safe, and the second is when Mabel blasts the door to Stan's memory of him inputting the code from his hand.
+
+* Mabel calls Bill "isosceles monster". In the book [[Dipper and Mabel and the Curse of the Time Pirates' Treasure!: Select Your Own Choose-Venture]], it is strongly implied by the [[Axolotl|Axolotl's]] poem about Bill that he's an equilateral triangle: the first verse says "sixty degrees that come in threes", and equilateral triangles have three internal angles of 60° each.&lt;ref&gt;{{Cite book|DAMATCOTPTSYOCV}}&lt;/ref&gt; This would mean that Mabel is correct, since all equilateral triangles are isosceles, according to the modern definition in which an isosceles triangle is one that has ''at least'' two equal sides.
+
+===Cryptograms===
+[[File:S1e19 The Shack in Stan weird perception.png|thumb]]
+*Stan's mindspace version of the Mystery Shack has "'''PBVWHUB VKDFN'''" over the main entrance, which is a [[List of cryptograms#Caesar ciphers|caesar cipher]] for "'''MYSTERY SHACK'''."
+*In front of Stan's mindscape version on the Mystery Shack is a [[Pitt Cola]] machine that has "'''SLWW'''" written on it, which is a Caesar cipher for "'''PITT.'''"
+*The top of the dreamscape Shack has a broken off sign that says "'''OAUVG'''." Once decoded it reads "'''MYSTE'''." However, instead of the usual three letters used in most of the show's caesar cipher, it is decoded using only two letters back.
+*In one shot of the hallways in the mindscape Mystery Shack in the [[:File:S1e19 Elle Michalka bg2.jpg|production art]], "'''EWTUG AQW OCTKNAP'''" is carved into a wall. Decoding it using two letters back translates to "'''CURSE YOU [[List of unseen characters#Marilyn|MARILYN]]'''." However, in the actual episode, this message is edited out.
+[[File:S1e19 To be continued 2.png|thumb]]
+*During the end credits of this episode, there is a cryptogram that reads''' "20-15 2-5 3-15-14-20-9-14-21-5-4..."''' Once decoded, it reads '''"TO BE CONTINUED...'''"
+**The original cryptogram was supposed to be "'''NEXT WEEK: XYLER AND CRAZ'S BODEXCELLENT RADVENTURE'''."&lt;ref&gt;{{cite web |url=http://www.reddit.com/r/gravityfalls/comments/1kgq85/i_am_alex_hirsch_creator_of_gravity_falls_ask_me/cbosfwe |title=I am Alex Hirsch, creator of Gravity Falls. Ask me anything! |work=Reddit |date=August 16, 2013}}&lt;/ref&gt;
+***This is a reference to the film, ''{{w|Bill and Ted's Excellent Adventure}}''.
+*[[:File:S1e19 Bill page.png|In yellow]] behind Bill Cipher's name is a message that reads, "{{ASC|L|I|A|R|Space|M|O|N|S|T|E|R|Space|S|N|A|P|P|Y|Space|D|R|E|S|S|E|R}}." Once decoded, it reads, "'''LIAR MONSTER SNAPPY DRESSER'''."
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Episodes}}
+
+[[de:Gideon-Land (Teil 1)]]
+[[es:Fuga de ensueño]]
+[[ru:Пленники разума]]
+[[nl:Droomverkenners]]
+[[pt-br:Escapando dos Sonhos (Parte 1)]]
+[[bg:Мечта-Пейзажист]]
+[[Category:Episodes]]
+[[Category:Season 1 episodes]]
+[[Category:Citations needed]]
+[[Category:Episodes animated by Rough Draft Korea]]</text>
+      <sha1>db92j5vvabe3hc42wfzy233fcquc1xx</sha1>
+    </revision>
+  </page>
+</mediawiki>

@@ -1,0 +1,95 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Mind control ties</title>
+    <ns>0</ns>
+    <id>129198</id>
+    <revision>
+      <id>571026</id>
+      <parentid>544401</parentid>
+      <timestamp>2020-11-11T17:32:36Z</timestamp>
+      <contributor>
+        <username>Peacexfreedom</username>
+        <id>4854965</id>
+      </contributor>
+      <comment>Adding references header manually.</comment>
+      <origin>571026</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2196" sha1="ivo74bzc1xsr9gj6z8p79rzcr1l4n3f" xml:space="preserve">{{Object
+|name        = {{PAGENAME}}
+|image       = S2e14 mind control ties.jpg
+|type        = Ties
+|first       = [[The Stanchurian Candidate]]
+|last        =
+|times       = 1
+}}
+
+'''Mind control ties''' are highly advanced mind control devices created by [[Ford Pines]]. One is worn by the person being mind-controlled, while the other is worn by the controller, with the wearer of the former being forced to mimic the words and movements of the controller.
+
+==History==
+Sometime before the events of the [[Gravity Falls (TV series)|series]], Ford created the ties during his time at Backupsmore University as part of a government-funded assignment regarding "political persuasion." His prototype won first prize and was given over to the masters of [[Wikipedia:United States presidential election, 1980|presidential election]] candidate [[Wikipedia:Ronald Reagan|Ronald Reagan]]. Though they never gave the original ties back to Ford, he kept a few other pairs.&lt;ref&gt;{{Cite book|GFJ|Magic Items}}&lt;/ref&gt;
+===Season 2===
+In "[[The Stanchurian Candidate]],"
+Ford gives the ties to [[Dipper Pines|Dipper]] after he tells him that [[Stan Pines|Stan]] isn't doing well in the [[Gravity Falls, Oregon|town's]] mayoral election. To convince Stan to use the tie, the twins lie to him, saying that it's his "lucky tie." Dipper and Mabel proceed to use the tie on Stan in order to steer his campaign the right way, making him immensely popular amongst the townspeople. However, on the final day of the election, Stan decides to not wear the other mind control tie, and after Dipper gets angry and reveals the true nature of the ties, Stan bolts out of [[Greasy's Diner]] in anger. The twins use the ties one last time with [[Soos Ramirez|Soos]] in order to try and ensure [[Bud Gleeful]] doesn't win, only to be discovered by Bud, and Gideon, who was possessing him at the time, behind the curtain, ruining their plan. What became of the ties afterward is unknown.
+
+==Sightings==
+{{Appear|214}}
+==References==
+{{Reflist}}
+{{Objects}}
+
+[[ru:Галстук контроля разума]]
+[[es:Corbatas Controla-Mentes]]
+[[Category:Season 2 objects]]
+[[Category:Technology]]
+[[Category:Supernatural objects]]</text>
+      <sha1>ivo74bzc1xsr9gj6z8p79rzcr1l4n3f</sha1>
+    </revision>
+  </page>
+</mediawiki>

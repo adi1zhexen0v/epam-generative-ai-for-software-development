@@ -1,0 +1,265 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Society of the Blind Eye</title>
+    <ns>0</ns>
+    <id>101098</id>
+    <revision>
+      <id>611898</id>
+      <parentid>611751</parentid>
+      <timestamp>2026-07-25T22:06:33Z</timestamp>
+      <contributor>
+        <username>JaxonMango99</username>
+        <id>52772037</id>
+      </contributor>
+      <origin>611898</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="24765" sha1="kokpangvew6sl70qwvfokmhfdug2aor" xml:space="preserve">{{For|the episode|the group|[[Blind Eye Society]]}}
+{{Episode
+|season        = 2
+|number        = 7
+|image         = S2e7 the society of losers.png
+|code          = 618G-207&lt;ref&gt;{{cite web |url=http://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?v1=29&amp;ti=26,29&amp;Search_Arg=disney%20gravity%20falls&amp;Search_Code=TALL&amp;CNT=25&amp;PID=qjY5DHH3yGhM4ileJA1PyK-dMTbv&amp;SEQ=20150808123623&amp;SID=1 |title=DISNEY GRAVITY FALLS : 2-07, SOCIETY OF THE BLIND EYE. |accessdate=August 8, 2015 |date=November 5, 2014}}&lt;/ref&gt;
+|written       = [[Matt Chapman]]&lt;br /&gt;[[Alex Hirsch]]&lt;br /&gt;'''Additional Written Material by'''&lt;br /&gt;[[Zach Paez]]
+|storyboards   = [[Sage Cotugno]]&lt;br /&gt;[[Sunil Hall]]&lt;br /&gt;[[Chris Houghton]]&lt;br /&gt;Luke Weber&lt;br /&gt;[[Vaughn Tada]]
+|directed      = [[Sunil Hall]]
+|aired         = October 27, 2014 (Disney XD)&lt;ref name="MediaNet"&gt;{{Cite web |url = http://www.disneyabcpress.com/disneyxd/shows/gravity-falls/episodes/society-of-the-blind-eye/ |title = Society of the Blind Eye |accessdate = April 16, 2015 |publisher = Disney–ABC Television Group|archiveurl=https://web.archive.org/web/20150316233602/https://www.disneyabcpress.com/disneyxd/shows/gravity-falls/episodes/society-of-the-blind-eye/|archivedate=March 16, 2015}}&lt;/ref&gt;&lt;br /&gt;November 28, 2014 (Disney Channel)&lt;ref&gt;{{Cite web|url=http://affiliate.zap2it.com/tv/gravity-falls/EP01566290?aid=disn |title = WHAT'S ON DISNEY CHANNEL|publisher = Disney|accessdate= November 14, 2020|format=broken link}}&lt;/ref&gt;
+|ratings       = 1.0&lt;ref&gt;{{Cite web |url = http://www.tvmediainsights.com/monday-final-nationals-respectable-return-2-broke-girls-cbs-watched-espn-monday-night-football-since-2010/ |title = Monday Final Nationals |last=Pucci|first=Douglas|date = October 29, 2014 |publisher = Cross-MediaWorks|accessdate= November 14, 2020|archiveurl=https://web.archive.org/web/20141031191506/https://www.tvmediainsights.com/monday-final-nationals-respectable-return-2-broke-girls-cbs-watched-espn-monday-night-football-since-2010/|archivedate=October 31, 2014}}&lt;/ref&gt;&lt;ref name="ratings"&gt;{{cite web |url= http://thefutoncritic.com/ratings/2014/10/28/disney-xds-star-wars-rebels-posts-series-high-in-kids-6-11-and-gravity-falls-scores-ratings-high-in-boys-6-11-377311/20141028disneyxd02/|title= Disney Channel press release|work= The Futon Critic|author= |accessdate= November 14, 2020|date= October 28, 2014}}&lt;/ref&gt;
+|international = {{Expand|November 15, 2014 (Disney XD Canada)|December 11, 2014 (UK &amp; Ireland)|January 23, 2015 (Russia)|January 25, 2015 (Romania, Bulgaria)|February 15, 2015 (Latin America)|February 17, 2015 (Mexico)|February 22, 2015 (Poland)|February 28, 2015 (Switzerland)|March 7, 2015 (Germany)|June 6, 2015 (Turkey)|March 28, 2015 (Czech Republic, Hungary, Asia)|April 12, 2015 (Portugal)|June 5, 2015 (Japan)|June 16, 2015 (Italy)|August 8, 2015 (Spain)}}
+|previous      = [[Little Gift Shop of Horrors]]
+|next          = [[Blendin's Game]]
+}}{{Transcript}}
+"'''{{PAGENAME}}'''"&lt;ref name="MediaNet" /&gt; is the seventh episode of the [[Season 2|second season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]'' and the 27th episode overall. It premiered on October 27, 2014 on Disney XD.&lt;ref name="MediaNet" /&gt;
+
+==Official overview==
+&lt;!--- PLEASE READ: Overviews are taken verbatim from Disney Channel press releases. Please do not edit this. ---&gt;
+The kids, alongside with [[Old Man McGucket|Old Man McGucket's]] help, discover there is a [[Blind Eye Society|secret society]] in [[Gravity Falls, Oregon|Gravity Falls]].&lt;ref name="MediaNet" /&gt;
+&lt;!---  Please do not edit this. ---&gt;
+
+==Synopsis==
+The episode begins with [[Lazy Susan]] finishing up for the night at her workplace, [[Greasy's Diner]]. While walking home, she comes across [[Gnomes#Jeff|Jeff]] and the other [[gnomes]] as they steal a pie off a windowsill, and she is understandably shocked. Before she can use a payphone to report the strange phenomenon she's just witnessed, a robed man appears from nowhere and drags her away screaming into the night, while the gnomes proceed to steal her pie.
+
+[[File:S2e7 old man mcgucket wrote the journals?!.png|thumb|left|Connecting the dots.]]
+Back at the [[Mystery Shack]], [[Dipper Pines|Dipper]] once again trying to discern the identity of the author of ''[[Journal 3]]''. But [[Mabel Pines|Mabel]] is more focused on a message she just received from her former crush and pen pal, [[Mermando]]. However, she is devastated to learn that he is to be wed in an arranged marriage to the [[Queen of the Manatees]] in order to prevent an undersea Civil War. Disheartened, she reflects on how all of her summer crushes ([[Gnomes|Norman]], [[Gideon Gleeful]], [[Sev'ral Timez]], and [[Gabe Benson]]) have ended in failure. Dipper empathizes with her in the fact that he's failed to find any solid clues, but the two then notice that the smashed [[laptop]] bears the insignia "McGucket Labs." It seems unlikely, but after connecting several clues gathered over the summer, the duo conclude Old Man McGucket is the most likely writer of the journals.
+
+Meanwhile, [[Wendy Corduroy|Wendy]] finds herself plagued by the latest summer chart-topper, "[[Straight Blanchin']]" despite [[Soos Ramirez|Soos']] insistence that it's a good song. Dipper and Mabel collect the two and they rush over to McGucket's junkyard to confront him with the evidence. He is confused by their assertions and argues that he's never done anything worthwhile in his life. He claims amnesia to everything before the year 1982, but as Dipper flips through pages in the journal he is triggered by the page on [[Blind Eye Society|the Society of the Blind Eye]]. McGucket remembers the Blind Eye and panics, he talks about robes, men, his mind, they did something but McGucket doesn't remember it, Dipper thinks that McGucket discovered something he wasn't supposed to know and someone or something erased his memory.
+
+[[File:S2e7 hall of the forgotten.png|thumb|The Hall of the Forgotten.]]
+Based on a [[Gravity Falls Gossiper|newspaper clipping]], the five of them head to [[Gravity Falls Museum of History]], the earliest thing McGucket can remember, for some answers. They uncover a secret entrance in the eye exhibit through a fireplace to the Blind Eye Society's hideaway. And arrive just in time to see Lazy Susan having her mind erased of her memories of the gnomes by the society. The [[Memory erasing gun|ray gun]] used for the process stores the removed memory in a [[Memory Canister|glass tube]] which is then sent to "The Hall of the Forgotten" via a pneumatic tube. Once the meeting adjourns, Dipper, Soos, and McGucket go in search of the memory cache in the Hall, while Wendy and Mabel stay to make sure the society members don't return. When Dipper's group finds it they realize that the society has been removing the whole town's memories every time something supernatural occurs. Back in the meeting hall, Mabel and Wendy discuss Mabel's romantic troubles. Wendy tells her to put her worries out of her head and forget about guys which inspires Mabel to remove the memories using the ray gun so she won't feel sad anymore.
+
+[[File:S2e7 tied up gang.png|thumb|left|The gang captured.]]
+McGucket finds his [[memory tube]] in a place of honor in the Hall, but when he removes it, an alarm is triggered. McGucket manages to hide from the society members who give chase, but the rest are caught. The members reveal their identities as some of the townspeople and the reason for their organization: Because of Gravity Falls' higher-than-normal supernatural occurrences, the populace was tormented by existential questions and disturbing possibilities. The Society took it upon themselves to help the citizens forget the otherworldly phenomena using the memory-erasing device. Thus, the townspeople live in a state of blissful ignorance, albeit with some minor side effects... As an added benefit as a member of the society, they also use the gun to erase other unpleasant memories and troubles on themselves. The leader of the cult, [[Blind Ivan]], then intends to use the gun on the children, but McGucket appears and rescues them. After a minor struggle between the groups, Ivan is in range to wipe everyone's memories. McGucket jumps in front of Dipper and takes a full blast, but it has no effect on him as his mind was damaged long ago. He headbutts Ivan, the gang gets McGucket's memory canister and the ray gun and tie up the members. Dipper wipes the society members' minds of their organization and everyone leaves believing that they spent the evening at the museum's "Gold Miner Appreciation Night." Mabel gives Ivan a new identity as a happy banjo troubadour. 
+
+[[File:S2e7 day 74.png|thumb|A younger McGucket slowly loses his mind.]]
+The five watch McGucket's memories and learn that he was a genius scientist. After collaborating for a year with a visiting researcher, the [[Ford Pines|author of the journals]], on building a [[Universe portal|machine]] which was supposed to help all mankind. However, something went wrong and he quit, but then he became haunted with the memory of what he'd done. So, McGucket invented the ray gun and wiped his own memories of the project. Further memories show that ''he'' created the Blind Eye Society and subsequently became addicted to the effects of the memory ray, continuing to wipe his memories for every disturbing incident, problem, and mistake he came across rather than face his experiences, warping his mind a bit more each time. His overuse of the ray gun caused his mind to deteriorate until he had become insane and unable to remember anything from the last thirty years. The last part of his memories shows him speaking in [[wikipedia:Atbash|atbash]] and forming a [[Bill Cipher|triangle]] around his eye with his fingers.
+
+Mabel apologizes to McGucket having to face what he learned, but he states that he's happy to have regained the memories of his past, even if they were painful so that he can continue on with his future. Wendy asks whether Mabel really wants to erase her memories of her crushes. Mabel follows McGucket's example and posits that it's better to hold onto her experiences and learn from them than to deny them. On the car ride back home, Dipper questions whether McGucket can remember who the author he worked with is. McGucket postulates that the memories will return eventually, but for now, they're too blurry. At the same time, Wendy notes that the adventure helped her forget about "Straight Blanchin'" but when Soos starts up his truck, the song is playing on the radio, much to Wendy's irritation. Meanwhile, [[Stan Pines|Grunkle Stan]] continues to work in secret on the enigmatic machine beneath the Mystery Shack, accidentally cutting his right hand on a flying pipe in the process. He bandages his hand while stating that he "doesn't care how dangerous it is" and that he's going to pull off his plans, and no one is going to get in his way. While this happens, a framed photo of Dipper and Mabel from across the lab window comes into focus.
+
+==Credits==
+*'''Written by:'''
+**[[Matt Chapman]]
+**[[Alex Hirsch]]
+
+*'''Directed by:'''
+**[[Sunil Hall]]
+
+*'''Storyboards by:'''
+**[[Sage Cotugno]]
+**[[Sunil Hall]]
+**[[Chris Houghton]]
+**[[List of Gravity Falls Staff|Luke Weber]]
+**[[Vaughn Tada]]
+
+*'''Additional Written Material by:'''
+**[[Zach Paez]]
+*'''With the Voice Talents of:'''
+**[[Kristen Schaal]] as [[Mabel Pines]]
+**[[Jason Ritter]] as [[Dipper Pines]]
+**[[Alex Hirsch]] as [[Stan Pines]], [[Soos Ramirez]] and [[Old Man McGucket]]
+**[[Jennifer Coolidge]] as [[Lazy Susan]]
+**[[T.J. Miller]] as [[Robbie Valentino]]
+**[[Linda Cardellini]] as [[Wendy Corduroy]]
+**[[Stephen Root]] as [[Bud Gleeful]]
+**[[Peter Serafinowicz]] as [[Blind Ivan]]
+
+*'''Additional Voices:'''
+**Matt Chapman
+**Jennifer Coolidge
+**Alex Hirsch as [[Gnomes#Jeff|Jeff]] and [[Sprott]]
+**T.J. Miller
+**[[Michael Rianda]] as [[Lee]]
+**[[Kevin Michael Richardson]] as Lil Bigg Dawgg and [[Tats]]
+
+*'''Casting by:'''
+**[[Sara Jane Sherman]]
+
+==Production notes==
+{{production notes|2}}
+
+===Character revelations===
+*Lazy Susan's full name is revealed to be Susan Wentworth.
+*[[Old Man McGucket|McGucket]] can communicate through hamboning.
+*Mabel can burp the entire alphabet.
+*Soos thought Mabel's name was "Maple" for the first half of the summer.
+*Mabel only loves half of her stuffed animals, a fact she is ashamed of.
+*[[Dipper]] sometimes uses large words to seem smart, even though he doesn't know what they mean.
+*Wendy is incredibly stressed 24/7 due to her family.
+*McGucket worked as a research assistant to the [[Ford Pines|author]] of the journals.
+*[[Toby Determined]], [[Tats]], [[Bud Gleeful]], [[Sprott]], [[woodpecker guy]], [[Unnamed woman in blue|the woman in blue]] and [[Unnamed man in pink|man in pink]] (along with possibly several others) are all part of the Blind Eye Society. Old Man McGucket was also the founding member, therefore all known members have appeared before on the show with the exception of [[Blind Ivan]] (which he even pointed out).
+*McGucket's middle name is "Hadron."
+
+===Series continuity===
+*The number [[618]] can be seen once again. In the memory where Old Man McGucket got his hat, the bottom left corner of the TV says, "DAY 618."
+*The [[List of cryptograms|cryptograms]] at the end of "[[Gideon Rises]]" and the ''[[Shorts#Dipper's Guide to the Unexplained|Dipper's Guide to the Unexplained]]'' [[shorts]] reference the society.
+*The society's symbol, a crossed-out eye, appeared in graffiti in "[[The Golf War]]" and "[[Soos and the Real Girl]]."
+**It's demonstrated at the start of the episode that the Society leave the graffiti behind whenever they take someone to have their memories erased.
+*The [[Lefty robot]] appears on Dipper's bulletin board as a suspect for being the author, along with the note "EXPLODED," referencing his destruction in the short "[[Lefty]]."
+*The [[Summerween Superstore worker]] appears on Dipper's bulletin board as a suspect for being the author, along with the note "HATES US," referencing the incident in "[[Summerween]]."
+*Mermando sends Mabel another bottled message as he does in "[[The Deep End]]."
+*Mabel mentions her past romances during the summer, including:
+**[[Gnomes|Norman]] from "[[Tourist Trapped]]," who was revealed to be gnomes.
+**[[Gideon Gleeful]] from "[[The Hand That Rocks the Mabel]]," whom she deems to be a "child psycho."
+**[[Gabe Benson]] from "[[Sock Opera]]," whose poster is vandalized by Mabel and company.
+**[[Sev'ral Timez]] from "[[Boyz Crazy]]," whose poster can be seen on a bulletin board hanging in the museum.
+*Dipper mentions the destruction of the laptop from "Sock Opera."
+*[[Tate McGucket]] appears on a newspaper clipping offering no comment on his father's behavior, referencing their troubled relationship seen in "[[The Legend of the Gobblewonker]]."
+*Soos' license plate, "FIXINIT1," is a reference to his self-produced series of shorts and computer password in "[[Soos and the Real Girl]]."
+[[file:S2e7 forboding.png|thumb|A foreboding message.]]
+*[[Agent Powers]] and [[Agent Trigger|Trigger]] from "[[Scary-oke]]" can be seen when Wendy is throwing the disk out the window of Soos's truck.
+*The Gravity Falls Museum of History makes its second appearance since "[[Irrational Treasure]]."
+*Robbie mentions the events he witnessed in "[[Fight Fighters]]" to the Blind Eye Society.
+*Soos mentions the woodpecker guy's marriage that was seen in "Irrational Treasure."
+*McGucket mentions the [[Universe portal]] from "Gideon Rises" built by the author.
+*A page of ''Journal 3'' is seen documenting the [[Island Head Beast]] from the short "[[Tooth]]."
+*McGucket tents his fingers and peers through it with one eye the same way Mabel does in "Sock Opera" to indicate [[Bill Cipher]].
+*There is a piece of paper by the smashed laptop (at the beginning of the episode) with a faded drawing of Bill Cipher on it. This was seen in the same spot in "Sock Opera."
+*The ending cryptogram makes several references to events in earlier episodes:
+**"Gideon's tantrums;" in "The Hand that Rocks the Mabel" and "[[Little Dipper]]," Gideon has lashed out in anger at his father.
+**"Shandra's rejections;" Shandra Jimenez has belittled Toby Determined in both "[[Headhunters]]" and "Gideon Rises."
+**"A fear of witches;" Sprott rallies a mob in "[[The Time Traveler's Pig]]" after Mabel claims she is a witch.
+
+===Trivia===
+*'''Moral:''' While it's natural to want to forget painful or traumatic experiences, suppressing or erasing memories is never the best solution. It is important to learn about your past, even if it is painful.
+**Memories, both good and bad, also carry important lessons and growth opportunities deep down.
+*On Dipper's board, several characters can be seen. These include:
+**McGucket (With a note that says "Not likely")
+**[[Shmipper and Smabble|Shmipper]]
+**Lazy Susan
+**Toby Determined
+**The [[Lefty robot]] (with a note that says "Exploded")
+**The [[Summerween Superstore worker]] (with a note that says "Hates us")
+**An [[unnamed veteran]] (with a note that says "Weird Stache?")
+**An [[unnamed biker]]
+**An unnamed woman with a headband (with a note that says "What?")
+**Alex Hirsch (with a note that says "Who?")
+*People who have had their memories erased include:
+**[[Mrs. Gleeful]]
+**[[Pacifica Northwest]]
+**[[Robbie Valentino]]
+**Lazy Susan
+**Old Man McGucket
+**[[Preston Northwest]] (on a shelf by the altar)
+**Jeffrey Cannuck (on a shelf by the altar)
+**The members of the Blind Eye Society
+***However, [[Toby Determined]] and four other members were not with those who were tied up and shot with the Memory Gun. Along with two unidentified people, they act in the same manner as those whose minds were erased. This means either:
+****'''A)''' ''This is the result of an Animation Error''
+****'''B)''' ''His memory was erased off-screen''
+****'''C)''''' Toby is faking it and in fact, remembers '''everything''', but knows better than to show it.''
+*****At least two members of the society were not seen having their memories erased or walking out of the museum as though it happened, meaning that the society could potentially rebuild itself.
+*The procedure done to wipe people's memories performed by the Blind Eye is similar to that of the {{w|Men in Black (1997 film)|Men in Black}}.
+*As Preston Northwest and Jeffrey Cannuck's memories are on the top shelf in The Hall of the Forgotten and near McGucket's memory, it is possible that they have memories of very important events, like McGucket did.
+**This is the only time the name Jeffrey Cannuck has been mentioned in the series. His identity remains a mystery.
+*A visual representation of the {{w|Pythagorean theorem}} is on the pillars when Wendy and Mabel are discussing Mabel's summer romances.
+*It's possible that Robbie's memory of the episode "[[The Inconveniencing]]" was erased by the Society of the Blind Eye, explaining why he didn't remember Dipper in "[[Double Dipper]]."
+*The chant uttered by the members of the Society of the Blind Eye which is heard just before Lazy Susan's memories are erased is "Annuit coeptis. Novus ordo seclorum.". These phrases are in Latin, and can be found inscribed on the back of the {{w|United States one-dollar bill#Reverse of current $1 bill|$1 dollar bill}}. They roughly translate to "God has favored our undertaking." and "A new order of the ages.".
+*In the Disney Channel Asia premiere, the part where they are vandalizing Gabe's poster was shortened to only show them drawing the eye patch and the big tooth for unknown reasons.
+*All the memories erased by the Society of the Blind Eye were never eliminated.
+*This is the first time (although intentionally censored) that swearing is used within the show, as McGucket sees the effects of the memory gun.
+*McGucket finally notices the bandage in his beard for the first time.[[File:Fake Leak.jpg|thumb|The Fake Leak|122x122px]]
+*Old Man McGucket was speculated to be the author due to [[The McGucket Hoax|a leaked image]] of a younger him writing the journal, however, this episode disproves that theory.
+**It was also revealed that the [[The McGucket Hoax|"leaked image"]] was actually a fake created by [[Alex Hirsch]] to fool the viewers.
+* During storyboard reviews of the episode, the names of everyone who worked on it were listed as "Old Man (last name of person)." For example, Alex is credited as Old Man Hirsch.
+* The cup, notepad and pen that get sucked into the interdimensional portal in the credits scene previously appeared in the Season 1 Episode 10 of adult animated series "''{{w|Rick and Morty}}''", which was released 6 months earlier.
+* When the main characters discover the society's memory wiping for the first time, McGucket uses his hambone messaging system to exclaim a censored curse. When to take the symbols used in this sentence and translate it with the "Bros. Secret Code" from ''[[The Book of Bill]]'', it comes out as "Oh, Disney".&lt;ref&gt;https://www.reddit.com/r/gravityfalls/comments/1eeeqzo/mcguckets_swear_decoded_book_of_bill_spoilers/&lt;/ref&gt;
+
+=== Cut Scenes ===
+Several deleted and cut scenes from the episode were revealed in the [[Gravity Falls: The Complete Series|Complete Series Box Set]]:
+* Wendy sees that Stan has also heard [[Straight Blanchin'|Straight Blanchin]] and is singing it too, calling it catchy, later listening to it after everyone leaves for McGucket.
+* The Museum security guard is seen locking up the museum with multiple locks, only to then leave a window open which allows the gang to sneak in.
+* After having her mind erased, Lazy Susan is tricked by Blind Ivan into donating to the society.
+* One of the members expresses concerns about the society abusing their power in wiping people's minds. After hearing it, Ivan wipes everyone's mind so that they no longer have any more complaints.
+===Cryptograms===
+*The [[:File:S2e7 who did?.png|''Journal 3'' entry]] on the Blind Eye has a symbol cipher that says, "'''{{ASC|I|F|Space|M|Y|Space|S|U|S|P|I|C|I|O|N|S|Space|A|R|E|Space|C|O|R|R|E|C|T}},{{ASC|Space|T|H|I|S|Space|I|S|Space|T|H|E|Space|W|O|R|K|Space|O|F|Space|F|I|D|D|L|E|F|O|R}}{{ASC|D}}.{{ASC|Space|D|O|E|S|Space|H|E|Space|R|E|A|L|L|Y|Space|H|A|V|E|Space|T|O|Space|G|O|Space|T|O|Space}}{{ASC|S|U|C|H|Space|G|R|E|A|T|Space|L|E|N|G|T|H|S|Space|T|O|Space|F|O|R|G|E|T}}{{BSC|M}}'''" which translates to "'''IF MY SUSPICIONS ARE CORRECT, THIS IS THE WORK OF FIDDLEFORD. DOES HE REALLY HAVE TO GO TO SUCH GREAT LENGTHS TO FORGET?'''"
+[[File:S2e7 episode key.png|thumb|Key: ERASE]]
+[[File:S2e7 no one will get in my way.png|thumb]]
+*At the end of Old Man McGucket's memories, he says '''"YROO XRKSVI! GIRZMTOV'''," and forms a triangle over his eye with his fingers. He is actually speaking in Atbash, and when translated he says '''"BILL CIPHER! TRIANGLE'''," hinting that Bill Cipher may have had something to do with McGucket's past. He said this again in a few episodes later in "[[A Tale of Two Stans]]."
+*During the ending credits, there is a cryptogram that reads "'''MXNGVEECW MW SLAWW. SUL FPZSK MW SOJMRX.'''" Using the vigenère cipher, it translates to "'''IGNORANCE IS BLISS. BUT BLISS IS BORING.'''"
+**Keyword: '''ERASE''', found on the spine of the triceratops.
+[[File:S2e7 cryptogram.png|thumb|End page.]]
+*The page section revealed at the end of the episode says, "'''17-15-20-19-9-10'5 4-23-10-4-6-3-11-5, '11-15-5-5-8-19-12-12-19-20, 4-23-4-4-9-9-5'''," on the top left, "'''23 18-19-23-6 9-18 1-15-4-21-16-19-5, 23 12-15-18-19 9-18 6-19-17-6-19-4,'''" on the top right, "'''5-16-23-10-20-6-23'5 6-19-14-19-21-4-15-9-10-5, 5-9-21-15-19-4-25'5 2-15-19-1-5,'''" on the bottom left, and "'''4-16-19-5-19 23-6-19 18-9-6-17-19-4'''" on the bottom right. After using the combined cipher, it translates to "'''[[Bud Gleeful|GIDEON'S TANTRUMS]], [[Tats|MISSPELLED TATTOOS]], [[Toby Determined|SHANDRA'S REJECTIONS]], [[Woodpecker guy|SOCIETY'S VIEWS]], [[Sprott|A FEAR OF WITCHES]], [[Old Man McGucket|A LIFE OF REGRET]], THESE ARE THE THINGS THAT THEY TRY TO FORGET'''." Each of the forgotten memories corresponds to a different member of the Blind Eye Society (and one ex-Blind Eye, McGucket). The completed cipher has a similar lyrical structure to "[[w:c:20thcenturystudios:My Favorite Things|My Favorite Things]]" from the musical ''[[w:c:20thcenturystudios:The Sound of Music|The Sound of Music]]''.
+
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Episodes}}
+[[ru:Общество Слепого Глаза]]
+[[es:La Sociedad del Ojo Cegado]]
+[[nl:Het Genootschap van het Blinde Oog (aflevering)]]
+[[it:La società dell'occhio di Tenebra]]
+[[vi:Hội Mù Lòa]]
+[[pt-br:A Sociedade do Olho Cego]]
+[[bg:Общество на слепите очи]]
+[[Category:Episodes]]
+[[Category:Season 2 episodes]]
+[[Category:Episodes animated by Rough Draft Korea]]</text>
+      <sha1>kokpangvew6sl70qwvfokmhfdug2aor</sha1>
+    </revision>
+  </page>
+</mediawiki>

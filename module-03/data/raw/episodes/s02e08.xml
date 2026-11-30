@@ -1,0 +1,225 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Blendin's Game</title>
+    <ns>0</ns>
+    <id>103114</id>
+    <revision>
+      <id>614729</id>
+      <parentid>611897</parentid>
+      <timestamp>2026-10-22T07:20:19Z</timestamp>
+      <contributor>
+        <username>Septemberguyhi</username>
+        <id>58680823</id>
+      </contributor>
+      <origin>614729</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="16077" sha1="t5zyvjasak5ov5lxxk6asz7bq3eagry" xml:space="preserve">{{Episode
+|season        = 2
+|number        = 8
+|image         = S2e8 DippervsBlendin.png
+|code          = 618G-208
+|story         =
+|written       = [[Jeff Rowe]]&lt;br/&gt;[[Alex Hirsch]]
+|storyboards   = [[Emmy Cicierega]]&lt;br/&gt;[[Sage Cotugno]]&lt;br/&gt;[[Chris Houghton]]&lt;br/&gt;Luke Weber
+|directed      = [[Matt Braly]]
+|aired         = November 10, 2014 (Disney XD)&lt;ref name="medianet"&gt;{{Cite web|url = http://www.disneyxdmedianet.com/DNR/2014/Disney_XD_November_2014_Programming_Highlights.pdf|title = Disney XD November 2014 Programming Highlights|author = Disney|year = 2014|month = October|publisher = Disney XD Medianet|accessdate= November 14, 2020|format=broken link}}&lt;/ref&gt;&lt;br/&gt;January 16, 2015 (Disney Channel)
+|ratings       = 0.8&lt;ref name="ratings"&gt;{{Cite web|url = http://www.tvmediainsights.com/tv-ratings/monday-final-nationals-abc-nbc-share-victory/|title = Monday Final Nationals: ABC, NBC Share Victory|author = Pucci, Douglas|date = November 12, 2014|year = 2014|month = October|publisher = Cross-MediaWorks|accessdate= November 14, 2020|format=broken link}}&lt;/ref&gt;
+|international = {{Expand|November 23, 2014 (Disney XD Canada)|February 18, 2015 (Mexico)|February 22, 2015 (Latin America)|March 7, 2015 (Portugal)|March 8, 2015 (Germany)|April 2015 (Switzerland)|April 10, 2015 (Russia)|April 11, 2015 (Czech Republic, Hungary)|April 12, 2015 (Poland)|April 16, 2015 (UK &amp; Ireland)|April 18, 2015 (Romania, Bulgaria)|June 12, 2015 (Japan)|June 13, 2015 (Turkey)|June 17, 2015 (Italy)|August 22, 2015 (Spain)}}
+|previous      = [[Society of the Blind Eye]]
+|next          = [[The Love God]]
+}}
+{{Transcript}}
+"'''Blendin's Game'''"&lt;ref name="medianet" /&gt; is the eighth episode of the [[Season 2|second season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]'' and the 28th episode overall. It premiered on November 10, 2014 on Disney XD.&lt;ref name="medianet" /&gt;
+
+==Official overview==
+&lt;!--- PLEASE READ: Overviews are taken verbatim from Disney Channel press releases. Please do not edit this. ---&gt;
+[[Blendin Blandin|Blendin]] returns to face off with [[Dipper Pines|Dipper]] and [[Mabel Pines|Mabel]] in a futuristic battle that could trap them forever in time jail.&lt;ref name="medianet" /&gt;
+&lt;!--- Please do not edit this. ---&gt;
+
+==Synopsis==
+In the year 207̃012, Blendin Blandin escapes the [[Infinetentiary]] and is pursued by the [[Time Paradox Avoidance Enforcement Squadron]]. Invoking [[Globnar]], a futuristic gladiatorial game controlled by [[Time Baby]], upon capture, he names [[Dipper Pines|Dipper]] and [[Mabel Pines|Mabel]] as tributes to challenge him in the said arena, fueled by his hatred towards them after the events in "[[The Time Traveler's Pig]]".
+[[File:S2e8 surprise for soos.png|thumb|left|Soos' surprise birthday party.]]
+Rewind to the 21st century, in 2012, where Dipper and Mabel are in the [[Mystery Shack]] attempting to purchase Yumber Jacks from the [[vending machine]]. When the tidbit gets stuck, [[Soos Ramirez|Soos]] helps them out by doing a special "trick", opening the machine and using the candies inside to shower the twins with a "candy blizzard." Mabel tries to eat the candy without taking the wrappers off, resulting in a mistake as she chokes on the candy and spits it out quickly. Soos then puts coins in the machine to pay for the candy he just took out, explaining that he'd do anything for the Pines family. [[Stan Pines|Stan]] calls Soos over to help him scratch two places at once to which Soos happily goes, leaving his wallet behind. Dipper is reluctant to look through it, but is persuaded by Mabel, and together they pull out a membership card for [[Big Gunz Laser Tag]], emergency salami, and his license. They realize by the birth date on Soos' license that it is his birthday, and decide to throw him a surprise party. While discussing this, Mabel says that she's been waiting for a surprise party her whole life. Immediately afterwards, [[Candy Chiu|Candy]] comes over and throws some confetti over her head saying "Surprise," to which Mabel responds "Too little, too late, Chiu."
+
+Dipper and Mabel quickly throw together a surprise party with the assistance of Candy and [[Grenda Grendinator|Grenda]]. With Soos being blindfolded, Candy guides him outside, with him expecting to see a gigantic hummingbird, instead seeing a birthday party. The twins have a banner, cake flavored pizza, pizza flavored cake, and The Razz Dazzler, which is [[Toby Determined|Toby]] in a sparkly outfit dancing. Oddly, Soos becomes upset with this and sulks back inside. [[Wendy Corduroy|Wendy]] and Stan show up and notice the banner. Wendy informs the twins that Soos has always hated his birthday and neither she nor Stan know why. Stan said he petitioned the government to get that day (July 13th) removed from the calendar, but, as a result, is now banned from airplanes.
+[[File:S2e8 group standing.png|thumb|The twins meet Blendin again.]]
+The gang (Dipper, Mabel, Soos, Stan, Wendy, Candy, and Grenda) soon enough decide to go to Big Gunz Laser Tag. Everyone enters the game, but Soos stops to tie his shoe. As he does so, Dipper and Mabel run through a portal into the future and get trapped in a room made of timetanium. Blendin shows up with [[Lolph and Dundgren]] from the future and brings them to [[Globnar]]. They watch [[Globnar tributes|Globnar Tributes]] fight, and are horrified when they see one get erased from existence. They are told that if Blendin wins, then he chooses the fate of the twins (which he swore to wish they were never born) and, in addition, would be granted any wish he so desired, paradox-free. They take the [[tape measure time machine]] off of one of the time officials escorting Blendin, and travel back in time, but accidentally 10 years back to 2002. The twins dive under a bed when the three arrive in the same time period. They land in the [[Mr. Zzz's Mattresses|mattress store]], where the laser tag had been rebuilt many years later. The time device is broken, but Dipper claims he can fix it.
+[[File:S2e8 soos's birthday.png|thumb|left|Kid Soos.]]
+Dipper needs tools but is unsure of where to find them. They spot a sign for the Mystery Shack and make a run for it. On the way, they see young [[Tambry]] and young Wendy riding tricycles. Wendy whispers to her friend that Dipper is cute, and she blurts it out to which Dipper blushes. 
+
+Continuing onwards, they find a screwdriver and a 12-year-old Soos at the Mystery Shack, with food stuck in the vending machine. Mabel shows him the trick he had shown her ten years in the future. Dipper fixes the time traveling device with a screwdriver. Even when the machine is fixed, they head over to Soos' birthday party to see if this is the birthday where "all the personal biz went down."
+[[File:S2e8 time shark.png|thumb|One of the many "time"-based challenges in Globnar.]]
+At Soos' birthday party, it is learned that [[List of unseen characters#Soos' father|Soos' dad]] would constantly promise to visit his son, only to go back on his promise at the last minute every time. That year he got a postcard from him, in New Orleans, and it was the year he realized that his dad was never coming back. Dipper and Mabel develop an idea to grant Soos whatever wish he wanted if they completed and won Globnar. The twins give themselves up to Blendin and do the games. Not much of a fighting scene is given, but there is a race, chess, and a cyclops. 
+[[File:S2e8 mabel palms orb.png|thumb|left|The kids win the Time Wish.]]
+Dipper and Mabel are scratched up completely during the challenges. In the end, the final task is laser tag, much to the twins’ surprise. Dipper easily distracts Blendin by repetitively shooting his vest before the fog machine turns on, while Mabel grabs the [[Time wish|wishing orb]]. The fate decided for Blendin is that he will be spared, and as a bonus, given him his job back and also some pretty hair. They give up the wish to Soos and recommend that he wishes to see his father. Soos instead wishes for them to be cleaned up and for an [[Infinite Pizza Slice|infinite slice of pizza]]. He says that they were always there for him and that his dad was not so that they were his family. Soos throws the last postcard from his dad in the trash.
+
+The episode ends in the past with Soos picking up Blendin's screwdriver, wondering who it belongs to. Meanwhile, an angered Stan kicks the handyman, Deputy Durland, out of the Mystery Shack and quickly spots Soos, offering to give him the new job. Soos agrees and feels accepted, which explains why Soos looks up to Stan as his one true father figure.
+
+==Credits==
+*'''Written by:'''
+**[[Jeff Rowe]]
+**[[Alex Hirsch]]
+
+*'''Directed by:'''
+**[[Matt Braly]]
+
+*'''Storyboards by:'''
+**[[Emmy Cicierega]]
+**[[Sage Cotugno]]
+**[[Chris Houghton]]
+**[[List of Gravity Falls Staff|Luke Weber]]
+
+*'''With the Voice Talents of:'''
+**[[Kristen Schaal]] as [[Mabel Pines]]
+**[[Jason Ritter]] as [[Dipper Pines]]
+**[[Alex Hirsch]] as [[Stan Pines]] and [[Soos Ramirez]]
+**[[Justin Roiland]] as [[Blendin Blandin]]
+**[[Linda Cardellini]] as [[Wendy Corduroy]]
+**[[Carl Faruolo]] as [[Grenda Grendinator]]
+**[[T.J. Miller]] as [[Robbie Valentino]]
+**[[Niki Yang]] as [[Candy Chiu]]
+
+*'''Additional voices:'''
+**[[Diedrich Bader]] as [[Lolph and Dundgren|Dundgren]]
+**[[Dave Wittenberg]] as [[Lolph and Dundgren|Lolph]] and [[Time Baby]]
+**[[Matt Chapman]] as [[Abuelita]]
+**[[Gregg Turkington]] as [[Toby Determined]]
+**[[Genesis Ochoa]] as Young [[Tambry]]
+**[[Kari Wahlgren]] as [[Soos' cousins]]
+**[[Amory Watterson]] as Young [[Wendy Corduroy|Wendy]]
+
+*'''Casting by:'''
+**[[Sara Jane Sherman]]
+
+==Production notes==
+{{Production notes|2}}
+
+===Character revelations===
+*[[Blendin Blandin|Blendin]] has been serving a 10&lt;sup&gt;2&lt;/sup&gt; (100) life sentences in the [[Infinetentiary]].
+*Many revelations are learned about [[Soos Ramirez|Soos]]:
+**He has a membership to laser tag.
+**His full name is "Jesus Alzamirano Ramirez." ("Jesus" is pronounced "Hay-Soos")
+**He is an organ donor.
+**His birthday is July 13, 1990, so he is 22 years old.
+**He has two female cousins.
+**He hasn't seen his dad since he was four.
+**His keyboard was a gift from his grandmother for his 12th birthday.
+**He has hated his birthday due to his father's empty promises to come home for them in the past. 
+**He presumably told Wendy and Stan about him hating his birthday prior to the series.
+**Dipper dropping a screwdriver in the past is what led to Soos getting a job at the Mystery Shack.
+**Soos has worked at the Mystery Shack since he was 12, which is about ten years, it was also on his 12th birthday.
+*[[Toby Determined]] is a part-time professional dancer and once had a dream of dancing on Broadway.
+*Stan once petitioned the government to remove July 13th from the Gregorian calendar, consequently banning him from air travel.
+*Blendin's middle name is Blenjamin.
+*Bud Gleeful has been selling used cars for at least ten years.
+*Gideon Gleeful is at least ten years old.
+*Robbie and Thompson have known each other for at least ten years.
+*Wendy and Tambry have known each other for at least ten years.
+*The burnt tree by [[Abuelita's house]] was burnt by Lolph's laser.
+*[[Deputy Durland]] was the previous handyman at the Mystery Shack.
+**He also was revealed to have braces in his youth, just like [[Mabel Pines|Mabel]] and [[Stan Pines|Grunkle Stan]].
+*[[Gompers]] has been around the Mystery Shack for at least ten years.
+
+===Series continuity===
+*Blendin Blandin mentions the events from "[[The Time Traveler's Pig]]" and the catalyst for his revenge.
+*Stan is seen wearing the bandage from "[[Society of the Blind Eye]]."
+*[[Tats]] is shown getting his first tattoo ten years prior to the twins' arrival.
+*Mabel references Dipper's former crush on Wendy previously resolved in "[[Into the Bunker]]."
+*Stan is seen showing the wax museum from "[[Headhunters]]."
+*An exhibit highlighting Wax Sherlock Holmes from "Headhunters" is shown.
+*Soos' keyboard from "Headhunters" and "[[Double Dipper]]" is seen as a birthday gift.
+*The secret behind Soos' exploded tree (shown in "[[Soos and the Real Girl]]" and asked about in ''[[Dipper's and Mabel's Guide to Mystery and Nonstop Fun!]]'') is revealed.
+*When Blendin's camouflage suit malfunctions, the first location shown is [[Northwest Manor]], foreshadowing the events of "[[Northwest Mansion Mystery]]."
+*Another camouflage suit malfunction shows Gravity Falls during "[[Not What He Seems]]."
+*The final malfunction shows [[Glass Shard Beach, New Jersey|Glass Shard Beach]], the place where Stan and Ford grew up.
+*The music [[Toby Determined]] uses in his dance for Soos' birthday is later heard when [[Gideon]] is forced to do cute dances for [[Bill Cipher|Bill]] in the [[Fearamid]].&lt;ref name="Ep220"&gt;{{Cite episode|220}}&lt;/ref&gt;
+
+===Trivia===
+*'''Moral:''' While the "past" cannot be changed, it's important to embrace the "present" by appreciating those who care for you and being humble to any mistakes made to ensure a better "future" towards others.
+*This episode takes place on July 13th, Soos' birthday.
+**In [[Gravity Falls: Journal 3|''Journal 3'']], this episode is said to take place sometime between July 29th and August 22nd. This is a continuity error.
+*Soos' house is located on "Chambrot Drive." This is a reference to Soos' character inspiration and Alex Hirsch's friend, [[:File:The real Soos - Jesus Chambrot.png|Jẽsus Chambrot]].
+*When Stan gives Soos his job at the Mystery Shack, he sports his new fez design, rather than his old one.
+*When Dipper and Mabel are in the past Mystery Shack, there appears to be a glove with six fingers stuck on a post on the wall. This glove is similar to, or may be the same one that Stan puts on in "[[Scary-oke]]."
+*Mabel learns how to open the vending machine from Soos in the present, while Soos learned it from Mabel in the past, creating an impossible moment in time. This is known as a {{w|Causal loop#Information paradox, Jinn, bootstrap paradox|Bootstrap Paradox}}.
+*The name of the episode may be a reference to ''{{w|Ender's Game}}'', a 1985 science-fiction novel which features similar features to Globnar.
+*This episode shows how Soos got his job at the Mystery Shack.
+*Time Baby gets a redesign in this episode.
+*Michael Rianda revealed in a Twitter thread in 2021 that in an alternate ending to the episode would have had Dipper and Mabel win an orb that would show Soos visions of his future self being a great dad to his own son. The idea was pitched by [[Jeff Rowe|Jeffrey Rowe]].&lt;ref&gt;https://twitter.com/michaelrianda/status/1380609856055341056?s=20&lt;/ref&gt;
+*When Dipper and Mabel go to the Mystery Shack in the past, Stan can be heard showing off his  wax figures in the background.
+
+===Cryptograms===
+[[File:S2e8 ending code.png|thumb]]
+[[File:S2e8 Key.png|thumb|Key: CAPACITOR]]
+*During the end credits, there is a cryptogram that reads "'''FOC'T FW MVV VIBE EZBAV KF NOW KTB'K FO IHG BBAV VIBE.'''" Using the vigenère cipher, it translates to "'''DON'T DO THE TIME CRIME IF YOU CAN'T DO THE TIME TIME.'''"
+**Keyword: '''CAPACITOR''', found on the ticker behind a statue of Time Baby in the cold open.
+[[File:S2e8 end page.png|thumb|End page.]]
+*The page section revealed at the end of the episode says, "'''14-9-15-10 4-16-19 4-15-11-19 8-23-6-23-20-9-26 23-2-9-15-20-23-10-21-19 19-10-18-9-6-21-19-11-19-10-4 5-7-3-23-20-6-9-10!'''" (top), "'''17-6-19-23-4 16-9-3-6-5!'''" (middle right), "'''5-9-12-15-20 22-19-10-19-18-15-4-5!'''" (bottom left), and "'''5-15-17-10 3-8 25-19-5-4-19-6-20-23-25!'''" (bottom right). After using the combined cipher, it translates to "'''JOIN THE TIME PARADOX AVOIDANCE ENFORCEMENT SQUADRON! GREAT HOURS! SOLID BENEFITS! SIGN UP YESTERDAY!'''"
+{{Clear}}
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Episodes}}
+
+[[ru:Игра Блендина]]
+[[es:El Juego de Blendín]]
+[[nl:Het Spel van Mono]]
+[[de:Der Zeitwunsch]]
+[[it:Il Compleanno di Soos]]
+[[pt-br:O Jogo de Blendin]]
+[[bg:Играта на Бленд]]
+[[Category:Episodes]]
+[[Category:Season 2 episodes]]
+[[Category:Episodes animated by Rough Draft Korea]]</text>
+      <sha1>t5zyvjasak5ov5lxxk6asz7bq3eagry</sha1>
+    </revision>
+  </page>
+</mediawiki>

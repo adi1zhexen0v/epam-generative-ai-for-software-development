@@ -1,0 +1,304 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Old Man McGucket</title>
+    <ns>0</ns>
+    <id>4290</id>
+    <revision>
+      <id>614926</id>
+      <parentid>614822</parentid>
+      <timestamp>2026-11-22T22:03:56Z</timestamp>
+      <contributor>
+        <username>OldieMC</username>
+        <id>51519088</id>
+      </contributor>
+      <minor/>
+      <origin>614926</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="32402" sha1="ao2j1btmtlceimzvxb4cshdzq68e8mg" xml:space="preserve">{{Character
+|name        = Fiddleford McGucket
+|featured = yes
+|image       = S1e14 if you survive.png
+|first       = [[The Legend of the Gobblewonker]]
+|last        = [[Weirdmageddon 3: Take Back The Falls]]
+|voice       = [[Alex Hirsch]]
+|inspiration = {{w|Steve Jobs}} (before insanity)
+|fullname    = Fiddleford Hadron McGucket&lt;ref name="Ep111"&gt;{{cite episode|111}}&lt;/ref&gt;&lt;ref name="Ep207"&gt;{{Cite episode|207}}&lt;/ref&gt;
+|alias       = Old Man McGucket&lt;br&gt;Possum Breath&lt;ref&gt;{{cite episode|220}}&lt;/ref&gt;&lt;br&gt;F&lt;ref&gt;{{Cite web |url = https://twitter.com/_AlexHirsch/status/713139863659216896 |title = Tweet Number 713139863659216896 |accessdate = |author = [[Alex Hirsch|Hirsch, Alex]] |date = March 24, 2016 |quote = A sneak peek inside the secrets of Gravity Falls canon Journal #3, in bookstores this summer! #TopSecret }}&lt;/ref&gt;&lt;br&gt;McSuckit
+|birthday    = 50s&lt;ref name="Ep212"&gt;{{Cite episode|212}}&lt;/ref&gt;
+|occupation  = Research assistant (former)&lt;br&gt;Part-time inventor&lt;ref name="Ep114"&gt;{{Cite episode|114}}&lt;/ref&gt;
+|alliance    = [[Blind Eye Society]] (former) Fiddleford Computermajigs (former)
+|goal        = To gain attention (former)&lt;ref name="Ep102"&gt;{{Cite episode|102}}&lt;/ref&gt;&lt;br&gt;To regain his memory (fullfilled)&lt;ref name="Ep207" /&gt;
+|home        = [[Northwest Manor]]&lt;br&gt;[[Gravity Falls Junkyard]] (former)&lt;ref name="Ep103"&gt;{{Cite episode|103}}&lt;/ref&gt;&lt;br&gt;{{w|Palo Alto, California}} (former)&lt;ref&gt;{{Cite episode|212}}&lt;/ref&gt;&lt;br&gt;Tennessee (former)
+|family      = Unnamed raccoon wife&lt;br&gt;[[List of unseen characters#Emma-May Dixon|Emma-May Dixon]] (ex-wife)&lt;ref&gt;{{cite episode|102}}&lt;/ref&gt;&lt;ref name="TM"&gt;{{Cite web |url=https://partners.disney.com/shmeb-you-unlocked/book-7|title=Shmeb You Unlocked: Book 7|accessdate=July 27, 2018 |archiveurl= https://web.archive.org/web/20201114180237/https://partners.disney.com/shmeb-you-unlocked/book-7|archivedate= 2020-11-14}}&lt;/ref&gt;&lt;br&gt;[[Tate McGucket]] (son)&lt;br&gt;Thistlebert McGucket (cousin)&lt;ref&gt;{{Cite book|GFJ|Expedition!}}&lt;/ref&gt;
+|pets        = Unnamed baby alligator&lt;ref name="Ep103" /&gt; 
+|friends     = {{Expand|[[Ford Pines]] |[[List of unseen characters#Ernie|Ernie]] (former)&lt;ref&gt;{{Cite episode|102}}&lt;/ref&gt;|[[Dipper Pines]]|[[Mabel Pines]]|[[Stan Pines]]|[[Soos Ramirez]]|[[Wendy Corduroy]]}}
+|minions     =
+|enemies     = [[Blind Ivan]]&lt;br&gt;[[Lee]]&lt;br&gt;[[Nate]]&lt;br&gt;[[Bill Cipher]]
+|likes       = Jigging&lt;ref name="Ep110"&gt;{{Cite episode|110}}&lt;/ref&gt;&lt;br&gt;Attention&lt;ref name="Ep102"&gt;&lt;/ref&gt;&lt;br&gt;[[Sev'ral Timez]]&lt;ref&gt;{{Cite episode|117}}&lt;/ref&gt;&lt;br&gt;Musical spoons&lt;br&gt;[[Baron Num Nums High Flyin' Beans]]&lt;ref name="constellations"&gt;{{Cite book|GFJ|Favorite Constellations}}&lt;/ref&gt;
+|dislikes    = Being ignored&lt;br&gt;People making fun of him&lt;ref name="Ep102"&gt;&lt;/ref&gt;&lt;br&gt;Society of the Blind Eye
+|powers      = Building robots&lt;ref name="Ep102"&gt;&lt;/ref&gt; and Computers
+|weapons     =Stick&lt;br&gt;Banjo
+|quote       = "I've seen it! I've seen it again! It's the Gravity Falls Gobblewonker! Come quick before it scrabdoodles away!" &lt;ref name=Ep102 /&gt;
+|fate        = Regained his sanity, becomes friends with Ford again, became rich, and moved into [[Northwest Manor]] ("McGucket's Hootenanny Hut!!" )
+|signature   = [[File:McGucket signature.png|center|120px|link=]]
+}}'''Fiddleford Hadron "Old Man" McGucket''' is an old, deranged hillbilly who lived at the [[Gravity Falls Junkyard]] and now lives at [[Northwest Manor]] (now known as "McGucket's Hootenanny Hut!!"). He is also an occasional ally of [[Dipper Pines|Dipper]] and [[Mabel Pines]]. Once a brilliant inventor who worked alongside [[Ford Pines|Stanford Pines]] and founded the [[Blind Eye Society]], excessive memory wipes have left him in his current state of hopeless psychosis, although he has become more sane and normal following the events of "[[Society of the Blind Eye]]". 
+
+He represents the pair of spectacles-resembling symbol associated with the [[The Bill Cipher Zodiac|Bill Cipher Zodiac]], since he represents someone who is a scholar.
+
+==History==
+===Early life===
+Fiddleford McGucket grew up poor on a hog farm in Tennessee.&lt;ref name="backstory" /&gt;&lt;ref name="constellations" /&gt;
+
+In the mid-1970s, Fiddleford attended [[Backupsmore University]], where he befriended [[Ford Pines]], who perceived Fiddleford to be a "young but brilliant mechanic." Following his graduation, Fiddleford took up residency in Palo Alto, California, where he established "Fiddleford Computermajigs," a self-employed personal computers business. In the midst of his work, he received contact from Ford, who sought his mechanical genius in constructing a [[Universe portal|transuniversal poly-dimensional metavortex]] beneath his [[Mystery Shack|home]] in [[Gravity Falls, Oregon]]. Albeit with hesitation as to whether the device would be feasible to construct, Fiddleford agreed, leaving his wife [[List of unseen characters#Emma-May Dixon|Emma-May]] and their young son [[Tate McGucket|Tate]] behind to set out for the sleepy hamlet.&lt;ref name="backstory"&gt;{{Cite book|GFJ|My Assistant}}&lt;/ref&gt;[[File:S2e12 fiddle is pulled.png|thumb|right|Things go wrong as Fiddleford is pulled into the portal.]]
+From then on, Fiddleford acted as Ford's research assistant, aiding him in his studies and in building contraptions such as the Universe Portal and some machinery in the underground [[Bunker|bunker]]. Though Ford was annoyed by his tobacco chewing, banjo playing and hamboning, he considered him an invaluable partner.&lt;ref name="backstory" /&gt;
+
+One day, while returning from an expedition to the crashed [[Crash Site Omega|Flying saucer]], Ford and Fiddleford stopped to observe a sleeping [[Gremloblin]]. After Ford drew a picture of it, it unexpectedly woke up and attacked Fiddleford, staring him in the eyes and forcing him to see his worst nightmare.&lt;ref name="Gremloblin"&gt;{{Cite book|GFJ|The Gremloblin}}&lt;/ref&gt; Though Ford was able to rescue Fiddleford, the encounter left the latter deeply scarred. Determined to return his sanity and eradicate the experience from his mind, he utilized his genius ability to invent a [[Memory erasing gun|memory erasing gun]], permanently relieving him of his nightmares. He continued to use the memory gun throughout his remaining time with Ford, and it is implied that he even used the gun on Ford himself after he complained of Fiddleford's reliance on it.&lt;ref name="Memory"&gt;{{Cite book|GFJ|Memory Gun}}&lt;/ref&gt;
+
+Throughout the construction of Ford's greatest scientific achievement, Fiddleford was given access to his laboratory hidden beneath the [[Gravity Falls Forest|forest]], where he utilized one of his functioning prototype [[Laptop|laptops]] to aid in the ongoing research and development of the [[Universe portal|portal]]. The night before testing the machine, Fiddleford expressed his concerns to Ford about the portal's stability, suggesting that Ford publishes his research as a thesis and forget the portal, to which Ford, already manipulated by [[Bill Cipher]] into distrusting Fiddleford's motives and intentions, angrily refused. The following day, on January 18, 1982, Ford and Fiddleford performed their first trial with the active machine, which quickly went awry as the dummy placed into the portal dragged Fiddleford along with it. Though his experience within the device was brief (as Ford had rescued him shortly thereafter), Fiddleford returned horrified with the visions he had endured while inside (specifically, Bill removing his exoskeleton to feed)predicting that [[Weirdmageddon (event)|an apocalyptic catastrophe]] would occur should the portal reach its full potential. This was due in part to getting a glimpse of the [[Nightmare Realm]].
+
+[[File:S2e7 gun to head.png|thumb|left|McGucket wiping his memory away, the first of many.]]
+After quitting the project when Ford refused to give up the pinnacle of his life's work, Fiddleford found himself haunted by his encounters with the supernatural as paranoia and insomnia consumed him. He continued to use the memory gun, and he so successfully erased what he saw as he couldn't remember even within four days. The device became an inspiration for Fiddleford to found an organization within Gravity Falls known as the Blind Eye Society in just seventeen days, hoping to give others a similar chance at alleviating their deepest regrets and awful memories. Unfortunately, continuous encounters with paranormal entities within the town and a heavy over-reliance on his creation deteriorated Fiddleford's mind, draining him of his sanity and increasingly devolving him into a crazed and lunatic old man. By July of 1983, Fiddleford was a ghost of his former self, estranged from his wife and son, and now known as the garbage-dwelling Old Man McGucket, Gravity Falls' local kook.
+
+===Season 1===
+[[File:S1e2 old man projector screen.png|thumb|right|Old Man McGucket reveals his motives for building his [[Gobblewonker robot]].]]
+Old Man McGucket is first seen in "[[The Legend of the Gobblewonker]]," where he is running up to everyone and telling them that he saw the [[Gobblewonker]] and that it destroyed his boat. However, he is made fun of by the crowd and the police. Later, it is revealed that he built a mechanical version of the Gobblewonker to gain attention because [[Tate McGucket|his son]], who is embarrassed by him, never wants to spend time with him anymore. He tells the twins that he also made a homicidal [[Pterodactyl]] robot when his wife left him, and an 80-ton 'shame bot' when his friend Ernie didn't come to his retirement party. He then went back inside his robot to continue work on a death ray.
+
+McGucket appears next in "[[Headhunters]]." He was present at the re-opening of the [[Wax Museum of Mystery]], and he asks if the [[Wax figures|wax statues]] are alive and if he can survive the wax man uprising, to which Mabel answers yes. Dipper and Mabel later find him at the junkyard. They wave at him to see if he uses his right or left hand most frequently, and he responds to them by waving his right hand, which has a young alligator biting down on it.
+
+[[File:S1e4 on the lake.png|thumb|left|McGucket, Mabel, and Gideon Gleeful on the lake at night.]]
+In "[[The Hand That Rocks the Mabel]]," he rows the gondola that Mabel and [[Gideon Gleeful]] use on their date.
+
+In "[[Dipper vs. Manliness]]," McGucket is seen drinking coffee at [[Greasy's Diner]].
+
+He also attends [[Stan Pines|Grunkle Stan's]] [[Party at the Mystery Shack|party]] in "[[Double Dipper]]." [[Pacifica Northwest]] bribes him with money to applaud for her, causing her to win the Party Crown.
+
+[[File:S1e8 reading circle.png|thumb|McGucket telling some kids to eat books in a library]]
+He appears in "[[Irrational Treasure]]," celebrating [[Pioneer Day]] by gold panning and telling children at the [[Gravity Falls Library|library]] to eat books.
+
+In "[[The Time Traveler's Pig]]," he appears when Mabel, Dipper, and [[Blendin Blandin]] time-travel to events from previous episodes.
+
+He appears in "[[Fight Fighters]]" at the [[arcade]] playing the defective arcade game, "Ho-Down Hero" and says he has been "jigging for seven days straight!"
+
+In "[[Little Dipper]]," he is seen at [[Gleeful's Auto Sale]], wanting to buy a damaged used car. McGucket later wins ten million dollars by being the runner-up winner in a contest (the first place winner was [[Stan Pines|Stan]], who turned down the offer). He then eats the check.
+
+[[File:S1e12 old man mcgucket.png|thumb|left|McGucket and Dipper on [[Summerween (event)|Summerween]].]]
+In "[[Summerween]]," he is about to blow out the final [[Summerween (event)|Summerween]] [[Jack-o'-melons|Jack-o'-Melon]], but Dipper, Mabel, [[Candy Chiu|Candy]], and [[Grenda]] try to stop him from doing so but fail.
+
+In "[[Bottomless Pit!]]," he appears in Dipper's story, ''Voice Over'', as he gives Dipper a voice-altering formula when he is embarrassed by his voice cracking. After Dipper comes back, unsatisfied with the voice induced by the formula, McGucket gives him another, though Dipper does not drink this one.
+
+In "[[The Deep End]]," McGucket can be seen hanging out in the [[Gravity Falls Pool]]. He later puts lotion all over his body in front of the public, much to their disgust.
+
+In "[[Carpet Diem]]," he is seen chasing [[Soos Ramirez|Soos]] (in [[Waddles|Waddles']] body) in order to eat him. He ends up changing bodies with Candy Chiu and other characters when he follows Soos into the room with the [[Electron Carpet]] at the [[Mystery Shack]]. After everyone changed back to their normal bodies, McGucket threatened to eat Soos.
+
+[[File:S1e17 mcgucket.png|thumb|Old Man McGucket with Mabel, Candy, and Grenda.]]
+In "[[Boyz Crazy]]," McGucket appears at the [[Gravity Falls Civic Center and Buffet]] when Mabel, Candy, and Grenda practice their "obsessed boy band scream." McGucket is apparently a fan of [[Sev'ral Timez]], as he is later seen cheering at their concert. He is also spotted riding through the crowd in the background at the end of the concert.
+
+In "[[Land Before Swine]]," Old Man McGucket first appears at the [[abandoned church]] where he tags along with the gang to find Waddles in the [[abandoned mines]] and to get back his musical spoons that were stolen by the enraged [[Pterodactyl]]. After Soos breaks Dipper's lantern, everyone begins to fight, but Old Man McGucket holds up a new lantern, saying that he fixed it, unaware of the adult pterodactyl behind him. Later, in the baby pterodactyl's nest, Dipper asks him if he has any inventions that could save them. He rummages through his hat for a while and then says "nope." Old Man McGucket then ends up getting eaten by a baby pterodactyl and pops out for a few seconds, but then gets gobbled up once again. Later, he is shown popping up from the hole in the church and saying "I just ate my way through a dinosaur!" while playing the spoons and laughing insanely.
+
+McGucket was then enlisted in building the [[Gideon-bot]] for Gideon in "[[Gideon Rises]]," apparently having optimistic thoughts about the child psychic.
+
+===Shorts===
+In "[[Mabel's Guide to Fashion]]," Mabel, Candy, and Grenda give him a "flash makeover," which amounts to them drawing a smiley face on the back of his head, covering his actual face with his beard, and having him walk backward. He doesn't mind walking backward, claiming that it's the way his body naturally wants to move.
+
+It is often theorized that McGucket owns a pair of shorts.
+
+===Season 2===
+In "[[Scary-oke]]," he attended the [[Mystery Shack is Back|after party]] of the Mystery Shack's grand reopening as one of the guests and is seen dancing.
+
+In "[[The Golf War]]," McGucket is asleep on the [[Ye Royal Discount Putt Hutt|course]], appearing confused about his location after being awoken by Mabel's golf ball. He is later referenced in a cryptogram appearing after the credits.
+
+In "[[Sock Opera]]," he appears in a live action sock puppet form in a dream Mabel has during the credits.
+
+In the "[[Little Gift Shop of Horrors]]" segment, ''Hands Off'', he is seen at the [[Gravity Falls Swap Meet]], running a stall that sells "Whosits and Whatsits."
+
+[[File:S2e7 truth teeth.png|thumb|left|Old Man McGucket gets questioned.]]
+In "Society of the Blind Eye," the twins, [[Wendy Corduroy|Wendy]] and [[Soos]] go to question him about being the author of the journals, though he exclaims he doesn't recall anything before "1982." But after seeing a page in the [[Journal 3|journal]] with a strange symbol, he freaks out, expressing a memory of a group which the symbol belongs to who did something to his mind. He tells them the last thing he remembered involved the [[Gravity Falls Museum of History]], to which he accompanies the gang to afterward. After saving the gang from captivity, he regains his memory, revealing that he founded the Blind Eye Society, and created a device that will erase all memory of a certain thing. It also explained how he went crazy, as he used the device too much, and ended up erasing his memory wholesale.
+
+In "[[Northwest Mansion Mystery]]," after the common folk are allowed into the [[Northwest Fest|Northwests' party]], Old Man McGucket is seen dancing on a table, but later pulls Dipper aside to inform him that he has fixed the [[laptop]], and warns him of the incoming disaster that it predicts in about 21 hours. Dipper brushes it off and decides to have some fun for once, telling him that they will investigate later.
+
+In "[[Not What He Seems]]," McGucket is seen sleeping next to the laptop as the first of the gravitational anomalies occur. Later, he is seen packing his things (including a raccoon wife), preparing to leave town before the [[Universe portal]] activates.
+
+In "[[A Tale of Two Stans]]," young Fiddleford is seen in flashbacks working for the author and almost getting sucked into the portal and after getting pulled back in he says "YROO XRKSVI GIRZMTOV" in reverse which means bill cipher triangle in atbash.
+
+In "[[The Stanchurian Candidate]]," McGucket is seen in the audience during the final debate of the mayoral election, indicating that he has not left Gravity Falls.
+
+In "[[The Last Mabelcorn]]," McGucket is seen briefly during Dipper's glimpse into Ford's mind and during Ford's flashbacks, where he is noted as having glimpsed Bill's involvement with Ford and later become terrified by it.
+
+In "[[Dipper and Mabel vs. the Future]]," Ford tells Dipper that he, along with McGucket, used to frequently raid the [[Flying saucer|UFO's]] technology and study their language.
+
+In "[[Weirdmageddon 2: Escape From Reality]]," McGucket is revealed to have avoided capture or madness and has joined Stan's resistance group, which resides in the Mystery Shack.
+
+In "[[Weirdmageddon 3: Take Back The Falls]]," McGucket leads a group of surviving creatures and characters to the Mystery Shack. He is one of the members of the rescue team that heads into Bill's domain and rescues Ford and the other townspeople. He is discovered to be the glasses on the Zodiac, due to him being scholarly, as explained by Ford. When Ford is rescued, he and McGucket reunite, and McGucket decides that he wants to forgive Ford. McGucket is seen at the end of the episode striking millions by sending his patents to the U.S. Government, and eventually buys Northwest Mansion. He also gets his memory back in the end.
+
+==Appearance==
+[[File:Old Man McGucket appearance.png|right|121px]]
+[[File:S1e2 old man without hat.png|thumb|left|180px|Old Man McGucket without his hat.]]
+Old Man McGucket is the "local kook" of Gravity Falls.&lt;ref name="Ep102" /&gt; He sports a long white beard with a band-aid on it and has shown the ability to use it as a limb. He has a large, pink nose with a few warts on it, and a cast on his right arm, and he claims to have blue eyes.&lt;ref&gt;{{cite episode|OMMCCM}} "[[The Ice Man]]"&lt;/ref&gt; He wears an old brown hat that he got from a scarecrow,&lt;ref name="Ep207" /&gt; and brown overalls which are covered by his long beard. Around his feet, he wears white bandages. He is missing many teeth and has one gold tooth. He is also bald.
+
+In his younger years, McGucket had similar features; however, his head was covered with long brown hair, and he did not have a beard. His nose was the same color as his face and was void of warts. He appears to stand more erect than his older self and wears glasses but not a hat.
+
+In some Season 2 episodes, he wears gold glasses which have green lenses.
+
+{{Clear}}
+
+==Personality==
+[[File:S1e2 old man evil plan.png|thumb|right|Old Man McGucket laughs maniacally.]]
+McGucket is the local kook, and is, as the title implies, mildly senile and hugely insane. However, it is shown that he is quite intelligent and has the ability to create giant mechanical contraptions.&lt;ref name="Ep102" /&gt; This plays into his insanity as he uses them for things like getting attention from his son or revenge against an old colleague for not coming to his retirement party. He can seem to be a bit depressed at times, but this is only for brief moments. Instead, he's usually optimistic and occasionally even helpful.&lt;ref name="Ep118"&gt;{{Cite episode|118}}&lt;/ref&gt; He usually enjoys dancing ridiculously and making up odd words and phrases (e.g. scrapdoodle, smitheroons, donkey spittle&lt;ref name="Ep102" /&gt;, shim-sham). Some time after he regained his memories, McGucket's sane side became a bigger part of his personality; his kookiness is more of a trait, which he sometimes uses to cover up his returning sanity. When he was younger, McGucket was highly religious and superstitious, being known to cross himself after walking over graves, and chastising [[Ford Pines|Ford]] every time he says "What the devil!"
+
+{{clear}}
+
+==Relationships==
+===[[Dipper Pines|Dipper]] and [[Mabel Pines]]===
+[[File:S1e2 old man holding mabel.png|thumb|left|Old Man McGucket proclaims his alleged monster encounter to the twins.]]
+Like the rest of the town, Dipper and Mabel think Old Man McGucket is crazy and are puzzled by his strange behavior; these major turn-offs contribute to the twins' lack of desire to interact with the old man.&lt;ref name="Ep103" /&gt;&lt;ref name="Ep114" /&gt; McGucket typically maintains a friendly attitude toward the kids, despite the fact that they do not return the action.&lt;ref name="Ep103" /&gt; McGucket occasionally gets involved in the kids' adventures, even playing a significant role at times.&lt;ref name="Ep102" /&gt; After Society of the Blind Eye, they are generally good friends.
+
+{{Clear}}
+
+===[[Tate McGucket]]===
+[[File:S1e2 closed blinds.png|thumb|Tate McGucket shuns his father.]]
+Despite Old Man McGucket's love for his son and aspirations to spend time with him, Tate McGucket tends to avoid his father, for fear of embarrassment. Thus, the father becomes even more starved of attention and will go to ever greater lengths to catch his son's attention, but always unsuccessfully.&lt;ref name="Ep102" /&gt; After Weirdmageddon, the two seem to have mended their relationship, as shown in the end credits.
+
+===Emma-May Dixon===
+McGucket was previously married to Emma-May Dixon (formerly Emma-May McGucket). But for reasons unknown, she left him. In response, he built a homicidal pterodactyltron. The incident was reported in the ''[[Gravity Falls Gossiper]]''.&lt;ref name="Ep102" /&gt;
+
+===Raccoon wife===
+In "[[Not What He Seems]]", McGucket is seen filling a bag with items so he can "get out of town." One of those items is a [[List of animals#Raccoons|raccoon]]. While forcing her into the bag, he says "Get in there, raccoon wife! Git!" She is his favorite raccoon.&lt;ref&gt;{{cite episode|OMMCCM}}"[[Relation Shipping]]"&lt;/ref&gt;
+
+===[[Gideon Gleeful]]===
+[[File:S1e4 on the lake.png|thumb|left|McGucket, Mabel, and Gideon Gleeful on the lake at night.]]
+Old Man McGucket has been shown to, on occasion, work for Gideon Gleeful; for example: manning the boat for Gideon and Mabel's "[[The Hand That Rocks the Mabel|date]]"&lt;ref name="Ep104"&gt;{{Cite episode|104}}&lt;/ref&gt; as well as building his Gideon-bot for him.&lt;ref name="Ep120"&gt;{{Cite episode|120}}&lt;/ref&gt; Why he does these things and the full extent of their relationship is currently unknown. However, he does state that "I have a good feeling about that kid," suggesting that he is helping Gideon purely based on an inference.
+
+{{Clear}}
+
+===[[Ford Pines|Stanford Pines]]===
+During Ford's time in Gravity Falls, a younger McGucket helped with building the Universe Portal. After something went wrong with the project, McGucket quit, but his memories of the things he did and saw horrified him to the extent that he used his memory erasing gun in order to forget. He also founded the Blind Eye Society as a means to help other townsfolk forget bad memories. Ford discovered the Society and correctly suspected that McGucket was behind it, as seen in one of [[Journal 3|''Journal 3's'']] pages. Unfortunately, after continuous use of the gun on himself, McGucket started to lose his mind, forgetting words and eventually becoming the local town kook. Years later, during the events of [[Weirdmageddon (event)|Weirdmageddon]], McGucket chose to forgive Ford for the events leading to their falling out, finally mending their friendship.
+
+=== [[Soos Ramirez]] ===
+
+
+Soos, along with Wendy, Dipper and Mabel, helped McGucket restore his memory in Society of the Blind Eye. In Weirdmageddon 3, Soos is seen watching anime with him.
+
+==Sightings==
+{{Appear|102|103|104|106|107nl|108|109f|110|111|112|114|115|116|117|118|120|short09|201nl|202m|203|204l|206nl|207|209l|210|211|212f|214nl|215f|217m|219nl|220}}
+{{Appear|RR|PQm|GFLOTGG}}
+
+==Quotes==
+{{Quote|Come quick before it scrap-doodles away!|Old Man McGucket to the [[Unnamed fisherman with glasses]]|The Legend of the Gobblewonker}}
+{{Quote|I SEEN IT! I SEEN IT AGAIN!!!|Old Man McGucket|The Legend of the Gobblewonker}}
+{{Quote|Old Man McGucket, local kook. Are the wax figures alive? And follow up question: can I survive the wax man uprising?|Old Man McGucket|Headhunters}}
+{{Quote|You can run, but I'll still be in yer niiightmares!|Old Man McGucket yelling to a kid|Bottomless Pit!}}
+{{Quote|Hit me with your best shot, Baldy. But my mind's been gone for thirty-odd years. You can't break what's already broken!|Old Man McGucket|Society of the Blind Eye}}
+{{Quote|It's happening! The end times!|Old Man McGucket|Not What He Seems}}
+{{Quote|Where are these ideas coming from? Who are you working with?!|McGucket to [[Ford]]|The Last Mabelcorn}}
+{{Quote|I've made some thingamadiculous robomajigs in my day, but this is the first one that won't be used for evil.|Old Man McGucket|Weirdmageddon 3: Take Back The Falls}}
+{{Quote|I've tried forgettin'. Maybe I should try forgiving. Come here old friend.|Old Man McGucket|Weirdmageddon 3: Take Back The Falls}}
+{{Quote|Old Man McGucket, spittin' in a bucket!|Old Man McGucket}}
+
+==Trivia==
+[[File:McGucketWritingJournals.jpg|thumb|right|230px|The supposed leaked picture of McGucket writing the Journals.]]
+*"Fiddleford" is the name of a [https://www.english-heritage.org.uk/visit/places/fiddleford-manor/ manor] in the United Kingdom. This foreshadows McGucket's fate of moving into Northwest Manor.
+*Old Man McGucket can play the banjo.
+*Old Man McGucket was originally named "Crazy Larry." It was changed because Disney's Standards and Practices deemed the term "crazy" insensitive. &lt;ref&gt;Episode commentary&lt;/ref&gt;
+*In an interview, Alex Hirsch joked about killing off Old Man McGucket in [[season 2]].&lt;ref&gt;{{cite web |url=http://www.nerdist.com/pepisode/nerdist-writers-panel-97-j-g-quintel-and-alex-hirsch/ |title=NERDIST WRITERS PANEL #97: J.G. QUINTEL AND ALEX HIRSCH |accessdate=May 19, 2003 |date= format=MP3}}&lt;/ref&gt;
+*Old Man McGucket seems to have a recurring theme of eating strange things. By the end of Season 1, he appears to have eaten a baby pterodactyl, a book, and a novelty check. He also tried to eat Soos while Soos was in Waddles' body. When Soos explained that he was actually a human, McGucket replied: "That's what they all say!"
+*He is currently married to a raccoon. This raccoon is obviously not the mother of his son.
+*He has been referenced in multiple [[List of cryptograms|cryptograms]].
+**In the game [[PinesQuest]], there is a cryptogram which when decoded reads "OLDMANMCGKNOWS."
+**At the end of "The Golf War," there is one that deciphers to: "Old man sleeping on the green. Can't help but wonder what he's seen."
+** In Society of the Blind Eye, a substitution cipher from the author read: "IF MY SUSPICIONS ARE CORRECT, THIS IS THE WORK OF FIDDLEFORD. DOES HE REALLY HAVE TO GO TO SUCH GREAT LENGTHS TO FORGET?" This message is also in the real, physical ''Journal 3''.
+*As revealed in ''[[Between the Pines]]'', Old Man McGucket was originally going to sing a song about the Gobblewonker, and about how "it's gonna getcha", but it was cut because it made the episode's length too long and because they realized McGucket was a terrible singer.
+*His middle name, Hadron, is a reference to a {{w|class of subatomic particles}}.
+*McGucket was long suspected to be the author of the journals, and there was even a supposed [[The McGucket Hoax|leaked image of him]] Writing [[Journal 3]]. However, this turned out to be a prank created by Alex Hirsch.&lt;ref&gt;{{Cite web |url = https://twitter.com/_alexhirsch/status/536054960018825217 |title = Tweet Number 536054960018825217 |accessdate = |author = [[Alex Hirsch|Hirsch, Alex]] |date = November 22, 2014 |quote = 1) Make hoax  2)Upload to 4Chan  3) Post angry tweet about "leak" 4) Delete tweet 5) Let internet do rest}}&lt;/ref&gt;
+* When the gang was watching the video of McGucket's memories of him descending into madness he references seeing the same creatures seen by Dipper and Mabel in season one, the first being "a colony of little men" which are the [[gnomes]], the second creature "I saw something in the lake, something big!" which is similar to the Gobblewonker (and is likely the the living Gobblewonker seen at the end of "Legend of the Gobblewonker") and as a possible extension, he mentions stealing a hat from a scarecrow, which is the [[Summerween Trickster]],{{Citation needed}} and finally, he makes a triangle over his eye, which is [[Bill Cipher]].
+*During his time in the interdimensional portal, Fiddleford glimpsed at "the kind of places where Bill Cipher likes to hang out," which permanently damaged his mind.&lt;ref&gt;{{cite web |url=https://youtu.be/JvYT4gQW2yw |title=Alex Hirsch at Amazing Houston Comic Con |accessdate=September 7, 2015 |date=September 6, 2015}}&lt;/ref&gt;
+**It is later revealed in Journal 3 that he saw Bill Cipher removing his exoskeleton to feed.
+*McGucket seems to have Jargon Aphasia, a mental condition that causes a person to insert made up words into sentences without even realizing it, to the point where they're basically speaking an entirely made up language.
+*In "[[Society of the Blind Eye]]" McGucket notices the bandage in his beard and wonders "Why does my beard have a bandage? Does that even make sense?" The bandage is from a minor traffic collision which happened on Day 189 of his memory erasing experiment. The bandage is visible in all memories that follow. Presumably, frequent use of the memory eraser caused him to overlook it.
+*Old Man McGucket was originally conceived as a one off character for "[[The Legend of the Gobblewonker]]." However the executives from Disney encouraged the crew to keep using him.
+*Old Man McGucket was originally not conceived with a backstory for "[[The Legend of the Gobblewonker]]." It was not until later in production that the writers thought to give him his backstory of working with Ford and inventing the memory gun. &lt;ref&gt;Episode commentary&lt;/ref&gt;
+*After moving into [[Northwest Manor]], Old Man McGucket renamed it "McGucket's Hootenanny Hut!!".&lt;ref name="TM" /&gt;
+*In "[[Gravity Falls: Lost Legends|Lost Legends]]", it is revealed that his wife's name is Emma-May Dixon, formerly being Emma-May McGucket.
+*[[Alex Hirsch]] jokingly stated on his Twitter that in the Gravity Falls universe, McGucket became the 45th president of the United States, and invented a vaccine for COVID-19 out of "gizmos." &lt;ref&gt;{{cite web |url= https://twitter.com/_AlexHirsch/status/1322986697802481665|title=Tweet number 1322986697802481665 |author=[[Alex Hirsch|Hirsch, Alex]] |work=Twitter |date=November 1, 2020}}&lt;/ref&gt;
+*On the GF audio commentary Alex Hirsch stated that Jack McBrayer was originally considered to be the voice of young McGucket.
+*It's revealed in the [[This Is Not A Website Dot Com|ThisIsNotAWebsiteDotCom]] ARG that McGucket accidentally created a mathematical formula proving that the universe was a hologram which Stanford confirmed to be correct in Backupsmore, preceding Bill making it common knowledge in his own book.
+*He founded the [[Blind Eye Society]].
+*As seen in ''Double Dipper,'' he can smell money.
+*If you type McGucket into ThisIsNotAWebsiteDotCom, it leads you to the music video for "Cotton Eye Joe".
+
+{{Gallery}}
+
+==References==
+{{Reflist|2}}
+{{Characters}}
+
+
+[[de:Alterchen McGucket]]
+[[ru:Старик Макгакет]]
+[[es:Fiddleford McGucket]]
+[[pl:Stary McGucket]]
+[[nl:Opa McGucket]]
+[[vi:Ông Già McGucket]]
+[[pt-br:Velho McGucket]]
+[[pt:Fiddleford McGucket]]
+[[bg:Стария МакГукет]]
+[[Category:Season 1 characters]]
+[[Category:Shorts characters]]
+[[Category:Season 2 characters]]
+[[Category:Games characters]]
+[[Category:Supporting characters]]
+[[Category:Males]]
+[[Category:Adults]]
+[[Category:Former antagonists]]
+[[Category:Blind Eye Society]]
+[[Category:Citations needed]]</text>
+      <sha1>ao2j1btmtlceimzvxb4cshdzq68e8mg</sha1>
+    </revision>
+  </page>
+</mediawiki>

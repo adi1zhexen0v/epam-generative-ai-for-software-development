@@ -1,0 +1,189 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Gravity Falls Wiki</sitename>
+    <dbname>gravityfalls</dbname>
+    <base>https://gravityfalls.fandom.com/wiki/Gravity_Falls_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Gravity Falls Wiki</namespace>
+      <namespace key="5" case="first-letter">Gravity Falls Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Little Dipper</title>
+    <ns>0</ns>
+    <id>11520</id>
+    <revision>
+      <id>611902</id>
+      <parentid>611802</parentid>
+      <timestamp>2026-07-26T00:25:35Z</timestamp>
+      <contributor>
+        <username>JaxonMango99</username>
+        <id>52772037</id>
+      </contributor>
+      <comment>Changed the page picture</comment>
+      <origin>611902</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="11950" sha1="kwpzf24x74n4xcg5nj9z0ukrhedl3gt" xml:space="preserve">{{Episode
+|season        = 1
+|number        = 11
+|image         = S1e11 gideon has twins.png
+|code          = 618G-102&lt;ref name="press"/&gt;
+|written       = [[Tim McKeon]]&lt;br/&gt;[[Zach Paez]]&lt;br/&gt;[[Alex Hirsch]]
+|storyboards   = [[Chris Sonnenburg]]&lt;br/&gt;[[Niki Yang]]
+|directed      = [[Aaron Springer]]&lt;br/&gt;[[Joe Pitt]]
+|aired         = September 28, 2012&lt;ref name="press"&gt;{{cite web|url=https://www.disneychannelmedianet.com/DNR/2012/Sept_ep_premieres.pdf|title=Sept ep premieres|date=August 14, 2012|accessdate=November 14, 2020|archiveurl=https://web.archive.org/web/20120907053425/https://www.disneychannelmedianet.com/DNR/2012/Sept_ep_premieres.pdf|archivedate=September 7, 2012}}&lt;/ref&gt;
+|ratings       = 2.6&lt;ref name="ratings"&gt;{{Cite web|url=https://tvbythenumbers.zap2it.com/2012/10/01/friday-cable-ratings-wwe-smackdown-wins-night-for-better-or-worse-diners-drive-ins-dives-college-football-yukon-men-house-hunters-more/150786/|title=Friday Cable Ratings: 'WWE Smackdown' Wins Night, 'For Better or Worse,', 'Diners Drive Ins &amp; Dives', College Football, 'Yukon Men', 'House Hunters' &amp; More|accessdate=November 14, 2020|work=TV by the Numbers|last=Bibel|first=Sara|date=October 1, 2012|archiveurl=https://web.archive.org/web/20121004225527/https://tvbythenumbers.zap2it.com/2012/10/01/friday-cable-ratings-wwe-smackdown-wins-night-for-better-or-worse-diners-drive-ins-dives-college-football-yukon-men-house-hunters-more/150786/|archivedate=October 4, 2012}}&lt;/ref&gt;
+|international = {{Expand|November 27, 2012 (France)|January 20, 2013 (Latin America)|
+January 21, 2013 (Germany)|March 15, 2013 (Japan)|April 13, 2013 (Poland)|June 22, 2013 (CEE)|August 8, 2013 (Asia)|October 10, 2013 (Russia)|December 4, 2013 (Turkey)|January 13, 2014 (Spain and Portugal)|January 27, 2014 (Italy)|March 6, 2014 (Schleswig-Holstein and Mecklenburg-Vorpommern)}}
+|previous      = [[Fight Fighters]]
+|next          = [[Summerween]]
+}}
+{{Transcript}}
+"'''{{PAGENAME}}'''"&lt;ref name="press" /&gt; is the 11th episode of the [[Season 1|first season]] of ''[[Gravity Falls (TV series)|Gravity Falls]]''. It premiered on September 28, 2012 on Disney Channel.&lt;ref name="press" /&gt;
+
+==Official overview==
+&lt;!--- PLEASE READ: Overviews are taken verbatim from Disney Channel press releases.  Please do not edit this. ---&gt;
+[[Dipper Pines|Dipper]] feels self-conscious that [[Mabel Pines|Mabel]] is taller than him and is becoming the alpha twin, so he seeks out a magic way to grow himself the same height as her. Meanwhile, [[Gideon Gleeful|Li'l Gideon]] takes advantage of Dipper's and Mabel's height discrepancies.&lt;ref name="press" /&gt;
+&lt;!--- Please do not edit this. ---&gt;
+
+==Synopsis==
+[[File:S1e11 signed over mystery shack.png|thumb|left|Gideon pops out of the check.]]
+The episode begins with [[Gideon Gleeful|Gideon]] in his room, plotting revenge against the Pines family. As he considers various schemes—such as summoning demon caterpillars and causing blood rain—he ultimately decides that taking control of the [[Mystery Shack]] is his best option.
+
+[[Unnamed lawyer|A man]] arrives at the Shack's front door. [[Stan Pines|Stan]], mistaking him for a tax collector, frantically hides his money. However, the man announces that Stan has won ten million dollars, with the condition that he must sign a contract to claim it. Stan seemingly agrees, but Gideon suddenly reveals himself by tearing through the massive check. He explains that the contract was actually a trick to get Stan to sign over the deed to the Shack. However, instead of signing his name, Stan had written an insult directed at Gideon, foiling his plan. Furious, Gideon vows revenge on the Pines family, though his threats lack intimidation due to his height.[[File:S1e11 dipper has a crystal.png|thumb|Dipper gets a crystal.]]
+Later, Dipper and Mabel are playing chess when [[Soos Ramirez|Soos]] asks Mabel to retrieve a brain in a jar from a high shelf. When Dipper questions why Soos chose Mabel over him, Soos explains that Mabel is taller. Dipper denies it, prompting Soos to measure them—revealing that Mabel is taller by a mere millimeter. Mabel and Stan tease Dipper about his height, and he storms off to his room.
+
+Flipping through ''Journal 3'', Dipper discovers the existence of height-altering crystals in the forest and sets out to investigate. He finds several crystals that emit pink and blue light—the pink light causes things to shrink, while the blue light makes them grow. Dipper fastens a crystal to his flashlight and tests it, successfully enlarging and shrinking a chess piece. Pleased with his invention, he uses it to grow a millimeter taller than Mabel.[[File:S1e11 gideon worms eye view.png|thumb|left|Gideon shrinks the twins.]]
+However, Mabel insists that she'll still end up taller, leading Dipper to zap himself again. Suspicious, Mabel wonders if Dipper has a wizard hidden in his closet. After repeatedly denying it, Dipper finally admits to using the flashlight, which Mabel immediately wants to try. Meanwhile, Gideon arrives at the Shack with cursed Egyptian super termites, intending to destroy the building, but Stan knocks over the jar, causing the termites to attack Gideon instead.
+
+Back inside, Mabel and Dipper fight over the flashlight, which falls into Gideon's hands. When Mabel inadvertently reveals its function, Gideon shrinks the twins and traps them in an empty jar, taking them back to his house.[[File:S1e11 did you read about it.png|thumb|Gideon interrogating Dipper.]]
+In his room, Gideon places Mabel inside a bag of Gummy Koalas, which she eagerly starts eating. He then interrogates Dipper about where he learned about the crystal, but Dipper responds by blasting an air horn in Gideon’s ear. Enraged, Gideon nearly crushes Dipper but instead decides to use the twins for his next plan.
+
+At the Shack, Soos and Stan finish setting up the new ''Maze of Mirrors'' attraction when the phone rings. Stan answers, leaving his fez behind, which Soos playfully puts on. On the line, Gideon threatens to harm Dipper and Mabel unless the deed to the Shack is signed over. Stan refuses, prompting Gideon to head to the Shack, armed with the magic flashlight, intending to shrink Stan and claim the Shack for himself.[[File:S1e11 twins flying pigeons.png|thumb|left|The twins escape.]]
+Meanwhile, Dipper and Mabel escape using strands of hair from a brush as a rope and ride a balloon back to the Shack. There, Mabel distracts Gideon by messing up his hair with a gummy koala while preparing to enlarge Dipper. However, the twins begin arguing about their height difference again, allowing Gideon to recapture them. He then shrinks what he believes to be Stan, but it turns out to be Soos, who had been wearing Stan's fez.
+
+When Soos inadvertently reveals Stan's location, Gideon places the jar containing the trio into his shirt pocket and heads for the ''Maze of Mirrors''. Inside, Dipper asks Mabel why she kept teasing him, and she admits that since Dipper tends to beat her at everything, she just wanted to win at something for once. They quickly reconcile and escape the pocket.[[File:S1e11 gideon point light.png|thumb|Gideon corners Stan.]]
+The trio climbs up Gideon's jacket and along his neck, though Soos is knocked off. Gideon, unable to find Stan, starts smashing mirrors to draw him out. Suddenly, Stan appears, demanding $500 for each broken mirror. Seizing the moment, Dipper and Mabel tunnel under Gideon's shirt and tickle his armpits, making him laugh uncontrollably. Unable to fight back, Gideon is easily rolled out of the Shack by Stan.
+
+[[File:S1e11 gideon pacing.png|thumb|left|Gideon plots again.]]
+Back to their normal size, Dipper and Mabel destroy the crystal by stomping on it, but the shattered pieces spell out "HELP SOOS." Realizing that Soos is still shrunken, they attempt to glue the crystal back together to restore him. 
+
+Later, at Gideon's house, he paces in frustration. His father, Bud, reassures him that he'll get his revenge someday. However, Gideon angrily insists that it's not just about revenge—he wants the Shack itself because there is a hidden secret inside, and he will stop at nothing to uncover it. As he laughs maniacally, Bud feeds him ice cream.
+
+In the credits scene, another person arrives at the Shack, claiming that Stan has won ten million dollars. Stan, unimpressed, slams the door shut. The money is then offered to Old Man McGucket, who proceeds to eat the oversized check.{{Clear}}
+
+==Credits==
+*'''Written by:'''
+**[[Tim McKeon]]
+**[[Zach Paez]]
+**[[Alex Hirsch]]
+*'''Directed by:'''
+**[[Aaron Springer]]
+**[[Joe Pitt]]
+*'''Storyboards by:'''
+**[[Chris Sonnenburg]]
+**[[Niki Yang]]
+*'''With the Voice Talents of:'''
+**[[Kristen Schaal]] as [[Mabel Pines]]
+**[[Jason Ritter]] as [[Dipper Pines]]
+**[[Alex Hirsch]] as [[Stan Pines]] and [[Soos Ramirez]]
+**[[Jennifer Coolidge]] as [[Lazy Susan]]
+**[[Grey DeLisle]] as [[Mrs. Gleeful]]
+**[[Stephen Root]] as [[Bud Gleeful]]
+**[[Thurop Van Orman]] as [[Gideon Gleeful]]
+*'''Additional Voices:'''
+**[[Corey Burton]] as [[Unnamed lawyer|Lawyer]]
+**[[Jennifer Coolidge]]
+**[[Alex Hirsch]] as [[Old Man McGucket]] and TV Announcer
+*'''Casting by:'''
+**[[Sara Jane Sherman|Sara Goldberg]]
+
+==Production notes==
+{{production notes}}
+
+===Character revelations===
+*[[Dipper Pines|Dipper]] is a millimeter shorter than Mabel.
+*[[Stan Pines|Stan]] isn't familiar with texting.
+*Old Man McGucket's full name is revealed to be Fiddleford H. McGucket.
+*[[Bud Gleeful]] is a used car salesman.
+*[[Mrs. Gleeful]] is  disturbed and traumatized.
+*[[Gideon Gleeful|Gideon]] is extremely ticklish and hates being tickled.
+*[[Soos Ramirez|Soos]] wants to eventually wear Stan's fez and take over the Mystery Shack.
+
+===Series continuity===
+*The model of the Mystery Shack made of popsicle sticks and the dolls of Mabel, Stan, and Dipper that Gideon created in "[[The Hand That Rocks the Mabel]]" reappears.
+*The painting that Stan stole from the Gleeful household in "The Hand That Rocks the Mabel" is still missing, leaving a mark on the wall.
+*Gideon mentions the Mystery Shack housing a powerful secret, a reference to his belief that ''[[Journal 1]]'' is buried somewhere on the property, as revealed in "[[Gideon Rises]]."
+*Soos dream of owning the Mystery Shack and wearing Stan's fez comes true at the end of "[[Weirdmageddon 3: Take Back The Falls]]."
+
+===Trivia===
+*'''Viewership:''' This episode was watched by 2.599 million viewers on its premiere night, which is the lowest of Season 1.&lt;ref name="ratings" /&gt;
+* The episode's name might be a reference to the constellation "Little Dipper," internationally known as Ursa Minor.
+* This episode marks the mid-season finale of [[Season 1]].
+* During the scene where Dipper and Mabel are playing chess, the game board is resting on the skeleton of the "something that doesn't exist" from the ''Phineas and Ferb'' opening.
+* After Mabel throws and breaks the crystal on the ground, when they realize they forgot to bring back Soos to normal height, the broken crystals behind him spell out 'HELP SOOS'.
+*Within the closet contain [[Alex Hirsch]]'s signature plaid shirt.
+*This is the first appearance of Gideon's mother and Bud's wife, [[Mrs. Gleeful]].
+*Gideon claims he will text Stan a picture, despite not having a phone that appears to be capable of texting.
+
+===Cryptogram===
+[[File:S1e11 end credits cryptogram.png|thumb]]
+*During the end credits, there was a [[List of cryptograms|cryptogram]] that read "'''GSV RMERHRYOV DRAZIW RH DZGXSRMT'''." Once decoded, it reads "'''THE INVISIBLE WIZARD IS WATCHING'''."
+{{Clear}}
+{{Gallery}}
+
+==References==
+{{Reflist}}
+{{Episodes}}
+
+[[de:Der Alpha-Zwilling]]
+[[es:El pequeño Dipper]]
+[[ru:Малыш Диппер]]
+[[pt-br:Dipper Pequeno]]
+[[bg:Малкият Дипър]]
+[[Category:Episodes]]
+[[Category:Season 1 episodes]]
+[[Category:Episodes animated by Rough Draft Korea]]
+[[Category:Episodes without Wendy Corduroy]]</text>
+      <sha1>kwpzf24x74n4xcg5nj9z0ukrhedl3gt</sha1>
+    </revision>
+  </page>
+</mediawiki>
