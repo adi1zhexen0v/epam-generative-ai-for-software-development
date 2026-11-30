@@ -10,5 +10,14 @@ services:
     volumes:
       - db_data:/var/lib/postgresql/data
 
+  embeddings:
+    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.10
+    command: --model-id ${EMBEDDING_MODEL}
+    ports:
+      - "8001:80"
+    volumes:
+      - hf_cache:/data
+
 volumes:
   db_data:
+  hf_cache:

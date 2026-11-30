@@ -73,7 +73,8 @@ def render(wikicode) -> str:
     text = to_text(mwparserfromhell.parse(str(wikicode)))
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"^ +| +$", "", text, flags=re.MULTILINE)
-    text = re.sub(r"^-$", "", text, flags=re.MULTILINE)
+    text = re.sub(r"^(- ?)+", "- ", text, flags=re.MULTILINE)
+    text = re.sub(r"^- ?$", "", text, flags=re.MULTILINE)
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 
@@ -159,6 +160,7 @@ def main() -> None:
     for number, source in enumerate(sources, start=1):
         page_type, page_id = source["type"], source["id"]
         wikitext, revision_id, timestamp = read_page(DATA_DIR / "raw" / f"{page_type}s" / f"{page_id}.xml")
+        wikitext = wikitext.replace("{{PAGENAME}}", source["title"])
         code = mwparserfromhell.parse(wikitext)
         infobox = extract_infobox(code)
         warnings = [] if infobox else ["no infobox"]
