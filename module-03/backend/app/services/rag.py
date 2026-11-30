@@ -4,11 +4,6 @@ from app.clients.llm import ask
 from app.consts.prompts import SYSTEM_PROMPT, USER_PROMPT
 from app.services.search import search
 
-def format_source(result: dict) -> str:
-    if result["type"] == "episode":
-        return f"S{result['season']}E{result['episode']:02d} {result['title']} — {result['section']}"
-    return f"{result['title']} ({result['type']}) — {result['section']}"
-
 def generate(question: str) -> dict:
     results = search(question)
     sources = "\n\n".join(f"[{number}] {result['content']}" for number, result in enumerate(results, start=1))
@@ -29,14 +24,21 @@ def generate(question: str) -> dict:
         "cited": cited,
     }
 
-def answer(question: str) -> str:
+def answer(question: str) -> dict:
     response = generate(question)
-    if not response["cited"]:
-        return response["text"]
-
-    lines = [response["text"], "", "Sources:"]
+    sources = []
     for number in response["cited"]:
         result = response["results"][number - 1]
-        lines.append(f"[{number}] {format_source(result)}")
-        lines.append(f"    {result['url']}")
-    return "\n".join(lines)
+        sources.append({
+            "number": number,
+            "title": result["title"],
+            "type": result["type"],
+            "section": result["section"],
+            "season": result["season"],
+            "episode": result["episode"],
+            "url": result["url"],
+        })
+    return {
+        "answer": response["text"],
+        "sources": sources,
+    }

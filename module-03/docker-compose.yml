@@ -26,6 +26,21 @@ services:
     volumes:
       - hf_cache:/data
 
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_PORT: 5432
+      EMBEDDINGS_URL: http://embeddings:80
+      RERANKER_URL: http://reranker:80
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+      - embeddings
+      - reranker
+
 volumes:
   db_data:
   hf_cache:
