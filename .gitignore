@@ -19,3 +19,4 @@ build/
 */*.txt
 */**/*.md
 !**/README.md
+!.env.example
