@@ -9,7 +9,7 @@ def format_source(result: dict) -> str:
         return f"S{result['season']}E{result['episode']:02d} {result['title']} — {result['section']}"
     return f"{result['title']} ({result['type']}) — {result['section']}"
 
-def answer(question: str) -> str:
+def generate(question: str) -> dict:
     results = search(question)
     sources = "\n\n".join(f"[{number}] {result['content']}" for number, result in enumerate(results, start=1))
     text = ask([
@@ -22,15 +22,21 @@ def answer(question: str) -> str:
             "content": USER_PROMPT.format(sources=sources, question=question),
         },
     ])
-
     cited = sorted({int(number) for number in re.findall(r"\[(\d+)\]", text) if 1 <= int(number) <= len(results)})
-    if not cited:
-        return text
+    return {
+        "text": text,
+        "results": results,
+        "cited": cited,
+    }
 
-    lines = [text, "", "Sources:"]
-    for number in cited:
-        result = results[number - 1]
+def answer(question: str) -> str:
+    response = generate(question)
+    if not response["cited"]:
+        return response["text"]
+
+    lines = [response["text"], "", "Sources:"]
+    for number in response["cited"]:
+        result = response["results"][number - 1]
         lines.append(f"[{number}] {format_source(result)}")
         lines.append(f"    {result['url']}")
-        
     return "\n".join(lines)
