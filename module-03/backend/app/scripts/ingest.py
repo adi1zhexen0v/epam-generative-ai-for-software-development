@@ -1,13 +1,13 @@
 import json
-from pathlib import Path
 
 import psycopg
 from psycopg.types.json import Jsonb
 
-from app.db import connect, create_schema
-from app.embeddings_client import embed
+from app.clients.embeddings import embed
+from app.core.config import DATA_DIR
+from app.db.connection import connect, create_schema
+from app.db.db_queries import INSERT_CHUNK, INSERT_DOCUMENT, TRUNCATE_TABLES
 
-DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 CHUNK_SIZE = 1500
 
 def load_documents() -> list[dict]:
@@ -50,13 +50,10 @@ def build_chunks(document: dict) -> list[dict]:
     return chunks
 
 def insert_data(connection: psycopg.Connection, documents: list[dict], chunks: list[dict], vectors: list[list[float]]) -> None:
-    connection.execute("TRUNCATE chunks, documents")
+    connection.execute(TRUNCATE_TABLES)
     with connection.cursor() as cursor:
         cursor.executemany(
-            """
-            INSERT INTO documents (id, type, title, url, season, episode, entities, appearances, revision_id)
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
-            """,
+            INSERT_DOCUMENT,
             [
                 (
                     document["id"],
@@ -73,10 +70,7 @@ def insert_data(connection: psycopg.Connection, documents: list[dict], chunks: l
             ],
         )
         cursor.executemany(
-            """
-            INSERT INTO chunks (id, document_id, section, content, embedding)
-            VALUES (%s, %s, %s, %s, %s::vector)
-            """,
+            INSERT_CHUNK,
             [
                 (
                     chunk["id"],
