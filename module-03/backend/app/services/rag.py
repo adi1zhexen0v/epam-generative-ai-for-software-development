@@ -37,6 +37,8 @@ def answer(question: str) -> dict:
             "season": result["season"],
             "episode": result["episode"],
             "url": result["url"],
+            "chunk_id": result["id"],
+            "content": result["content"].partition("\n\n")[2],
         })
     return {
         "answer": response["text"],

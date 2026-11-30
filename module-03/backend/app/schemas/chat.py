@@ -13,6 +13,8 @@ class Source(BaseModel):
     season: int | None
     episode: int | None
     url: str
+    chunk_id: str
+    content: str
 
 class ChatResponse(BaseModel):
     answer: str

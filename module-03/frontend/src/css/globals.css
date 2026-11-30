@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Lilita One", sans-serif;
+  --font-serif: "Literata", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-night: #141c18;
+  --color-forest: #1e3527;
+  --color-pine: #24382c;
+  --color-moss: #2f5a3f;
+  --color-fern: #4a5a50;
+  --color-paper: #f4ecd8;
+  --color-cream: #fffaf0;
+  --color-parchment: #e6dfcf;
+  --color-mustard: #f2b84b;
+  --color-amber: #c18b25;
+  --color-wheat: #efe2c0;
+  --color-umber: #5a4310;
+  --color-ink: #161b18;
+  --color-ink-deep: #0b0f0d;
+  --color-sage: #a9b4ac;
+  --color-mist: #d3dcd5;
+  --color-muted: #5f5a4c;
+  --color-soot: #3d3a30;
+  --color-rust: #8c2f2a;
+  --color-pin: #d9534f;
+
+  --shadow-toon-xs: 1px 1px 0 var(--color-ink);
+  --shadow-toon-sm: 3px 3px 0 var(--color-ink);
+  --shadow-toon-md: 4px 4px 0 var(--color-ink);
+  --shadow-toon-lg: 5px 5px 0 var(--color-ink);
+  --shadow-toon-xl: 6px 6px 0 var(--color-ink);
+  --shadow-deep-xs: 1px 1px 0 var(--color-ink-deep);
+  --shadow-deep-sm: 2px 2px 0 var(--color-ink-deep);
+  --shadow-deep-md: 3px 3px 0 var(--color-ink-deep);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-night);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .scrollbar::-webkit-scrollbar {
+    width: 12px;
+  }
+
+  .scrollbar::-webkit-scrollbar-track {
+    margin: 10px 0;
+    background: transparent;
+  }
+
+  .scrollbar::-webkit-scrollbar-thumb {
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background: var(--color-mustard);
+    background-clip: padding-box;
+  }
+
+  .scrollbar::-webkit-scrollbar-thumb:hover {
+    background: var(--color-amber);
+  }
+
+  @supports (-moz-appearance: none) {
+    .scrollbar {
+      scrollbar-width: thin;
+      scrollbar-color: var(--color-mustard) transparent;
+    }
+  }
+
+  .markdown {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-family: var(--font-serif);
+    font-size: 17.5px;
+    line-height: 1.7;
+    text-wrap: pretty;
+  }
+
+  .markdown ul,
+  .markdown ol {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-left: 24px;
+  }
+
+  .markdown ul {
+    list-style-type: disc;
+  }
+
+  .markdown ol {
+    list-style-type: decimal;
+  }
+
+  .markdown strong {
+    font-weight: 600;
+  }
+
+  .markdown em {
+    font-style: italic;
+  }
+}
